@@ -1945,3 +1945,211 @@ var Std8_Maths_TrueFalse = {
     }
   ]
 }
+,
+"10": {
+  "chapterName": "પ્રકરણ 10",
+  "chapterTitle": "ઘાત અને ઘાતાંક",
+  "questionType": "ખરા ખોટા જણાવો",
+  "qa_list": [
+    {
+      "questionNumber": "પ્રશ્ન 1",
+      "question": "$2^3 \\times 2^4 = 2^{12}$ થાય.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> ખોટું. <br>કારણ: ગુણાકારમાં જો આધાર સરખો હોય તો ઘાતાંકોનો સરવાળો થાય. એટલે કે, $2^3 \\times 2^4 = 2^{3+4} = 2^7$ થાય.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): આધાર સરખો તો 'ગુણાકારમાં ઘાતનો સરવાળો' અને 'ભાગાકારમાં ઘાતની બાદબાકી' યાદ રાખવી!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 2",
+      "question": "$a^0 = 1$ (જ્યાં $a \\neq 0$)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> સાચું. <br>કારણ: કોઈપણ શૂન્યતર સંખ્યાની શૂન્ય ઘાતની કિંમત હંમેશા 1 થાય છે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): કોઈ પણ 'રાજા' હોય કે 'રંક', જો માથે 0 (મીંડું) આવે તો જવાબ હંમેશા 1 જ આવે!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 3",
+      "question": "$5^{-2}$ ની કિંમત $-25$ થાય.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> ખોટું. <br>કારણ: $5^{-2} = \\frac{1}{5^2} = \\frac{1}{25}$ થાય. ઘાત ઋણ હોવાથી સંખ્યા ઋણ ન બને પણ તે વ્યસ્ત થઈ જાય.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): ઋણ ઘાત એટલે 'છત પરથી નીચે' (અંશમાંથી છેદમાં) ઉતરી જવાનું, સંખ્યાની નિશાની ન બદલાય!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 4",
+      "question": "$10^{-1} = 0.1$",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> સાચું. <br>કારણ: $10^{-1} = \\frac{1}{10^1} = \\frac{1}{10} = 0.1$ થાય.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): 10 ની જેટલી ઋણ ઘાત, પોઈન્ટ પછી તેટલા જ આંકડા!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 5",
+      "question": "$(a^m)^n = a^{m+n}$",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> ખોટું. <br>કારણ: ઘાતના ઘાતનો નિયમ મુજબ $(a^m)^n = a^{m \\times n} = a^{mn}$ થાય.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): જ્યારે ઘાતની ઉપર ઘાત બેઠી હોય, ત્યારે એમની વચ્ચે હંમેશા 'ગુણાકાર' જ થાય!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 6",
+      "question": "સંખ્યા $0.000007$ નું પ્રમાણિત સ્વરૂપ $7 \\times 10^{-6}$ છે.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> સાચું. <br>કારણ: દશાંશ ચિહ્નને જમણી બાજુ 6 અંક ખસેડતા $7.0 \\times 10^{-6}$ મળે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): 'જમણે ખસો તો ઋણ (-)' અને 'ડાબે ખસો તો ધન (+)' ઘાત આવે. (જ-ઋ, ડા-ધ)</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 7",
+      "question": "$\frac{1}{3^{-2}}$ ની કિંમત 9 થાય.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> સાચું. <br>કારણ: $\\frac{1}{3^{-2}} = 3^2 = 9$ થાય.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): છેદમાં ઋણ ઘાત હોય તો ઉપર (અંશમાં) જઈને ધન બની જાય!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 8",
+      "question": "$(-1)^{100} = -1$",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> ખોટું. <br>કારણ: $(-1)$ ની બેકી (Even) ઘાત હંમેશા $+1$ થાય.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): ઘાત જો 'બેકી' તો જવાબ 'નેકી' (પ્લસ), ઘાત જો 'એકી' તો જવાબ 'ઋણ' (માઈનસ)!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 9",
+      "question": "$(-4)^{-2} \\times (-4)^{-3} = (-4)^{-5}$",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> સાચું. <br>કારણ: આધાર સરખો હોવાથી ઘાતનો સરવાળો: $(-2) + (-3) = -5$.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): આધાર ગમે તેટલો મોટો કે ઋણ હોય, નિયમ તો પેલો જ લાગે - ગુણાકારમાં સરવાળો!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 10",
+      "question": "ખૂબ જ નાની સંખ્યાઓને દર્શાવવા માટે ધન ઘાતાંક વપરાય છે.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> ખોટું. <br>કારણ: ખૂબ જ નાની સંખ્યાઓને (દા.ત. બેક્ટેરિયાનું કદ) દર્શાવવા માટે ઋણ ઘાતાંક વપરાય છે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): નાની સંખ્યા (0.00...) = ઋણ ઘાત, મોટી સંખ્યા (1000...) = ધન ઘાત.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 11",
+      "question": "$(\frac{2}{3})^{-5} = (\frac{3}{2})^{5}$",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> સાચું. <br>કારણ: વ્યસ્ત કરવાથી ઘાતની નિશાની બદલાઈ જાય છે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): અંશ-છેદને ઉથલાવો, ઘાતની નિશાની બદલાવો!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 12",
+      "question": "$10^2 \\div 10^5 = 10^3$",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> ખોટું. <br>કારણ: ભાગાકારમાં ઘાતની બાદબાકી થાય: $10^{2-5} = 10^{-3}$ થાય.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): બાદબાકીમાં મોટી સંખ્યાની નિશાની ભૂલવી નહીં!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 13",
+      "question": "$a^m \\times b^m = (ab)^m$ થાય.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> સાચું. <br>કારણ: જ્યારે ઘાતાંક સમાન હોય ત્યારે આધારનો ગુણાકાર કરી શકાય છે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): જો ટોપી (ઘાત) સરખી હોય, તો બેયને એક જ છાપરા (કૌંસ) નીચે લાવી શકાય!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 14",
+      "question": "$1$ મિલિમીટર = $10^{-3}$ મીટર.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> સાચું. <br>કારણ: $1$ મીટર = $1000$ મિમી, તેથી $1$ મિમી = $\\frac{1}{1000}$ મીટર = $10^{-3}$ મીટર.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): મીલી એટલે 'હજારમો ભાગ' = $10^{-3}$.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 15",
+      "question": "$(-2)^3 = -8$",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> સાચું. <br>કારણ: $(-2) \\times (-2) \\times (-2) = -8$. એકી ઘાત હોવાથી જવાબ ઋણ આવે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): એકી ઘાત ઋણ સંખ્યાને ઋણ જ રાખે છે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 16",
+      "question": "$3^2 + 3^3 = 3^5$",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> ખોટું. <br>કારણ: ઘાતાંકના નિયમો માત્ર ગુણાકાર અને ભાગાકાર માટે છે, સરવાળા માટે નથી. $9 + 27 = 36$ થાય, જ્યારે $3^5 = 243$ થાય.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): સરવાળા-બાદબાકીમાં ઘાતના નિયમોની 'નો એન્ટ્રી'!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 17",
+      "question": "$x^m \\div x^n = x^{m/n}$",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> ખોટું. <br>કારણ: ભાગાકારમાં ઘાતાંકોની બાદબાકી થાય છે, ભાગાકાર નહીં. એટલે કે $x^{m-n}$ થાય.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): ભાગાકારની નિશાની અને બાદબાકીની નિશાની મળતી આવે છે, એમ યાદ રાખો!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 18",
+      "question": "પ્રમાણિત સ્વરૂપમાં સંખ્યા $k \\times 10^n$ માં $k$ ની કિંમત $1$ અને $10$ ની વચ્ચે હોય છે.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> સાચું. <br>કારણ: વૈજ્ઞાનિક પદ્ધતિ (Standard Form) મુજબ $1 \\le k < 10$ હોવું જોઈએ.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): પોઈન્ટની ડાબી બાજુ માત્ર 'એક જ' શૂન્યતર આંકડો હોવો જોઈએ!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 19",
+      "question": "$2^3$ એ $3^2$ કરતા મોટું છે.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> ખોટું. <br>કારણ: $2^3 = 8$ અને $3^2 = 9$. તેથી $9 > 8$ થાય.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): હંમેશા કિંમત ગણી લેવી, અંકોની અદલાબદલી છેતરામણી હોય છે!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 20",
+      "question": "$0.000127 = 1.27 \\times 10^{-4}$",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> સાચું. <br>કારણ: દશાંશ ચિહ્નને 4 અંક જમણી બાજુ ખસેડતા ઘાત $-4$ આવે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): જમણી બાજુ જેટલા સ્ટેપ કૂદો, તેટલી માઈનસ ઘાત ચડાવો!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 21",
+      "question": "$(-1)^7 = 1$",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> ખોટું. <br>કારણ: 7 એ એકી સંખ્યા છે, તેથી $(-1)^7 = -1$ થાય.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): એકી ઘાત એટલે ઋણ સાચવી રાખશે!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 22",
+      "question": "$(2^0 + 3^0) \\times 5^2 = 50$",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> સાચું. <br>કારણ: $(1 + 1) \\times 25 = 2 \\times 25 = 50$.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): પહેલા કૌંસ ઉકેલો, $1+1=2$ થાય, 0 નહિ!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 23",
+      "question": "જો $x = 2$, તો $x^{-3} = 1/8$ થાય.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> સાચું. <br>કારણ: $2^{-3} = \\frac{1}{2^3} = \\frac{1}{8}$.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): ઘાત માઈનસ એટલે જવાબ છેદમાં જશે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 24",
+      "question": "$3^x = 81$ હોય તો $x = 3$.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> ખોટું. <br>કારણ: $81 = 3 \\times 3 \\times 3 \\times 3 = 3^4$. તેથી $x = 4$ હોવું જોઈએ.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): આધાર સરખો કરો, એટલે ઘાત સરખાવી શકાય!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 25",
+      "question": "સંખ્યા $1230000$ નું પ્રમાણિત સ્વરૂપ $1.23 \\times 10^6$ છે.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> સાચું. <br>કારણ: દશાંશ ચિહ્ન છેલ્લેથી 6 અંક ડાબી બાજુ ખસે છે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): મોટી સંખ્યા એટલે ડાબી બાજુ ખસવાનું અને ધન ઘાત મૂકવાની!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 26",
+      "question": "$(\frac{a}{b})^m = \frac{a^m}{b^m}$",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> સાચું. <br>કારણ: ઘાતાંકનો નિયમ અંશ અને છેદ બંનેને લાગુ પડે છે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): પ્રસાદ (ઘાત) બધાને (અંશ અને છેદ) સરખો વહેંચાય!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 27",
+      "question": "$100^{-1} = -100$",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> ખોટું. <br>કારણ: $100^{-1} = \\frac{1}{100} = 0.01$ થાય.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): ઘાતની માઈનસ નિશાની ક્યારેય આગળ આવીને સંખ્યાને માઈનસ ન બનાવે!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 28",
+      "question": "$5^2 \\div 5^{-2} = 5^4$",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> સાચું. <br>કારણ: $5^{2 - (-2)} = 5^{2+2} = 5^4$.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): બાદબાકી કરતી વખતે નિશાનીઓ ભટકાશે, એટલે માઈનસ-માઈનસ પ્લસ થઈ જશે!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 29",
+      "question": "$(-3)^4 = 81$",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> સાચું. <br>કારણ: ઘાત 4 (બેકી) હોવાથી જવાબ ધન આવશે અને $3^4 = 81$ થાય.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): બેકી ઘાત ઋણનું પણ ધન કરી નાખે!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 30",
+      "question": "$1^{10} = 10$",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> ખોટું. <br>કારણ: 1 ની ગમે તેટલી ઘાત હંમેશા 1 જ રહે છે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): એકડો એટલે અજેય! તેને ગમે તેટલી ઘાત ચડાવો, એ 1 નો 1 જ રહેશે!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 31",
+      "question": "$2^m \\times 3^m = 6^m$",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> સાચું. <br>કારણ: ઘાત સરખી હોવાથી આધારનો ગુણાકાર થાય: $(2 \\times 3)^m = 6^m$.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): ઘાત સમાન, તો આધારનો સીધો ગુણાકાર!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 32",
+      "question": "$10^5$ માં ઘાતાંક 10 છે.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> ખોટું. <br>કારણ: $10^5$ માં આધાર 10 છે અને ઘાતાંક 5 છે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): નીચે છે તે 'આધાર', માથે છે તે 'ઘાત'!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 33",
+      "question": "$1 \\text{ micron} = 10^{-6} \\text{ m}$.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> સાચું. <br>કારણ: 1 માઈક્રોન એટલે એક મીટરનો દસ લાખમો ભાગ ($1/1,000,000$).</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): 'માઈક્રો' એટલે હંમેશા $-6$ ઘાત યાદ રાખવી.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 34",
+      "question": "$4^5 \\div 4^8 = 4^{-3}$",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> સાચું. <br>કારણ: $4^{5-8} = 4^{-3}$.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): નાનામાંથી મોટું બાદ કરો તો જવાબ ઋણ મળે!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 35",
+      "question": "$(2/5)^{-1} = 0.4$",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> ખોટું. <br>કારણ: $(2/5)^{-1} = 5/2 = 2.5$ થાય.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): $-1$ ઘાત એટલે સીધું ઉથલાવી દેવાનું (વ્યસ્ત)!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 36",
+      "question": "$3^2$ અને $(-3)^2$ ની કિંમત સરખી હોય છે.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> સાચું. <br>કારણ: $3^2 = 9$ અને $(-3)^2 = 9$.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): ઘાત જો બેકી હોય, તો ચિન્હ કોઈ પણ હોય, જવાબ ધન જ આવશે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 37",
+      "question": "$2^3 \\times 3^2 = 6^5$",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> ખોટું. <br>કારણ: અહીં આધાર પણ અલગ છે અને ઘાત પણ અલગ છે. નિયમ લાગુ ન પડે. $8 \\times 9 = 72$ થાય, જ્યારે $6^5 = 7776$.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): કાઈ પણ સરખું ન હોય, તો નિયમો ન લગાડવા, સીધી કિંમત ગણવી!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 38",
+      "question": "$0.000035 = 3.5 \\times 10^{-5}$",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> સાચું. <br>કારણ: દશાંશ ચિહ્નને 5 અંક જમણી બાજુ ખસેડાયેલ છે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): 'શૂન્ય પોઈન્ટ' વાળી સંખ્યામાં ઘાત હંમેશા ઋણ (-) જ આવશે!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 39",
+      "question": "$a^m / a^n = a^{m-n}$ જો $m < n$ હોય તો જવાબ ઋણ ઘાતમાં આવે.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> સાચું. <br>કારણ: નાની સંખ્યામાંથી મોટી સંખ્યા બાદ થાય તો ઋણ મળે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): ભાગાકારમાં જો 'નીચે' ઘાત મોટી હોય, તો જવાબ છેદમાં (અથવા અંશમાં ઋણ) રહે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 40",
+      "question": "$1000 = 10^3$.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> સાચું. <br>કારણ: $10 \\times 10 \\times 10 = 1000$.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): 10 ની ઉપર એટલી ઘાત મૂકો જેટલા એકડાની પાછળ મીંડાં હોય!</p></div>"
+    }
+  ]
+}
