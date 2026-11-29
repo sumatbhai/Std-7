@@ -2153,3 +2153,161 @@ var Std8_Maths_TrueFalse = {
     }
   ]
 }
+,
+"11": {
+  "chapterName": "પ્રકરણ 11",
+  "chapterTitle": "સમપ્રમાણ અને વ્યસ્ત પ્રમાણ",
+  "questionType": "ખરા ખોટા જણાવો",
+  "qa_list": [
+    {
+      "questionNumber": "પ્રશ્ન 1",
+      "question": "જો બે રાશિઓ x અને y માં થતો ફેરફાર એવી રીતે હોય કે જેથી x/y ની કિંમત અચળ રહે, તો x અને y સમપ્રમાણમાં છે તેમ કહેવાય.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> સાચું. </p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 'સમ' એટલે 'સરખું' અને સમપ્રમાણમાં 'ભાગાકાર' હંમેશા સરખો (અચળ) રહે છે. x/y = k.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 2",
+      "question": "જો વાહનની ઝડપ વધારવામાં આવે, તો નિશ્ચિત અંતર કાપવા માટે લાગતો સમય પણ વધે છે.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> ખોટું. કારણ કે ઝડપ વધે તો સમય ઘટે, આ વ્યસ્ત પ્રમાણનું ઉદાહરણ છે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: તમે ગાડી ફાસ્ટ ચલાવો તો ઘરે જલ્દી (ઓછા સમયમાં) પહોંચો ને? એટલે આ વ્યસ્ત સંબંધ છે!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 3",
+      "question": "ખરીદેલ વસ્તુઓની સંખ્યા અને તેની કુલ કિંમત સમપ્રમાણમાં હોય છે.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> સાચું. જેમ વધુ વસ્તુઓ ખરીદો તેમ વધુ પૈસા ચૂકવવા પડે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: એક વધે તો બીજું પણ વધે = સમપ્રમાણ!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 4",
+      "question": "વ્યસ્ત પ્રમાણમાં બે રાશિઓ x અને y નો ગુણાકાર (x × y) અચળ રહે છે.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> સાચું. x₁y₁ = x₂y₂ = k.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: વ્યસ્ત એટલે ગુણાકાર ફિક્સ! (Inverse = Interaction multiplication).</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 5",
+      "question": "જો એક ખેતરમાં કામ કરતા મજૂરોની સંખ્યા વધારવામાં આવે, તો કામ પૂરું કરવા માટે લાગતો સમય વધે છે.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> ખોટું. મજૂરો વધે તો કામ ઝડપથી થાય, એટલે કે સમય ઘટે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: જાજા હાથ રળિયામણા! માણસો વધે તો કામના કલાકો ઘટે (વ્યસ્ત પ્રમાણ).</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 6",
+      "question": "નકશામાં દર્શાવેલ પ્રમાણમાપ એ સમપ્રમાણનું ઉત્તમ ઉદાહરણ છે.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> સાચું. નકશા પરનું અંતર અને વાસ્તવિક અંતરનો ગુણોત્તર હંમેશા સમાન રહે છે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: સ્કેલ માપ હંમેશા 'રેશિયો' (Ratio) પર ચાલે, જે સમપ્રમાણ છે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 7",
+      "question": "કોઈ ચોક્કસ અંતર કાપવા માટે લાગતો સમય અને વાહનની ઝડપ સમપ્રમાણમાં હોય છે.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> ખોટું. આ વ્યસ્ત પ્રમાણમાં હોય છે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ટાઈમ અને સ્પીડ ક્યારેય 'મિત્રો' નથી હોતા, એક વધે તો બીજું ઘટે જ!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 8",
+      "question": "જો x અને y વ્યસ્ત પ્રમાણમાં હોય, તો x₁/y₁ = x₂/y₂ થાય.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> ખોટું. વ્યસ્ત પ્રમાણ માટે x₁y₁ = x₂y₂ થાય.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 'ભાગાકાર' સમપ્રમાણ માટે, 'ગુણાકાર' વ્યસ્ત પ્રમાણ માટે!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 9",
+      "question": "વસ્તી વધે તો વ્યક્તિ દીઠ મળતી જમીનનું ક્ષેત્રફળ પણ વધે છે.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> ખોટું. વસ્તી વધે તો વ્યક્તિ દીઠ મળતી જમીન ઘટે, આ વ્યસ્ત પ્રમાણ છે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ખાનારા વધે તો ભાગમાં આવતું ખાવાનું ઘટે! (વ્યસ્ત સંબંધ).</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 10",
+      "question": "જો x અને y સમપ્રમાણમાં હોય અને x વધે, તો y પણ વધે છે.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> સાચું. સમપ્રમાણમાં બંને રાશિઓ એક જ દિશામાં બદલાય છે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: સમપ્રમાણ એટલે 'સાથે સાથે' વધવું કે ઘટવું.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 11",
+      "question": "બેંકે આપેલું વ્યાજ અને જમા કરાવેલી રકમ સમપ્રમાણમાં હોય છે.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> સાચું. જેટલી વધુ રકમ જમા કરો, તેટલું વધુ વ્યાજ મળે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: રોકાણ વધે તો વળતર વધે - આ સીધી વાત છે!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 12",
+      "question": "પેટ્રોલના લિટર અને તેની કિંમત વ્યસ્ત પ્રમાણમાં હોય છે.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> ખોટું. આ સમપ્રમાણમાં હોય છે; વધુ પેટ્રોલ, વધુ કિંમત.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: પેટ્રોલ પંપ પર જેટલા લિટર વધશે, બિલ પણ તેટલું જ વધશે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 13",
+      "question": "ચોક્કસ જથ્થામાં અનાજ હોય, તો તે વાપરનારા વ્યક્તિઓની સંખ્યા અને અનાજ ચાલવાના દિવસો વ્યસ્ત પ્રમાણમાં છે.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> સાચું. માણસો વધે તો અનાજ ઓછા દિવસ ચાલે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: જમવા વાળા વધે તો થાળી જલ્દી ખાલી થાય!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 14",
+      "question": "જો x = 2 અને y = 10 હોય તથા તેઓ સમપ્રમાણમાં હોય, તો x = 4 હોય ત્યારે y = 20 થાય.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> સાચું. 2/10 = 1/5 અને 4/20 = 1/5. ગુણોત્તર સમાન રહે છે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: x બમણો થયો (2 થી 4), તો y ને પણ બમણો કરો (10 થી 20).</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 15",
+      "question": "જો x અને y વ્યસ્ત પ્રમાણમાં હોય, અને x અડધો થાય, તો y બમણો થાય.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> સાચું. વ્યસ્ત પ્રમાણમાં એક રાશિ જેટલા ભાગની થાય, બીજી તેટલા ગણી થાય.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: વ્યસ્ત એટલે 'ઉલટું' કામ - એક અડધો તો બીજો ડબલ!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 16",
+      "question": "સમય અને કામમાં જો કામનો જથ્થો વધે, તો તેને પૂરો કરવા માટે લાગતો સમય પણ વધે છે (જો કાર્યક્ષમતા અચળ હોય).",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> સાચું. આ સમપ્રમાણનું ઉદાહરણ છે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: લેસન (હોમવર્ક) વધે તો લખવાનો ટાઈમ પણ વધે જ ને!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 17",
+      "question": "એક કાર 60 કિમી/કલાકની ઝડપે 2 કલાકમાં અંતર કાપે છે. જો ઝડપ 30 કિમી/કલાક કરવામાં આવે, તો તે 1 કલાકમાં અંતર કાપશે.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> ખોટું. ઝડપ અડધી થાય તો સમય બમણો (4 કલાક) લાગે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ધીમે ચાલો તો વાર લાગે, વહેલા ન પહોંચાય!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 18",
+      "question": "પાઈપની સંખ્યા અને ટાંકી ભરાવા માટે લાગતો સમય વ્યસ્ત પ્રમાણમાં છે.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> સાચું. વધુ નળ ખોલો તો ટાંકી જલ્દી ભરાય.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: નળ વધે -> સમય ઘટે (વ્યસ્ત).</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 19",
+      "question": "ત્રિજ્યા વધે તો વર્તુળનો પરિઘ ઘટે છે.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> ખોટું. ત્રિજ્યા વધે તો પરિઘ પણ વધે, તે સમપ્રમાણમાં છે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: મોટું પૈડું એટલે મોટો ઘેરાવો!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 20",
+      "question": "જો x/y = 5 હોય, તો x અને y વ્યસ્ત પ્રમાણમાં છે તેમ કહેવાય.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> ખોટું. x/y = અચળ એ સમપ્રમાણની શરત છે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: છેદ (Denominator) માં હોય તો સમપ્રમાણ, બાજુમાં (Multiply) હોય તો વ્યસ્ત!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 21",
+      "question": "વ્યક્તિની ઉંમર અને તેની ઊંચાઈ હંમેશા સમપ્રમાણમાં હોય છે.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> ખોટું. અમુક ઉંમર પછી ઊંચાઈ વધતી નથી, તેથી તે પ્રમાણમાં નથી.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: જો આ સાચું હોત તો 80 વર્ષના દાદા આકાશને અડતા હોત!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 22",
+      "question": "જો 5 પેન ની કિંમત 25 રૂપિયા હોય, તો 10 પેન ની કિંમત 50 રૂપિયા થાય.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> સાચું. પેન ની સંખ્યા બમણી થઈ તો કિંમત પણ બમણી થાય (સમપ્રમાણ).</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 25/5 = 5 (એક પેનનો ભાવ ફિક્સ છે).</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 23",
+      "question": "પ્રમાણમાપ 1 : 50,000 માં, 1 સેમી નકશા પરનું અંતર વાસ્તવમાં 50,000 સેમી દર્શાવે છે.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> સાચું. પ્રમાણમાપ હંમેશા સમાન એકમમાં વાસ્તવિકતા દર્શાવે છે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: નકશો એ નાનું સ્વરૂપ છે, ગુણોત્તર (Ratio) ક્યારેય બદલાતો નથી.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 24",
+      "question": "જો મશીન 2 કલાકમાં 120 બોટલ ભરે, તો 5 કલાકમાં 300 બોટલ ભરે.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> સાચું. 120/2 = 60 બોટલ પ્રતિ કલાક. 60 × 5 = 300.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: સમય વધ્યો તો બોટલ પણ વધશે. ચેક કરો: 120/2 = 300/5.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 25",
+      "question": "વ્યસ્ત પ્રમાણના આલેખ હંમેશા સીધી રેખા (ઉગમબિંદુમાંથી પસાર થતી) હોય છે.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> ખોટું. સમપ્રમાણનો આલેખ સીધી રેખા હોય છે, વ્યસ્ત પ્રમાણનો નહીં.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: સીધી વાત = સમપ્રમાણ; વળાંક વાળી વાત = વ્યસ્ત પ્રમાણ!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 26",
+      "question": "એક મજૂરને 1 દિવસના 300 રૂપિયા મળે, તો 10 દિવસના 3000 રૂપિયા મળે. આ સમપ્રમાણ છે.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> સાચું. દિવસો વધતા પગાર તેટલા જ ગણો વધે છે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: કામના દિવસો અને પગાર હંમેશા સીધા સંબંધમાં હોય.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 27",
+      "question": "જો 10 માણસો એક દીવાલ 4 દિવસમાં બનાવે, તો 20 માણસો તે જ દીવાલ 8 દિવસમાં બનાવશે.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> ખોટું. માણસો બમણા થાય તો સમય અડધો (2 દિવસ) થવો જોઈએ.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: માણસો વધે તો કામ જલ્દી પતે! 10 × 4 = 20 × 2.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 28",
+      "question": "પાર્કિંગમાં ગાડીઓની સંખ્યા અને પાર્કિંગનું ભાડું સામાન્ય રીતે સમપ્રમાણમાં હોય છે.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> સાચું. જેટલી વધુ ગાડીઓ પાર્ક થાય, તેટલું વધુ ભાડું એકઠું થાય.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: સંખ્યા વધી તો કમાણી વધી!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 29",
+      "question": "જો x અને y વ્યસ્ત પ્રમાણમાં હોય, તો x વધતા y ઘટે છે.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> સાચું. વ્યસ્ત પ્રમાણની આ મુખ્ય લાક્ષણિકતા છે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: એક ઉપર જાય, બીજો નીચે આવે = વ્યસ્ત!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 30",
+      "question": "ચોરસની બાજુની લંબાઈ અને તેની પરિમિતિ સમપ્રમાણમાં હોય છે.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> સાચું. P = 4l, અહીં 4 અચળ છે, તેથી P ∝ l.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: બાજુ મોટી કરો તો બધી બાજુનો સરવાળો (પરિમિતિ) પણ મોટો જ થાય.</p></div>"
+    }
+  ]
+}
