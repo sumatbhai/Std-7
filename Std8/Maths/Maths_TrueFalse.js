@@ -2519,3 +2519,111 @@ var Std8_Maths_TrueFalse = {
     }
   ]
 }
+,
+"13": {
+  "chapterName": "પ્રકરણ 13",
+  "chapterTitle": "આલેખનો પરિચય",
+  "questionType": "ખરા ખોટા જણાવો",
+  "qa_list": [
+    {
+      "questionNumber": "પ્રશ્ન 1",
+      "question": "આલેખપત્ર પર દોરેલી આડી રેખાને Y-અક્ષ કહેવાય છે.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> ખોટું. (આલેખપત્ર પર દોરેલી આડી રેખાને X-અક્ષ કહેવાય છે.)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 'આ' એટલે આડી અને 'X' એટલે ક્ષિતિજ (X-અક્ષ). આડું હોય તે X અને ઊભું હોય તે Y.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 2",
+      "question": "ઉગમબિંદુના નિર્દેશાંકો (0, 0) હોય છે.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> સાચું.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ઉગમ એટલે શરૂઆત, અને ગણિતમાં શરૂઆત હંમેશા શૂન્ય (0,0) થી થાય!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 3",
+      "question": "બિંદુ (4, 0) એ Y-અક્ષ પર આવેલું બિંદુ છે.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> ખોટું. (જે બિંદુનો y-નિર્દેશાંકો શૂન્ય હોય તે X-અક્ષ પર હોય.)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: જે જીવતું (non-zero) હોય તેના પર જ બિંદુ બેસે. અહીં 4 એ X છે, તો બિંદુ X-અક્ષ પર જ હોય!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 4",
+      "question": "બિંદુ (0, 5) એ Y-અક્ષ પર આવેલું બિંદુ છે.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> સાચું.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: અહીં X=0 છે અને Y=5 છે, એટલે કે Y જીવંત છે, તો બિંદુ Y-અક્ષ પર જશે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 5",
+      "question": "બિંદુ (3, 2) અને (2, 3) એ આલેખમાં એક જ બિંદુ દર્શાવે છે.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> ખોટું. (ક્રમ બદલાતા બિંદુનું સ્થાન બદલાઈ જાય છે.)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: બિંદુ એટલે ઘરનું સરનામું. 2 જો બ્લોક અને 3 જો માળ એ 3 જો બ્લોક અને 2 જા માળ કરતા અલગ જ હોય!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 6",
+      "question": "સ્તંભ આલેખમાં દરેક સ્તંભની પહોળાઈ એકસરખી રાખવામાં આવે છે.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> સાચું.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: સ્તંભ એટલે થાંભલા, બધા થાંભલા જાડાઈમાં સરખા હોય તો જ આલેખ સારો દેખાય!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 7",
+      "question": "વર્તુળ આલેખને 'પાઈ ચાર્ટ' તરીકે પણ ઓળખવામાં આવે છે.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> સાચું.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ગોળ પાઈ (ખાવાની વાનગી) જેવો આલેખ એટલે 'પાઈ ચાર્ટ'.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 8",
+      "question": "રેખીય આલેખમાં બિંદુઓને જોડતી રેખા હંમેશા વક્ર હોય છે.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> ખોટું. (રેખીય આલેખમાં બિંદુઓને જોડતી રેખા સીધી રેખા હોય છે.)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: નામમાં જ ગુણ છે - 'રેખીય' એટલે 'રેખા' (સીધી લીટી).</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 9",
+      "question": "નિર્દેશાંક (5, 8) માં 8 એ x-નિર્દેશાંક છે.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> ખોટું. (પહેલો અંક x અને બીજો અંક y હોય છે, એટલે અહીં 8 એ y-નિર્દેશાંક છે.)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ABC માં X પહેલા આવે અને Y પછી, તેમ કૌંસમાં પણ X પહેલા અને Y પછી!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 10",
+      "question": "સમય અને તાપમાનના સંબંધને દર્શાવવા માટે રેખીય આલેખ ઉપયોગી છે.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> સાચું.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: સતત બદલાતી માહિતી (જેમ કે તાવ કે શેરબજાર) માટે લીટી વાળો (રેખીય) આલેખ બેસ્ટ!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 11",
+      "question": "X-અક્ષ પરના કોઈ પણ બિંદુનો y-નિર્દેશાંક હંમેશા શૂન્ય હોય છે.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> સાચું.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: જો તમે જમીન (X-અક્ષ) પર ચાલો છો, તો તમારી ઊંચાઈ (Y) શૂન્ય જ ગણાય!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 12",
+      "question": "આલેખમાં સ્વતંત્ર ચલને સામાન્ય રીતે Y-અક્ષ પર દર્શાવવામાં આવે છે.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> ખોટું. (સ્વતંત્ર ચલને સામાન્ય રીતે X-અક્ષ પર દર્શાવવામાં આવે છે.)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: X એ 'ક્ષિતિજ' છે જે પાયો છે, અને પાયો હંમેશા સ્વતંત્ર હોય!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 13",
+      "question": "બિંદુ (0, 0) એ X-અક્ષ અને Y-અક્ષ બંને પર આવેલું બિંદુ છે.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> સાચું.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ચોકડી (Intersection) પર ઊભા હોઈએ તો બંને રસ્તા આપણા જ કહેવાય!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 14",
+      "question": "રેખીય આલેખમાં x-અક્ષ પરનું પ્રમાણમાપ અને y-અક્ષ પરનું પ્રમાણમાપ હંમેશા સરખું હોવું જોઈએ.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> ખોટું. (બંને અક્ષ પર પ્રમાણમાપ જરૂરિયાત મુજબ અલગ હોઈ શકે છે.)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: એક પેન્ટની લંબાઈ અને શર્ટની લંબાઈ સરખી હોવી જરૂરી નથી, તેમ અક્ષોનું પણ છે!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 15",
+      "question": "બિંદુ (7, 4) માં x-અક્ષથી અંતર 4 એકમ છે.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> સાચું. (x-અક્ષથી અંતર એટલે y-નિર્દેશાંકનું મૂલ્ય.)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ઊંધું યાદ રાખો: X થી અંતર = Y ની કિંમત, અને Y થી અંતર = X ની કિંમત!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 16",
+      "question": "બિંદુ (10, 2) એ x-અક્ષની નજીક છે.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> સાચું. (કારણ કે તેનો y-નિર્દેશાંક ઓછો છે.)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: જેનો Y નાનો, તે જમીન (X) ની નજીક!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 17",
+      "question": "સ્તંભ આલેખમાં બે સ્તંભો વચ્ચેની જગ્યા અનિયમિત હોઈ શકે છે.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> ખોટું. (સ્તંભો વચ્ચેની જગ્યા હંમેશા એકસમાન હોવી જોઈએ.)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: શિસ્તમાં ઉભેલી લાઈન જ આલેખમાં સારી લાગે!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 18",
+      "question": "ચોરસની બાજુ અને તેની પરિમિતિ વચ્ચેનો આલેખ રેખીય હોય છે.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> સાચું. (કારણ કે P = 4l, જે એક સુરેખ સમીકરણ છે.)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: જ્યારે એક વધે ત્યારે બીજું પણ તેટલા જ પ્રમાણમાં વધે, ત્યારે લીટી સીધી જ આવે!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 19",
+      "question": "બિંદુ (0, 6) એ ઉગમબિંદુથી 6 એકમ અંતરે x-અક્ષ પર છે.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> ખોટું. (આ બિંદુ Y-અક્ષ પર છે.)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: નિર્દેશાંક (0, 6) માં X પોતે જ શૂન્ય છે, તો તે X-અક્ષ પર કેવી રીતે હોઈ શકે?</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 20",
+      "question": "નિર્દેશાંક પદ્ધતિને કાર્તેઝીયન નિર્દેશાંક પદ્ધતિ તરીકે પણ ઓળખવામાં આવે છે.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> સાચું. (રેને-દ-કાર્તે નામના ગણિતશાસ્ત્રીના નામ પરથી.)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ગણિતનો 'કાર્તિક' એટલે 'કાર્તેઝીયન'!</p></div>"
+    }
+  ]
+}
