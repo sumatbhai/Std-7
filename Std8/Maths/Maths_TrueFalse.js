@@ -2627,3 +2627,161 @@ var Std8_Maths_TrueFalse = {
     }
   ]
 }
+,
+"14": {
+  "chapterName": "પ્રકરણ 14",
+  "chapterTitle": "અવયવીકરણ (Factorisation)",
+  "questionType": "ખરા ખોટા જણાવો",
+  "qa_list": [
+    {
+      "questionNumber": "પ્રશ્ન 1",
+      "question": "7x + 14 ના અવયવો 7(x + 2) છે.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> ખરું. (કારણ: 7x અને 14 માંથી સામાન્ય અવયવ 7 બહાર કાઢતા x + 2 વધે છે.)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: સામાન્ય અવયવ એટલે જે બંને પદમાં હોય તેને બહાર ખેંચી લેવો!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 2",
+      "question": "x² - 9 = (x - 3)(x - 3) થાય.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> ખોટું. (સાચો જવાબ: x² - 9 = (x - 3)(x + 3) થાય.)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: તફાવતની રીતે એક વાર પ્લસ (+) અને એક વાર માઇનસ (-) મૂકવાનું ભૂલશો નહીં.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 3",
+      "question": "12a²b અને 15ab² નો સામાન્ય અવયવ 3ab છે.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> ખરું. (12 અને 15 નો ગુ.સા.અ. 3 છે, અને ચલ માંથી ઓછી ઘાત લેતા ab મળે.)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ચલમાં હંમેશા જે નાની ઘાત હોય તેને જ સામાન્ય લેવી.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 4",
+      "question": "(x + 4)² = x² + 16 થાય.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> ખોટું. (સાચો જવાબ: x² + 8x + 16 થાય, મધ્યમ પદ લખવું જરૂરી છે.)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: (a+b)² માં 'બમણું પહેલું બીજું' પદ ક્યારેય ભૂલવું નહીં!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 5",
+      "question": "10x² ÷ 2x = 5x થાય.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> ખરું. (10/2 = 5 અને x²/x = x થાય.)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ભાગાકારમાં સરખા ચલની ઘાતની બાદબાકી થાય.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 6",
+      "question": "3(x - 4) = 3x - 4 થાય.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> ખોટું. (સાચો જવાબ: 3x - 12 થાય, કારણ કે 3 નો ગુણાકાર 4 સાથે પણ થાય.)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: કૌંસની બહાર બેઠેલો મહેમાન અંદરના દરેક સભ્યને મળવો જોઈએ!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 7",
+      "question": "x² + 5x + 6 ના અવયવો (x + 2)(x + 3) છે.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> ખરું. (3 + 2 = 5 અને 3 × 2 = 6 થાય.)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ગુણાકાર છેલ્લું પદ અને સરવાળો મધ્યમ પદ થવો જોઈએ.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 8",
+      "question": "(2x)² = 2x² થાય.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> ખોટું. (સાચો જવાબ: 4x² થાય, કારણ કે 2 નો પણ વર્ગ થાય.)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: આખા કૌંસનો વર્ગ હોય ત્યારે સંખ્યા અને અક્ષર બંનેનો વર્ગ કરો.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 9",
+      "question": "4x/4x = 0 થાય.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> ખોટું. (સાચો જવાબ: 1 થાય, સમાન પદોના ભાગાકારનું પરિણામ 1 મળે.)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: અંશ અને છેદ સરખા તો જવાબ હંમેશા 1, ઝીરો નહીં!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 10",
+      "question": "a² - 2ab + b² એ (a - b)² નું વિસ્તરણ છે.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> ખરું. (આ દ્વિપદીના વર્ગનું પ્રમાણિત નિત્યસમ છે.)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: વચ્ચે માઇનસ તો મધ્યમ પદ માઇનસ, છેલ્લું તો હંમેશા પ્લસ જ રહે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 11",
+      "question": "(-3x) × (-2y) = -6xy થાય.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> ખોટું. (સાચો જવાબ: 6xy થાય, માઇનસ × માઇનસ = પ્લસ થાય.)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: બે વાર માઇનસ એટલે દુશ્મનનો દુશ્મન દોસ્ત (પ્લસ)!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 12",
+      "question": "(3x + 2) / 3x = 2 થાય.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> ખોટું. (અંશમાં સરવાળો હોવાથી પદો સીધા ઉડાવી શકાય નહીં.)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: પ્લસ કે માઇનસની દિવાલ હોય તો છેદ ઉડે નહીં, પહેલા દીવાલ તોડો (અલગ કરો)!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 13",
+      "question": "x² - 16 ના અવયવો (x - 4)(x + 4) છે.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> ખરું. (તફાવતની રીત: x નો વર્ગ અને 4 નો વર્ગ.)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: બે વર્ગો વચ્ચે બાદબાકી દેખાય એટલે એક વાર - અને એક વાર +.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 14",
+      "question": "જો x = -3 હોય, તો x² = -9 થાય.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> ખોટું. (સાચો જવાબ: (-3)² = 9 થાય, કોઈપણ સંખ્યાનો વર્ગ ક્યારેય ઋણ ન હોય.)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: વર્ગ હંમેશા પોઝિટિવ (ધન) જ હોય!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 15",
+      "question": "z² + 6z + 9 એ પૂર્ણવર્ગ ત્રિપદી છે.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> ખરું. (તે (z + 3)² નું વિસ્તરણ છે.)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: છેલ્લું પદ પૂર્ણવર્ગ હોય અને મધ્યમ પદ = 2 × √પ્રથમ × √અંતિમ હોય તો તે પૂર્ણવર્ગ છે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 16",
+      "question": "7x - 7 = 7(x - 0) લખી શકાય.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> ખોટું. (સાચો જવાબ: 7(x - 1) થાય, 7/7 = 1 વધે.)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: જ્યારે આખું પદ કોમન નીકળે ત્યારે ત્યાં 'એકડો' (1) વધે જ!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 17",
+      "question": "x² + x = x(x + 1) થાય.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> ખરું. (સામાન્ય અવયવ x કાઢતા.)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: સામાન્ય લેતી વખતે કૌંસનો ગુણાકાર કરી ચેક કરી લેવું.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 18",
+      "question": "(a - b)² = a² - b² થાય.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> ખોટું. (સાચો જવાબ: a² - 2ab + b² થાય.)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: આખું ઘર (કૌંસ) બદલાય ત્યારે અંદરની બધી જ વસ્તુઓ (નિત્યસમ) બદલાય!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 19",
+      "question": "4y² - 12y + 9 ના અવયવો (2y - 3)² છે.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> ખરું. (કારણ કે (2y)² = 4y², (3)² = 9 અને 2(2y)(3) = 12y.)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: પહેલા અને છેલ્લાનું વર્ગમૂળ કાઢી વચ્ચેનું ચિહ્ન મૂકી દો.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 20",
+      "question": "5x + x = 5x² થાય.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> ખોટું. (સાચો જવાબ: 6x થાય, આ સરવાળો છે ગુણાકાર નથી.)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: સરવાળામાં સહગુણકોનો સરવાળો થાય, ઘાતનો નહીં.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 21",
+      "question": "અવયવીકરણ એ વિસ્તરણની ઉલટી પ્રક્રિયા છે.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> ખરું. (વિસ્તરણમાં કૌંસ છોડવામાં આવે છે, અવયવીકરણમાં કૌંસ બનાવવામાં આવે છે.)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ખોલવું એટલે વિસ્તરણ, ભેગું કરવું એટલે અવયવીકરણ!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 22",
+      "question": "24xy²z ÷ 6yz = 4xy થાય.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> ખરું. (24/6 = 4, x એમનેમ, y²/y = y, અને z/z = 1.)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ઉપર-નીચે સમાન અક્ષરોને કટ (Cut) કરો.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 23",
+      "question": "x² + 7x + 10 ના અવયવો (x + 5)(x + 2) છે.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> ખરું. (5 + 2 = 7 અને 5 × 2 = 10.)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 10 કયા ઘડિયામાં આવે? 5 દૂ 10! અને 5+2 = 7 મળી ગયું!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 24",
+      "question": "m² - 25 = (m - 5)(m - 5) થાય.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> ખોટું. (સાચો જવાબ: (m - 5)(m + 5) થાય.)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: બાદબાકીના ચિહ્ન વખતે હંમેશા એક કૌંસમાં પ્લસ અને બીજામાં માઇનસ જ આવે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 25",
+      "question": "3x(x - y) = 3x² - 3xy થાય.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> ખરું. (3x નો અંદરના બંને પદો સાથે ગુણાકાર થયો છે.)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ગુણાકાર કરતી વખતે અક્ષર સમાન હોય તો ઘાત વધે!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 26",
+      "question": "9x² - 1 ના અવયવો (3x - 1)(3x + 1) છે.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> ખરું. (9x² નું વર્ગમૂળ 3x અને 1 નું 1 થાય.)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: સંખ્યાનું વર્ગમૂળ કાઢવાનું ક્યારેય ભૂલવું નહીં!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 27",
+      "question": "(x + a)(x + b) = x² + (a + b)x + ab.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> ખરું. (આ પ્રમાણિત નિત્યસમ છે.)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: સરવાળો વચ્ચે, ગુણાકાર છેલ્લે!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 28",
+      "question": "15a + 20b માં સામાન્ય અવયવ 5 છે.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> ખરું. (15 અને 20 બંને 5 ના ઘડિયામાં આવે છે.)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: મોટામાં મોટી સંખ્યા શોધો જે બંનેને ભાગી શકે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 29",
+      "question": "p² - 10p + 25 = (p - 5)² થાય.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> ખરું. (પહેલાનું વર્ગમૂળ p, છેલ્લાનું 5, વચ્ચે માઇનસ.)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 25 એ 5 નો વર્ગ છે અને 5 ના બમણા 10 થાય છે, એટલે ઓકે!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 30",
+      "question": "(y - 3)² = y² - 9 થાય.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> ખોટું. (સાચો જવાબ: y² - 6y + 9 થાય.)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: હોલ સ્ક્વેર (Whole Square) માં હંમેશા 3 પદ મળે!</p></div>"
+    }
+  ]
+}
