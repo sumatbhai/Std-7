@@ -81,3 +81,161 @@ var Std8_Maths_MatchPairs = {
     }
   ]
 }
+,
+"2": {
+  "chapterName": "પ્રકરણ 2",
+  "chapterTitle": "એકચલ રેખીય સમીકરણો",
+  "questionType": "જોડકાં જોડો",
+  "qa_list": [
+    {
+      "questionNumber": "પ્રશ્ન 1",
+      "question": "જોડકાં જોડો: <br> (A) x + 5 = 12 <br> (B) x - 3 = 10",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (A) → x = 7, (B) → x = 13</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: પક્ષાંતરનો નિયમ - '+' હોય તો સામે જાય તો '-' થાય અને '-' હોય તો '+' થાય!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 2",
+      "question": "જોડકાં જોડો: <br> (A) 2x = 10 <br> (B) x/3 = 4",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (A) → x = 5, (B) → x = 12</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ગુણાકારમાં હોય તે ભાગાકારમાં જાય અને ભાગાકારમાં હોય તે ગુણાકારમાં જાય.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 3",
+      "question": "જોડકાં જોડો: <br> (A) 3x - 1 = 8 <br> (B) 2x + 4 = 10",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (A) → x = 3, (B) → x = 3</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: પહેલા સરવાળા-બાદબાકી દૂર કરો, પછી જ ગુણાકાર-ભાગાકારનો વારો લેવો.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 4",
+      "question": "જોડકાં જોડો: <br> (A) x ના પાંચ ગણામાં 2 ઉમેરતા 17 મળે <br> (B) x ના ચોથા ભાગમાંથી 1 બાદ કરતા 5 મળે",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (A) → 5x + 2 = 17, (B) → x/4 - 1 = 5</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 'ગણા' એટલે ગુણાકાર અને 'ભાગ' એટલે ભાગાકાર!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 5",
+      "question": "જોડકાં જોડો: <br> (A) 7x = 21 <br> (B) x/7 = 3",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (A) → x = 3, (B) → x = 21</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: યાદ રાખો, જે છેદમાં હોય તે સામે અંશમાં જાય!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 6",
+      "question": "જોડકાં જોડો: <br> (A) x + x + 1 + x + 2 = 30 <br> (B) x + x + 2 + x + 4 = 30",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (A) → ત્રણ ક્રમિક પૂર્ણાંકોનો સરવાળો 30, (B) → ત્રણ ક્રમિક બેકી સંખ્યાઓનો સરવાળો 30</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ક્રમિક પૂર્ણાંક હોય તો 1-1 ઉમેરવા, ક્રમિક એકી/બેકી હોય તો 2-2 ઉમેરવા.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 7",
+      "question": "જોડકાં જોડો: <br> (A) 2y + 9 = 4 <br> (B) y/2 + 3 = 1",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (A) → y = -2.5, (B) → y = -4</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: જવાબ ઋણ (Minus) માં પણ આવી શકે છે, ગભરાવું નહીં!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 8",
+      "question": "જોડકાં જોડો: <br> (A) લંબચોરસની પરિમિતિ <br> (B) લંબચોરસનું ક્ષેત્રફળ",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (A) → 2(લંબાઈ + પહોળાઈ), (B) → લંબાઈ × પહોળાઈ</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: પરિમિતિ એટલે બધી બાજુનો સરવાળો, માટે 2 કૌંસમાં (l + b).</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 9",
+      "question": "જોડકાં જોડો: <br> (A) 15/4 - 7x = 9 <br> (B) x/3 + 5/2 = -3/2",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (A) → x = -3/4, (B) → x = -12</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: અપૂર્ણાંક વાળા પદોમાં છેદનો લસાઅ લઈ આખા સમીકરણને ગુણી નાખવાથી ગણતરી સરળ બને છે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 10",
+      "question": "જોડકાં જોડો: <br> (A) 5x = 25 <br> (B) x + 5 = 25",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (A) → x = 5, (B) → x = 20</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: સરવાળો હોય તો બાદબાકી થાય, ગુણાકાર હોય તો ભાગાકાર થાય.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 11",
+      "question": "જોડકાં જોડો: <br> (A) x/2 = 7 <br> (B) 2/x = 1 (જ્યાં x ≠ 0)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (A) → x = 14, (B) → x = 2</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ચોકડી ગુણાકાર (Cross Multiplication) હંમેશા કામ લાગે!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 12",
+      "question": "જોડકાં જોડો: <br> (A) રેખીય પદાવલિની મહત્તમ ઘાત <br> (B) દ્વિઘાત પદાવલિની મહત્તમ ઘાત",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (A) → 1, (B) → 2</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 'રેખીય' એટલે હંમેશા ઘાત 1 જ હોય.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 13",
+      "question": "જોડકાં જોડો: <br> (A) x/3 + 1 = 7/15 <br> (B) x/2 - 1/4 = 1/2",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (A) → x = -8/5, (B) → x = 3/2</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: અચલ પદને એક તરફ લાવી લસાઅ લેવાથી ભૂલ ઓછી પડશે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 14",
+      "question": "જોડકાં જોડો: <br> (A) બે સંખ્યાનો ગુણોત્તર 5:3 અને તફાવત 18 <br> (B) બે સંખ્યાનો સરવાળો 95 અને એક બીજી કરતા 15 વધારે",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (A) → 5x - 3x = 18, (B) → x + (x + 15) = 95</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ગુણોત્તર આપ્યો હોય ત્યારે સંખ્યા સાથે 'x' ધારી લેવો (જેમ કે 5x અને 3x).</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 15",
+      "question": "જોડકાં જોડો: <br> (A) 2x - 3 = x + 2 <br> (B) 5x + 9 = 5 + 3x",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (A) → x = 5, (B) → x = -2</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ચલ વાળા પદો ડાબી બાજુ અને અચલ પદો જમણી બાજુ ભેગા કરો.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 16",
+      "question": "જોડકાં જોડો: <br> (A) 8x + 4 = 3(x - 1) + 7 <br> (B) 4z + 3 = 6 + 2z",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (A) → x = 0, (B) → z = 3/2</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: કૌંસ ખોલતી વખતે બહારની સંખ્યાને અંદરના દરેક પદ સાથે ગુણવી.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 17",
+      "question": "જોડકાં જોડો: <br> (A) x = 4/5 (x + 10) <br> (B) 2x/3 + 1 = 7x/15 + 3",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (A) → x = 40, (B) → x = 10</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: છેદ ઉડાડવા માટે બંને બાજુ લસાઅ વડે ગુણવા એ સૌથી ફાસ્ટ રીત છે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 18",
+      "question": "જોડકાં જોડો: <br> (A) 2y + 5/3 = 26/3 - y <br> (B) 3m = 5m - 8/5",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (A) → y = 7/3, (B) → m = 4/5</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: જ્યારે છેદ સમાન હોય ત્યારે અંશની સીધી બાદબાકી કરી શકાય.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 19",
+      "question": "જોડકાં જોડો: <br> (A) સાહિલની માતાની ઉંમર સાહિલની ઉંમરના 3 ગણા છે <br> (B) 5 વર્ષ પછી સાહિલની માતાની ઉંમર",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (A) → 3x, (B) → 3x + 5</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 'પહેલા' ની ઉંમર માટે બાદબાકી (-) અને 'પછી' ની ઉંમર માટે સરવાળો (+) કરવો.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 20",
+      "question": "જોડકાં જોડો: <br> (A) (x - 5)/3 = (x - 3)/5 <br> (B) 3t - 2 = 2t + 3",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (A) → x = 8, (B) → t = 5</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: જ્યારે બંને બાજુ આખાના છેદમાં સંખ્યા હોય ત્યારે ચોકડી ગુણાકાર કરવો.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 21",
+      "question": "જોડકાં જોડો: <br> (A) 0.25(4f - 3) = 0.05(10f - 9) <br> (B) m - (m - 1)/2 = 1 - (m - 2)/3",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (A) → f = 0.6, (B) → m = 7/5</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: દશાંશ સંખ્યા દૂર કરવા માટે 10, 100 કે 1000 વડે ગુણી શકાય.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 22",
+      "question": "જોડકાં જોડો: <br> (A) રેખીય સમીકરણમાં ચલની મહત્તમ ઘાત <br> (B) રેખીય પદાવલિમાં ચલની સંખ્યા",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (A) → 1, (B) → 1 (આ પ્રકરણ માટે)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ચેપ્ટરનું નામ જ છે 'એકચલ' એટલે કે ચલ પણ 1 અને ઘાત પણ 1!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 23",
+      "question": "જોડકાં જોડો: <br> (A) 11 ના ત્રણ ક્રમિક ગુણિતોનો સરવાળો 363 <br> (B) 8 ના ત્રણ ક્રમિક ગુણિતોનો સરવાળો 888",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (A) → x + (x+11) + (x+22) = 363, (B) → x + (x+8) + (x+16) = 888</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ગુણિત એટલે જેનો ઘડિયો હોય તેટલો તફાવત રાખવો.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 24",
+      "question": "જોડકાં જોડો: <br> (A) x/2 - 1/5 = x/3 + 1/4 <br> (B) n/2 - 3n/4 + 5n/6 = 21",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (A) → x = 27/10, (B) → n = 36</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 2, 4, 6 નો લસાઅ 12 થાય. લસાઅ લેવાથી છેદ ઉડી જશે!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 25",
+      "question": "જોડકાં જોડો: <br> (A) x - 5 = 0 નો ઉકેલ <br> (B) x + 5 = 0 નો ઉકેલ",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (A) → 5, (B) → -5</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: બરાબરની પહેલે પાર જાય તો નિશાની બદલાય!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 26",
+      "question": "જોડકાં જોડો: <br> (A) 10x = 2 <br> (B) 2x = 10",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (A) → x = 1/5, (B) → x = 5</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: અંશ અને છેદમાં ઉતાવળ ના કરવી, જે x સાથે ગુણાયેલ છે તે જ છેદમાં જશે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 27",
+      "question": "જોડકાં જોડો: <br> (A) પિતાની ઉંમર પુત્ર કરતા 20 વર્ષ વધુ <br> (B) પિતાની ઉંમર પુત્ર કરતા 3 ગણી",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (A) → x + 20, (B) → 3x</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 'વધુ' હોય તો (+) અને 'ગણી' હોય તો (×).</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 28",
+      "question": "જોડકાં જોડો: <br> (A) બે સંખ્યાનો ગુણોત્તર 2:3 <br> (B) બે સંખ્યાનો ગુણોત્તર 7:9",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (A) → 2x અને 3x, (B) → 7x અને 9x</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ગુણોત્તર હંમેશા x સાથે જોડી દેવો.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 29",
+      "question": "જોડકાં જોડો: <br> (A) x + 1/x = 2 એ કેવું સમીકરણ છે? <br> (B) 2x + 3 = 7 એ કેવું સમીકરણ છે?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (A) → રેખીય નથી, (B) → રેખીય છે</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: જો ચલ છેદમાં હોય તો તે રેખીય સમીકરણ ન કહેવાય.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 30",
+      "question": "જોડકાં જોડો: <br> (A) 6x = 12 <br> (B) 6 + x = 12",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (A) → x = 2, (B) → x = 6</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: નિશાની ન હોય તો ગુણાકાર સમજવો અને '+' હોય તો સરવાળો.</p></div>"
+    }
+  ]
+}
