@@ -405,3 +405,86 @@ var Std8_Maths_MatchPairs = {
     }
   ]
 }
+,
+"5": {
+  "chapterName": "પ્રકરણ 5",
+  "chapterTitle": "વર્ગ અને વર્ગમૂળ",
+  "questionType": "જોડકાં જોડો",
+  "qa_list": [
+    {
+      "questionNumber": "પ્રશ્ન 1",
+      "question": "વિભાગ A (સંખ્યા) - વિભાગ B (વર્ગ) \n(1) 11 \n(2) 13 \n(3) 14 \n(4) 16 \n--- \n(A) 169 \n(B) 196 \n(C) 121 \n(D) 256",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (1)-C, (2)-A, (3)-B, (4)-D</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 11 થી 20 ના વર્ગ મોઢે રાખવા પરીક્ષામાં સમય બચાવે છે. ખાસ કરીને 13 (169) અને 14 (196) માં અંકો ઉલટ-સુલટ ન થાય તેનું ધ્યાન રાખવું!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 2",
+      "question": "વિભાગ A (સંખ્યા) - વિભાગ B (એકમનો અંક) \n(1) 272 \n(2) 799 \n(3) 3853 \n(4) 1234 \n--- \n(A) 1 \n(B) 4 \n(C) 6 \n(D) 9",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (1)-B, (2)-A, (3)-D, (4)-C</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: સંખ્યાના છેલ્લા અંકનો વર્ગ કરો. જે જવાબ આવે તેનો એકમનો અંક એ જ આખી સંખ્યાના વર્ગનો એકમનો અંક હશે. (દા.ત. 2^2=4, 9^2=81 માં 1)</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 3",
+      "question": "વિભાગ A (પૂર્ણ વર્ગ સંખ્યા) - વિભાગ B (વર્ગમૂળ) \n(1) 625 \n(2) 441 \n(3) 841 \n(4) 729 \n--- \n(A) 21 \n(B) 29 \n(C) 25 \n(D) 27",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (1)-C, (2)-A, (3)-B, (4)-D</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: જે સંખ્યાનો એકમનો અંક 5 હોય તેનો વર્ગ હંમેશા 25 માં અંત પામે છે (25^2 = 625).</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 4",
+      "question": "વિભાગ A (ક્રમિક વર્ગ સંખ્યા) - વિભાગ B (વચ્ચે આવતી સંખ્યાઓ) \n(1) 12^2 અને 13^2 \n(2) 9^2 અને 10^2 \n(3) 25^2 અને 26^2 \n(4) 100^2 અને 101^2 \n--- \n(A) 18 \n(B) 24 \n(C) 200 \n(D) 50",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (1)-B, (2)-A, (3)-D, (4)-C</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: n^2 અને (n+1)^2 ની વચ્ચે કુલ '2n' સંખ્યાઓ હોય. એટલે કે નાની સંખ્યાને 2 વડે ગુણી નાખો!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 5",
+      "question": "વિભાગ A (પાયથાગોરિયન ત્રિપુટી) - વિભાગ B (સભ્યો) \n(1) જો 2m = 6 હોય તો \n(2) જો 2m = 8 હોય તો \n(3) જો 2m = 14 હોય તો \n(4) જો 2m = 16 હોય તો \n--- \n(A) 8, 15, 17 \n(B) 14, 48, 50 \n(C) 6, 8, 10 \n(D) 16, 63, 65",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (1)-C, (2)-A, (3)-B, (4)-D</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: પાયથાગોરિયન ત્રિપુટી માટે (2m, m^2-1, m^2+1) સૂત્ર વાપરવું. જો 2m=6, તો m=3. માટે 3^2-1=8 અને 3^2+1=10.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 6",
+      "question": "વિભાગ A (દશાંશ સંખ્યાનો વર્ગ) - વિભાગ B (જવાબ) \n(1) (1.2)^2 \n(2) (0.5)^2 \n(3) (0.09)^2 \n(4) (1.5)^2 \n--- \n(A) 0.25 \n(B) 2.25 \n(C) 1.44 \n(D) 0.0081",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (1)-C, (2)-A, (3)-D, (4)-B</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: દશાંશ ચિન્હ ભૂલીને વર્ગ કરો, પછી મૂળ રકમમાં જેટલા દશાંશ સ્થળ હોય તેનાથી બમણા સ્થળ જવાબમાં કાપો.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 7",
+      "question": "વિભાગ A (એકમનો અંક) - વિભાગ B (વર્ગનો એકમનો અંક ન હોઈ શકે) \n(1) સંખ્યાનો એકમનો અંક 2 હોય \n(2) સંખ્યાનો એકમનો અંક 3 હોય \n(3) સંખ્યાનો એકમનો અંક 7 હોય \n(4) સંખ્યાનો એકમનો અંક 8 હોય \n--- \n(A) ક્યારેય પૂર્ણ વર્ગ ન હોય \n(B) હંમેશા એકમનો અંક 9 આપે \n(C) હંમેશા એકમનો અંક 4 આપે \n(D) હંમેશા એકમનો અંક 9 આપે",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (1)-C, (2)-B, (3)-D, (4)-A (નોંધ: 2,3,7,8 એકમનો અંક હોય તેવી સંખ્યા પૂર્ણવર્ગ ન હોય)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: યાદ રાખો '2, 3, 7, 8' જે સંખ્યાના છેડે હોય તે ક્યારેય પણ પૂર્ણવર્ગ સંખ્યા ન હોય!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 8",
+      "question": "વિભાગ A (સંખ્યા) - વિભાગ B (વર્ગમૂળમાં અંકોની સંખ્યા) \n(1) 64 \n(2) 144 \n(3) 4489 \n(4) 27225 \n--- \n(A) 2 \n(B) 1 \n(C) 3 \n(D) 2",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (1)-B, (2)-D, (3)-A, (4)-C</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: સંખ્યા પર જોડી બનાવો (Bar મૂકો). જેટલા Bar (લીટી) બને એટલા અંકો વર્ગમૂળમાં હોય.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 9",
+      "question": "વિભાગ A (ક્રમિક એકી સંખ્યાનો સરવાળો) - વિભાગ B (સરવાળો) \n(1) 1+3+5+7 \n(2) 1+3+5+7+9+11 \n(3) 1+3+5 \n(4) પ્રથમ 10 એકી સંખ્યા \n--- \n(A) 36 \n(B) 100 \n(C) 16 \n(D) 9",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (1)-C, (2)-A, (3)-D, (4)-B</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: પ્રથમ n ક્રમિક એકી સંખ્યાનો સરવાળો = n^2. જેટલી સંખ્યા હોય તેનો વર્ગ કરી દો!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 10",
+      "question": "વિભાગ A (વર્ગમૂળ શોધો) - વિભાગ B (જવાબ) \n(1) √1.21 \n(2) √0.04 \n(3) √0.0016 \n(4) √0.81 \n--- \n(A) 0.2 \n(B) 0.9 \n(C) 1.1 \n(D) 0.04",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (1)-C, (2)-A, (3)-D, (4)-B</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: વર્ગમૂળમાં દશાંશ સ્થળ અડધા થઈ જાય. જો રકમમાં 2 પોઈન્ટ હોય તો જવાબમાં 1 પોઈન્ટ આવે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 11",
+      "question": "વિભાગ A (સંખ્યા) - વિભાગ B (વર્ગનો એકમનો અંક) \n(1) 1057 \n(2) 23453 \n(3) 7928 \n(4) 55555 \n--- \n(A) 9 \n(B) 4 \n(C) 5 \n(D) 9",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (1)-D, (2)-A, (3)-B, (4)-C</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 7 નો વર્ગ 49 (9), 3 નો 9, 8 નો 64 (4) અને 5 નો 25 (5). છેલ્લો અંક જ પકડવો!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 12",
+      "question": "વિભાગ A (સંખ્યા) - વિભાગ B (25 નો વર્ગ કરવાની રીત) \n(1) 25^2 \n(2) 35^2 \n(3) 75^2 \n(4) 95^2 \n--- \n(A) 1225 \n(B) 9025 \n(C) 625 \n(D) 5625",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (1)-C, (2)-A, (3)-D, (4)-B</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: જેનો એકમનો અંક 5 હોય તેનો વર્ગ: 5 નો 25 છેલ્લે લખો, અને આગળના અંકને તેની પછીની સંખ્યા સાથે ગુણો (75 માટે: 7x8 = 56, જવાબ 5625).</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 13",
+      "question": "વિભાગ A (પૂર્ણ વર્ગ સંખ્યા) - વિભાગ B (વર્ગમૂળ) \n(1) 1600 \n(2) 90000 \n(3) 400 \n(4) 2500 \n--- \n(A) 300 \n(B) 40 \n(C) 50 \n(D) 20",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (1)-B, (2)-A, (3)-D, (4)-C</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: શૂન્યવાળી સંખ્યામાં વર્ગમૂળ કાઢતી વખતે શૂન્યની સંખ્યા અડધી કરી નાખવી.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 14",
+      "question": "વિભાગ A (સંખ્યાનો વર્ગ) - વિભાગ B (વિશેષતા) \n(1) એકી સંખ્યાનો વર્ગ \n(2) બેકી સંખ્યાનો વર્ગ \n(3) 10 નો વર્ગ \n(4) 0.1 નો વર્ગ \n--- \n(A) હંમેશા બેકી હોય \n(B) 0.01 \n(C) હંમેશા એકી હોય \n(D) 100",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (1)-C, (2)-A, (3)-D, (4)-B</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: એકીનો વર્ગ એકી અને બેકીનો વર્ગ બેકી - આ નિયમ ક્યારેય ભુલાવો ન જોઈએ!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 15",
+      "question": "વિભાગ A (વર્ગમૂળ) - વિભાગ B (સંખ્યા) \n(1) 18 \n(2) 19 \n(3) 22 \n(4) 30 \n--- \n(A) 484 \n(B) 900 \n(C) 324 \n(D) 361",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (1)-C, (2)-D, (3)-A, (4)-B</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: વર્ગ એટલે પાવર 2. જો તમને 1 થી 30 ના વર્ગ આવડતા હશે તો ગણિતના અડધા પ્રકરણો રમકડાં જેવા લાગશે!</p></div>"
+    }
+  ]
+}
