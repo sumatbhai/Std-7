@@ -239,3 +239,86 @@ var Std8_Maths_MatchPairs = {
     }
   ]
 }
+,
+"3": {
+  "chapterName": "પ્રકરણ 3",
+  "chapterTitle": "ચતુષ્કોણની સમજ",
+  "questionType": "જોડકાં જોડો",
+  "qa_list": [
+    {
+      "questionNumber": "પ્રશ્ન 1",
+      "question": "વિભાગ A ને વિભાગ B સાથે જોડો: \nવિભાગ A: (1) ચતુષ્કોણના અંદરના બધા ખૂણાનો સરવાળો, (2) ત્રિકોણના અંદરના બધા ખૂણાનો સરવાળો \nવિભાગ B: (A) 180°, (B) 360°, (C) 540°",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (1) - B, (2) - A</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ખૂણાનો સરવાળો શોધવા માટે (n-2) × 180° સૂત્ર યાદ રાખો. ચતુષ્કોણ માટે n=4 એટલે 2 × 180 = 360°!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 2",
+      "question": "વિભાગ A ને વિભાગ B સાથે જોડો: \nવિભાગ A: (1) નિયમિત પંચકોણના અંદરના ખૂણાનો સરવાળો, (2) નિયમિત ષટ્કોણના અંદરના ખૂણાનો સરવાળો \nવિભાગ B: (A) 720°, (B) 540°, (C) 900°",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (1) - B, (2) - A</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: પંચકોણ એટલે 3 ત્રિકોણ (3 × 180 = 540) અને ષટ્કોણ એટલે 4 ત્રિકોણ (4 × 180 = 720). બસ 180 ઉમેરતા જાવ!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 3",
+      "question": "વિભાગ A ને વિભાગ B સાથે જોડો: \nવિભાગ A: (1) બહિર્મુખ ચતુષ્કોણ, (2) અંતર્મુખ ચતુષ્કોણ \nવિભાગ B: (A) ઓછામાં ઓછો એક ખૂણો 180° થી વધુ, (B) બધા ખૂણા 180° થી ઓછા, (C) ત્રણ બાજુઓ",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (1) - B, (2) - A</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: બહિર્મુખ એટલે જે બહારની તરફ ખૂલે અને અંતર્મુખ એટલે જેમાં 'ગુફા' (ખૂણો અંદર દબાયેલો) જેવું બને.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 4",
+      "question": "વિભાગ A ને વિભાગ B સાથે જોડો: \nવિભાગ A: (1) સમાંતરબાજુ ચતુષ્કોણના પાસપાસેના ખૂણા, (2) સમાંતરબાજુ ચતુષ્કોણના સામસામેના ખૂણા \nવિભાગ B: (A) સમાન હોય છે, (B) પૂરક (180°) હોય છે, (C) કોટિકોણ હોય છે",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (1) - B, (2) - A</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: સમાંતરબાજુ ચતુષ્કોણમાં 'સા-સા' સમાન (સામસામે સમાન) અને 'પા-પા' પૂરક (પાસપાસે પૂરક) હોય!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 5",
+      "question": "વિભાગ A ને વિભાગ B સાથે જોડો: \nવિભાગ A: (1) ચોરસના વિકર્ણો, (2) લંબચોરસના વિકર્ણો \nવિભાગ B: (A) માત્ર પરસ્પર દુભાગે, (B) સમાન લંબાઈના અને પરસ્પર કાટખૂણે દુભાગે, (C) માત્ર સમાન લંબાઈના",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (1) - B, (2) - C</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ચોરસ 'ઓલ-રાઉન્ડર' છે, એટલે તેના વિકર્ણોમાં સમાનતા અને કાટખૂણો બંને ગુણ હોય!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 6",
+      "question": "વિભાગ A ને વિભાગ B સાથે જોડો: \nવિભાગ A: (1) કોઈપણ બહુકોણના બહારના ખૂણાનો સરવાળો, (2) સમબાજુ ચતુષ્કોણની બધી બાજુઓ \nવિભાગ B: (A) 180°, (B) 360°, (C) સમાન લંબાઈની",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (1) - B, (2) - C</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: બહારના ખૂણા માટે આકૃતિ ગમે તે હોય, સરવાળો હંમેશા 360° જ થાય. (Universal Rule!)</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 7",
+      "question": "વિભાગ A ને વિભાગ B સાથે જોડો: \nવિભાગ A: (1) પતંગાકાર ચતુષ્કોણ, (2) સમલંબ ચતુષ્કોણ \nવિભાગ B: (A) સામસામેની બાજુની એક જ જોડ સમાંતર, (B) પાસપાસેની બાજુની બે જોડ સમાન, (C) બધી બાજુ સમાન",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (1) - B, (2) - A</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: પતંગ આકાશમાં ઊડે ત્યારે પાંખો (પાસપાસેની બાજુ) સરખી હોય અને સમલંબમાં 'લંબ' એટલે એક જ સમાંતર જોડ!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 8",
+      "question": "વિભાગ A ને વિભાગ B સાથે જોડો: \nવિભાગ A: (1) n બાજુવાળા બહુકોણના અંદરના ખૂણાનો સરવાળો, (2) નિયમિત બહુકોણના દરેક બહારના ખૂણાનું માપ \nવિભાગ B: (A) 360° / n, (B) (n-2) × 180°, (C) 180° / n",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (1) - B, (2) - A</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: બહારનો ખૂણો શોધવા કુલ 360 ને બાજુની સંખ્યા n વડે ભાગી નાખો!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 9",
+      "question": "વિભાગ A ને વિભાગ B સાથે જોડો: \nવિભાગ A: (1) સમબાજુ ચતુષ્કોણના વિકર્ણો, (2) સમાંતરબાજુ ચતુષ્કોણના વિકર્ણો \nવિભાગ B: (A) પરસ્પર કાટખૂણે દુભાગે, (B) માત્ર પરસ્પર દુભાગે, (C) સમાન લંબાઈના જ હોય",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (1) - A, (2) - B</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 'સમબાજુ' માં 'કાટખૂણો' વધારાનો ગુણ છે, જ્યારે સા.બા.ચ. માં માત્ર દુભાગે છે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 10",
+      "question": "વિભાગ A ને વિભાગ B સાથે જોડો: \nવિભાગ A: (1) જેની 3 બાજુઓ સમાન હોય, (2) જેની 4 બાજુઓ સમાન હોય \nવિભાગ B: (A) નિયમિત ચતુષ્કોણ (ચોરસ), (B) સમબાજુ ત્રિકોણ, (C) પંચકોણ",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (1) - B, (2) - A</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: નિયમિત એટલે બધી બાજુ અને બધા ખૂણા સરખા. 3 બાજુ એટલે ત્રિકોણ, 4 બાજુ એટલે ચોરસ!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 11",
+      "question": "વિભાગ A ને વિભાગ B સાથે જોડો: \nવિભાગ A: (1) નવકોણ (n=9) ના અંદરના ખૂણાનો સરવાળો, (2) અષ્ટકોણ (n=8) ના અંદરના ખૂણાનો સરવાળો \nવિભાગ B: (A) 1080°, (B) 1260°, (C) 1440°",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (1) - B, (2) - A</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: n=9 માટે (9-2)×180 = 7×180 = 1260 અને n=8 માટે (8-2)×180 = 6×180 = 1080.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 12",
+      "question": "વિભાગ A ને વિભાગ B સાથે જોડો: \nવિભાગ A: (1) દરેક ખૂણો કાટખૂણો હોય તેવો સમાંતરબાજુ ચતુષ્કોણ, (2) બધી બાજુ સમાન હોય તેવો સમાંતરબાજુ ચતુષ્કોણ \nવિભાગ B: (A) સમબાજુ ચતુષ્કોણ, (B) લંબચોરસ, (C) સમલંબ ચતુષ્કોણ",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (1) - B, (2) - A</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ખૂણો કાટખૂણો = લંબચોરસ, બાજુ સમાન = સમબાજુ. અને જો બંને હોય તો ચોરસ!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 13",
+      "question": "વિભાગ A ને વિભાગ B સાથે જોડો: \nવિભાગ A: (1) નિયમિત ષટ્કોણનો દરેક બહારનો ખૂણો, (2) નિયમિત અષ્ટકોણનો દરેક બહારનો ખૂણો \nવિભાગ B: (A) 45°, (B) 60°, (C) 30°",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (1) - B, (2) - A</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 360 ÷ 6 = 60° અને 360 ÷ 8 = 45°. ભાગાકાર ફાસ્ટ કરો!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 14",
+      "question": "વિભાગ A ને વિભાગ B સાથે જોડો: \nવિભાગ A: (1) સપ્તકોણમાં વિકર્ણોની સંખ્યા, (2) ષટ્કોણમાં વિકર્ણોની સંખ્યા \nવિભાગ B: (A) 9, (B) 14, (C) 20",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (1) - B, (2) - A</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: વિકર્ણની સંખ્યા = n(n-3)/2. ષટ્કોણ માટે: 6(3)/2 = 9. સપ્તકોણ માટે: 7(4)/2 = 14.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 15",
+      "question": "વિભાગ A ને વિભાગ B સાથે જોડો: \nવિભાગ A: (1) જેનો અંદરનો ખૂણો 60° હોય તેવો નિયમિત બહુકોણ, (2) જેનો અંદરનો ખૂણો 90° હોય તેવો નિયમિત બહુકોણ \nવિભાગ B: (A) ચોરસ, (B) સમબાજુ ત્રિકોણ, (C) નિયમિત ષટ્કોણ",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (1) - B, (2) - A</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ત્રિકોણના ત્રણેય ખૂણા 180 (180/3=60) અને ચોરસના ચારેય ખૂણા 360 (360/4=90) હોય.</p></div>"
+    }
+  ]
+}
