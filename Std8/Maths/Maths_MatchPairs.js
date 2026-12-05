@@ -322,3 +322,86 @@ var Std8_Maths_MatchPairs = {
     }
   ]
 }
+,
+"4": {
+  "chapterName": "પ્રકરણ 4",
+  "chapterTitle": "માહિતીનું નિયમન",
+  "questionType": "જોડકાં જોડો",
+  "qa_list": [
+    {
+      "questionNumber": "પ્રશ્ન 1",
+      "question": "વિભાગ 'અ' ને વિભાગ 'બ' સાથે જોડો:<br>1. કાચી માહિતી <br>2. આવૃત્તિ <br>3. વિસ્તાર <br>4. વર્ગ લંબાઈ <br>---<br>(A) મહત્તમ અને ન્યૂનતમ અવલોકનનો તફાવત <br>(B) અવલોકન કેટલી વખત આવે છે તે સંખ્યા <br>(C) તપાસ હેઠળ એકત્રિત કરેલી મૂળભૂત વિગતો <br>(D) ઉર્ધ્વસીમા અને અધઃસીમાનો તફાવત",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> <br>1 - (C), 2 - (B), 3 - (A), 4 - (D)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 'આવૃત્તિ' એટલે 'આવવું' (કેટલી વાર આવ્યું?), 'વિસ્તાર' એટલે 'મોટું - નાનું'. આ બે યાદ રાખશો એટલે આખું જોડકું સાચું પડશે!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 2",
+      "question": "વર્ગ 20-30 માટે યોગ્ય વિકલ્પ પસંદ કરો:<br>1. અધઃસીમા <br>2. ઉર્ધ્વસીમા <br>3. વર્ગ લંબાઈ <br>4. મધ્ય કિંમત <br>---<br>(A) 10 <br>(B) 25 <br>(C) 20 <br>(D) 30",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> <br>1 - (C), 2 - (D), 3 - (A), 4 - (B)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 'અધઃ' એટલે નીચેની (નાની) કિંમત, 'ઉર્ધ્વ' એટલે ઉપરની (મોટી) કિંમત. મધ્ય કિંમત એટલે બંનેનો સરવાળો ÷ 2.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 3",
+      "question": "વર્તુળ આલેખ (Pie Chart) માટે કેન્દ્રીય ખૂણાના માપ જોડો:<br>1. આખું વર્તુળ <br>2. અર્ધ વર્તુળ <br>3. વર્તુળનો ચોથો ભાગ <br>4. વર્તુળનો 1/3 ભાગ <br>---<br>(A) 90° <br>(B) 120° <br>(C) 360° <br>(D) 180°",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> <br>1 - (C), 2 - (D), 3 - (A), 4 - (B)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: યાદ રાખો: કુલ = 360°. ભાગ પડે એમ 360 ને તે સંખ્યા વડે ભાગી નાખવાના (દા.ત. ચોથો ભાગ એટલે 360/4 = 90).</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 4",
+      "question": "સિક્કો ઉછાળવાના પ્રયોગ માટે જોડો:<br>1. કુલ પરિણામો <br>2. છાપ (H) મળવાની સંભાવના <br>3. કાંટો (T) મળવાની સંભાવના <br>4. બે સિક્કા ઉછાળતા કુલ પરિણામો <br>---<br>(A) 1/2 <br>(B) 4 <br>(C) 2 <br>(D) 0.5",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> <br>1 - (C), 2 - (A), 3 - (D), 4 - (B)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: સિક્કામાં હંમેશા છેદમાં 2 આવે (જો એક સિક્કો હોય). 1/2 એટલે જ 0.5 થાય, ગભરાવું નહીં!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 5",
+      "question": "પાસો (Dice) ફેંકવાના પ્રયોગ માટે જોડો:<br>1. કુલ પરિણામો <br>2. અંક 6 મળવાની સંભાવના <br>3. એકી સંખ્યા મળવાની સંભાવના <br>4. અંક 7 મળવાની સંભાવના <br>---<br>(A) 3/6 અથવા 1/2 <br>(B) 6 <br>(C) 0 <br>(D) 1/6",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> <br>1 - (B), 2 - (D), 3 - (A), 4 - (C)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: પાસા પર 7 ક્યારેય ન હોય, એટલે અશક્ય ઘટનાની સંભાવના 'ઝીરો' (0) જ હોય!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 6",
+      "question": "આલેખના પ્રકાર અને તેની વિશેષતા જોડો:<br>1. લંબ આલેખ <br>2. દ્વિ-લંબ આલેખ <br>3. સ્તંભ આલેખ (Histogram) <br>4. વર્તુળ આલેખ <br>---<br>(A) બે માહિતીની સરખામણી માટે <br>(B) માહિતીના ભાગ અને સમગ્ર વચ્ચેનો સંબંધ <br>(C) વર્ગીકૃત માહિતી (વર્ગો) માટે <br>(D) વિવિધ શ્રેણીની માહિતીની સરખામણી",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> <br>1 - (D), 2 - (A), 3 - (C), 4 - (B)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 'દ્વિ' એટલે બે (સરખામણી), 'વર્તુળ' એટલે ભાગ/અંશ, અને 'સ્તંભ' (Histogram) હંમેશા સતત વર્ગો માટે વપરાય.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 7",
+      "question": "માહિતીના નિરૂપણ માટે ટકાવારી અને ખૂણા જોડો:<br>1. 50 % <br>2. 25 % <br>3. 75 % <br>4. 100 % <br>---<br>(A) 90° <br>(B) 360° <br>(C) 180° <br>(D) 270°",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> <br>1 - (C), 2 - (A), 3 - (D), 4 - (B)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ખૂણો શોધવા માટે: (ટકા / 100) × 360 કરો. 50% એટલે અડધું, 360 ના અડધા 180!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 8",
+      "question": "સંભાવનાના ગુણધર્મો જોડો:<br>1. ચોક્કસ ઘટના <br>2. અશક્ય ઘટના <br>3. બધી પ્રાથમિક ઘટનાનો સરવાળો <br>4. સંભાવનાની મર્યાદા <br>---<br>(A) 1 <br>(B) 0 થી 1 ની વચ્ચે <br>(C) 0 <br>(D) 1",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> <br>1 - (D), 2 - (C), 3 - (A), 4 - (B)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: સંભાવના ક્યારેય ઋણ ના હોય અને 1 થી મોટી ના હોય. પાક્કું થશે તો 1, નહિ થાય તો 0!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 9",
+      "question": "વર્ગ 40-50 માટે જોડો:<br>1. અધઃસીમા <br>2. ઉર્ધ્વસીમા <br>3. મધ્ય કિંમત <br>4. 50 નો સમાવેશ કયા વર્ગમાં થાય? <br>---<br>(A) 50-60 <br>(B) 40 <br>(C) 50 <br>(D) 45",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> <br>1 - (B), 2 - (C), 3 - (D), 4 - (A)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: જે તે સંખ્યા (સીમા) જે વર્ગથી શરૂ થતી હોય તેમાં તેનો સમાવેશ થાય. એટલે 50 નો સમાવેશ 50-60 માં થાય, 40-50 માં નહીં.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 10",
+      "question": "તક અને સંભાવનાના ઉદાહરણો જોડો:<br>1. સૂર્ય પૂર્વમાં ઉગે <br>2. સૂર્ય પશ્ચિમમાં ઉગે <br>3. પાસા પર 2 મળે <br>4. સિક્કા પર છાપ મળે <br>---<br>(A) સંભાવના 0 <br>(B) સંભાવના 1/2 <br>(C) સંભાવના 1 <br>(D) સંભાવના 1/6",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> <br>1 - (C), 2 - (A), 3 - (D), 4 - (B)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: યુનિવર્સલ સત્ય હોય તેની સંભાવના આંખ મીંચીને 1 લખી દેવી!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 11",
+      "question": "માહિતીના વર્ગીકરણ માટે જોડો:<br>1. આવૃત્તિ ચિન્હ |||| <br>2. આવૃત્તિ ચિન્હ (પાંચની જોડી) <br>3. વર્ગ અંતરાલ 0-10, 10-20 <br>4. સૌથી વધુ આવૃત્તિ ધરાવતું અવલોકન <br>---<br>(A) સતત વર્ગો <br>(B) 4 <br>(C) બહુલક (માહિતીનો પ્રકાર) <br>(D) 5",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> <br>1 - (B), 2 - (D), 3 - (A), 4 - (C)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 4 ઉભી લીટી પછી એક ત્રાંસી લીટી એટલે 5 નું પેકેટ તૈયાર!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 12",
+      "question": "વર્ગીકૃત માહિતીના આલેખ માટે જોડો:<br>1. x-અક્ષ પર <br>2. y-અક્ષ પર <br>3. સ્તંભો વચ્ચે જગ્યા <br>4. સ્તંભોની ઊંચાઈ <br>---<br>(A) શૂન્ય (હોતી નથી) <br>(B) આવૃત્તિ <br>(C) વર્ગ અંતરાલ <br>(D) આવૃત્તિના પ્રમાણમાં",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> <br>1 - (C), 2 - (B), 3 - (A), 4 - (D)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 'આ' થી આવૃત્તિ અને 'આ' થી આડી લીટી નહીં પણ ઉભી (y) લીટી પર આવે!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 13",
+      "question": "વર્તુળ આલેખમાં અંશમાપ જોડો:<br>1. 10 % <br>2. 20 % <br>3. 5 % <br>4. 1 % <br>---<br>(A) 72° <br>(B) 18° <br>(C) 36° <br>(D) 3.6°",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> <br>1 - (C), 2 - (A), 3 - (B), 4 - (D)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 10% એટલે 360 ના 10 માં ભાગના એટલે 36°. આ એક યાદ રાખો તો બાકીના ગુણાકારથી મળી જશે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 14",
+      "question": "પાસા (Dice) ના વિશિષ્ટ પરિણામો જોડો:<br>1. અવિભાજ્ય સંખ્યા (2,3,5) <br>2. વિભાજ્ય સંખ્યા (4,6) <br>3. 5 થી મોટી સંખ્યા <br>4. 1 થી 6 સુધીની તમામ સંખ્યા <br>---<br>(A) 2/6 = 1/3 <br>(B) 6/6 = 1 <br>(C) 3/6 = 1/2 <br>(D) 1/6",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> <br>1 - (C), 2 - (A), 3 - (D), 4 - (B)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: હંમેશા છેદમાં 6 મૂકવા અને ઉપર જેટલા અંક માંગ્યા હોય તેટલી સંખ્યા ગણીને મૂકવી.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 15",
+      "question": "શબ્દાવલિ જોડો:<br>1. સરખી શક્યતા ધરાવતા પરિણામો <br>2. જેનું પરિણામ અગાઉથી કહી શકાય નહીં <br>3. કુલ શક્યતાઓનો સમૂહ <br>4. પ્રયોગનું એક ચોક્કસ પરિણામ <br>---<br>(A) ઘટના <br>(B) નિદર્શ અવકાશ <br>(C) સમસંભાવી પરિણામો <br>(D) યાદચ્છિક પ્રયોગ",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> <br>1 - (C), 2 - (D), 3 - (B), 4 - (A)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 'યાદચ્છિક' (Random) એટલે જેનું રિઝલ્ટ ખબર ન હોય. 'સમસંભાવી' એટલે બધાને સરખો ચાન્સ!</p></div>"
+    }
+  ]
+}
