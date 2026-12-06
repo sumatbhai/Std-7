@@ -646,3 +646,161 @@ var Std8_Maths_MatchPairs = {
     }
   ]
 }
+,
+"7": {
+  "chapterName": "પ્રકરણ 7",
+  "chapterTitle": "રાશિઓની તુલના",
+  "questionType": "જોડકાં જોડો",
+  "qa_list": [
+    {
+      "questionNumber": "પ્રશ્ન 1",
+      "question": "વિભાગ A : (1) 4:5 નો ટકાવારીમાં ફેરફાર, (2) 1:4 નો ટકાવારીમાં ફેરફાર <br> વિભાગ B : (A) 25%, (B) 80%",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (1) - B, (2) - A</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ગુણોત્તરને ટકામાં ફેરવવા 100 વડે ગુણી નાખો! (4/5) × 100 = 80%.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 2",
+      "question": "વિભાગ A : (1) વળતર (Discount), (2) નફો (Profit) <br> વિભાગ B : (A) વેચાણ કિંમત - મૂળ કિંમત, (B) છાપેલી કિંમત - વેચાણ કિંમત",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (1) - B, (2) - A</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: વળતર હંમેશા છાપેલી કિંમત પર મળે, અને નફો ત્યારે જ થાય જ્યારે વેચાણ કિંમત વધારે હોય!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 3",
+      "question": "વિભાગ A : (1) સાદું વ્યાજ (I), (2) વ્યાજમુદલ (A) <br> વિભાગ B : (A) P + I, (B) PRT/100",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (1) - B, (2) - A</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: વ્યાજ એટલે 'PRT' નો ગુણાકાર ભાગ્યા 100, અને મુદલમાં વ્યાજ ઉમેરો એટલે વ્યાજમુદલ!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 4",
+      "question": "વિભાગ A : (1) 25% નું અપૂર્ણાંક સ્વરૂપ, (2) 50% નું અપૂર્ણાંક સ્વરૂપ <br> વિભાગ B : (A) 1/2, (B) 1/4",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (1) - B, (2) - A</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ટકા દૂર કરવા છેદમાં 100 મૂકો. 25/100 = 1/4.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 5",
+      "question": "વિભાગ A : (1) ચક્રવૃદ્ધિ વ્યાજ (CI), (2) વ્યાજમુદલ (A) વાર્ષિક <br> વિભાગ B : (A) P(1 + r/100)^n, (B) A - P",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (1) - B, (2) - A</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ચક્રવૃદ્ધિ વ્યાજ એટલે વ્યાજનું પણ વ્યાજ! સૂત્રમાં ઘાત (n) સમય દર્શાવે છે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 6",
+      "question": "વિભાગ A : (1) GST, (2) વળતર ટકાવારી <br> વિભાગ B : (A) (વળતર/છાપેલી કિંમત) × 100, (B) વસ્તુની કિંમત પર લાગતો વધારાનો ટેક્સ",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (1) - B, (2) - A</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: GST એટલે સરકારનો હિસ્સો (કિંમતમાં પ્લસ થાય), વળતર એટલે ગ્રાહકનો ફાયદો (માઇનસ થાય).</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 7",
+      "question": "વિભાગ A : (1) 0.75 ને ટકામાં ફેરવો, (2) 0.05 ને ટકામાં ફેરવો <br> વિભાગ B : (A) 5%, (B) 75%",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (1) - B, (2) - A</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: દશાંશ ચિહ્નને બે ડગલાં જમણી બાજુ ખસેડો એટલે ટકા મળી જાય!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 8",
+      "question": "વિભાગ A : (1) ખોટ (Loss), (2) પડતર કિંમત (CP) <br> વિભાગ B : (A) મૂળ કિંમત + ખરાજાત, (B) મૂળ કિંમત - વેચાણ કિંમત",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (1) - B, (2) - A</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ખરીદી પછી જે પણ ખર્ચો થાય તે પડતર કિંમતમાં ઉમેરાય (ખરાજાત).</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 9",
+      "question": "વિભાગ A : (1) અર્ધવાર્ષિક ચક્રવૃદ્ધિ વ્યાજમાં વ્યાજનો દર, (2) અર્ધવાર્ષિકમાં સમય <br> વિભાગ B : (A) બમણો થાય (2n), (B) અડધો થાય (r/2)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (1) - B, (2) - A</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: અડધું વર્ષ હોય તો દર અડધો અને હપ્તા બમણા!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 10",
+      "question": "વિભાગ A : (1) 1/5 ને ટકામાં ફેરવો, (2) 1/10 ને ટકામાં ફેરવો <br> વિભાગ B : (A) 10%, (B) 20%",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (1) - B, (2) - A</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 100 ને છેદ વડે ભાગી નાખો! 100/5 = 20%.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 11",
+      "question": "વિભાગ A : (1) નફાની ટકાવારી, (2) ખોટની ટકાવારી <br> વિભાગ B : (A) (खोટ/મૂળ કિંમત) × 100, (B) (નફો/મૂળ કિંમત) × 100",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (1) - B, (2) - A</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: નફો હોય કે ખોટ, ગણતરી હંમેશા 'મૂળ કિંમત' પર જ થાય!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 12",
+      "question": "વિભાગ A : (1) 80% નું દશાંશ સ્વરૂપ, (2) 8% નું દશાંશ સ્વરૂપ <br> વિભાગ B : (A) 0.08, (B) 0.8",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (1) - B, (2) - A</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ટકા માંથી દશાંશમાં જવા બે ડગલાં ડાબી બાજુ ખસો!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 13",
+      "question": "વિભાગ A : (1) રૂ. 500 ના 10%, (2) રૂ. 200 ના 25% <br> વિભાગ B : (A) રૂ. 50, (B) રૂ. 50",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (1) - A, (2) - B</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 10% એટલે પાછળથી એક મીંડું કાઢી નાખવું!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 14",
+      "question": "વિભાગ A : (1) વધારો ટકાવારી, (2) ઘટાડો ટકાવારી <br> વિભાગ B : (A) (ઘટાડો/મૂળ કિંમત) × 100, (B) (વધારો/મૂળ કિંમત) × 100",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (1) - B, (2) - A</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: કોઈપણ ફેરફાર હંમેશા 'મૂળ કિંમત' ની સાપેક્ષે જ મપાય.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 15",
+      "question": "વિભાગ A : (1) P , (2) R <br> વિભાગ B : (A) વ્યાજનો દર, (B) મુદલ (Principal)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (1) - B, (2) - A</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: P = Principal (મુદલ), R = Rate (વ્યાજનો દર).</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 16",
+      "question": "વિભાગ A : (1) 3/2 ને ટકામાં ફેરવો, (2) 2/5 ને ટકામાં ફેરવો <br> વિભાગ B : (A) 40%, (B) 150%",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (1) - B, (2) - A</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: જો અંશ છેદ કરતા મોટો હોય તો જવાબ 100% થી વધુ જ આવે!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 17",
+      "question": "વિભાગ A : (1) વેચાણ કિંમત (જો નફો થાય), (2) વેચાણ કિંમત (જો ખોટ થાય) <br> વિભાગ B : (A) મૂળ કિંમત - ખોટ, (B) મૂળ કિંમત + નફો",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (1) - B, (2) - A</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: નફો એટલે પ્લસ (+) અને ખોટ એટલે માઈનસ (-).</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 18",
+      "question": "વિભાગ A : (1) 12.5% નું અપૂર્ણાંક, (2) 33.33% નું અપૂર્ણાંક <br> વિભાગ B : (A) 1/3, (B) 1/8",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (1) - B, (2) - A</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 12.5 એ 25 ના અડધા છે, એટલે 1/4 ના અડધા 1/8 થાય!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 19",
+      "question": "વિભાગ A : (1) વસ્તી વધારાનો દર (ચક્રવૃદ્ધિ), (2) સાદું વ્યાજ <br> વિભાગ B : (A) દર વર્ષે વ્યાજ સમાન રહે, (B) દર વર્ષે વધારો અગાઉની વસ્તી પર થાય",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (1) - B, (2) - A</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: વસ્તી વધારો એ હંમેશા ચક્રવૃદ્ધિ વ્યાજના સિદ્ધાંત પર કામ કરે છે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 20",
+      "question": "વિભાગ A : (1) ₹ 1000 ના 20%, (2) ₹ 2000 ના 10% <br> વિભાગ B : (A) ₹ 200, (B) ₹ 200",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (1) - A, (2) - B</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: સંખ્યા અડધી કરો તો ટકા બમણા કરો, જવાબ સરખો જ રહેશે!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 21",
+      "question": "વિભાગ A : (1) ખરીદ કિંમત ₹100, નફો 10%, (2) ખરીદ કિંમત ₹100, ખોટ 10% <br> વિભાગ B : (A) વે.કિં. ₹90, (B) વે.કિં. ₹110",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (1) - B, (2) - A</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ₹100 પર જેટલા ટકા નફો, એટલા જ રૂપિયા પ્લસ કરી દેવા!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 22",
+      "question": "વિભાગ A : (1) અર્ધવાર્ષિક ચક્રવૃદ્ધિ વ્યાજની શરત, (2) વાર્ષિક ચક્રવૃદ્ધિ વ્યાજની શરત <br> વિભાગ B : (A) વ્યાજની ગણતરી વર્ષમાં 1 વાર, (B) વ્યાજની ગણતરી દર 6 મહિને",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (1) - B, (2) - A</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: અર્ધવાર્ષિક એટલે અડધું વર્ષ (6 મહિના).</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 23",
+      "question": "વિભાગ A : (1) 2:3 નો અર્થ, (2) 3:2 નો અર્થ <br> વિભાગ B : (A) 150%, (B) 66.67%",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (1) - B, (2) - A</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 2/3 એટલે (200/3)% અને 3/2 એટલે (300/2)%.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 24",
+      "question": "વિભાગ A : (1) VAT, (2) Sales Tax <br> વિભાગ B : (A) વેચાણ કિંમત પર લાગતો કર, (B) Value Added Tax",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (1) - B, (2) - A</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: બધા જ ટેક્સ (VAT, Sales Tax, GST) બિલની કુલ રકમમાં હંમેશા ઉમેરાય છે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 25",
+      "question": "વિભાગ A : (1) વ્યાજખોરી અટકાવવા કયું વ્યાજ વધુ મળે?, (2) કયા વ્યાજમાં મુદલ બદલાતું નથી? <br> વિભાગ B : (A) સાદું વ્યાજ, (B) ચક્રવૃદ્ધિ વ્યાજ",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (1) - B, (2) - A</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ચક્રવૃદ્ધિ વ્યાજમાં દર વર્ષે વ્યાજ ઉમેરાતા નવું મુદલ બને છે!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 26",
+      "question": "વિભાગ A : (1) 1/20 , (2) 1/25 <br> વિભાગ B : (A) 4%, (B) 5%",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (1) - B, (2) - A</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: છેદને કેટલા વડે ગુણીએ તો 100 થાય? 20 × 5 = 100.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 27",
+      "question": "વિભાગ A : (1) 60% નો ઘટાડો, (2) 60% નો વધારો <br> વિભાગ B : (A) 1.6 ગણી કિંમત, (B) 0.4 ગણી કિંમત",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (1) - B, (2) - A</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: વધારો હોય તો 100 માં પ્લસ કરો (160% = 1.6), ઘટાડો હોય તો 100 માંથી માઈનસ કરો (40% = 0.4).</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 28",
+      "question": "વિભાગ A : (1) ₹ 800 પર 5% GST, (2) ₹ 800 પર 5% વળતર <br> વિભાગ B : (A) ₹ 760 ચૂકવવા પડે, (B) ₹ 840 ચૂકવવા પડે",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (1) - B, (2) - A</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: GST બિલ વધારે, વળતર બિલ ઘટાડે!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 29",
+      "question": "વિભાગ A : (1) મુદત t = 1 વર્ષ (ચક્રવૃદ્ધિ વાર્ષિક), (2) મુદત t = 1 વર્ષ (અર્ધવાર્ષિક) <br> વિભાગ B : (A) n = 2 હપ્તા, (B) n = 1 હપ્તો",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (1) - B, (2) - A</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: અર્ધવાર્ષિક ગણતરીમાં 1 વર્ષમાં બે વાર વ્યાજ ગણાય.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 30",
+      "question": "વિભાગ A : (1) 50 પૈસા : ₹ 5 નો ગુણોત્તર, (2) 500 ગ્રામ : 5 કિગ્રા નો ગુણોત્તર <br> વિભાગ B : (A) 1:10, (B) 1:10",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (1) - B, (2) - A</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ગુણોત્તર માટે એકમો સમાન હોવા જોઈએ! ₹ 5 = 500 પૈસા.</p></div>"
+    }
+  ]
+}
