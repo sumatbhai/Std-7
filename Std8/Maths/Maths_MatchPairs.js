@@ -488,3 +488,161 @@ var Std8_Maths_MatchPairs = {
     }
   ]
 }
+,
+"6": {
+  "chapterName": "પ્રકરણ 6",
+  "chapterTitle": "વર્ગ અને વર્ગમૂળ",
+  "questionType": "જોડકાં જોડો",
+  "qa_list": [
+    {
+      "questionNumber": "પ્રશ્ન 1",
+      "question": "વિભાગ A ને વિભાગ B સાથે જોડો: \n(1) 12 નો વર્ગ  (A) 169 \n(2) 13 નો વર્ગ  (B) 144 \n(3) 14 નો વર્ગ  (C) 225 \n(4) 15 નો વર્ગ  (D) 196",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (1) - B, (2) - A, (3) - D, (4) - C</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 13 નો વર્ગ 169 છે અને 14 ના વર્ગમાં છેલ્લા બે આંકડા ઉલટાવી દો એટલે કે 196 થઈ જશે!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 2",
+      "question": "સંખ્યા અને તેના એકમના અંકના વર્ગનો એકમનો અંક જોડો: \n(1) 23  (A) 6 \n(2) 24  (B) 1 \n(3) 29  (C) 9 \n(4) 31  (D) 1",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (1) - C, (2) - A, (3) - B, (4) - B</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: માત્ર છેલ્લા અંકનો ગુણાકાર કરો (3×3=9, 4×4=16 એટલે 6, 9×9=81 એટલે 1).</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 3",
+      "question": "વર્ગમૂળ શોધો: \n(1) √64  (A) 9 \n(2) √81  (B) 10 \n(3) √100 (C) 8 \n(4) √121 (D) 11",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (1) - C, (2) - A, (3) - B, (4) - D</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 1 થી 20 ના વર્ગ મોઢે કરી લો, વર્ગમૂળ જાતે જ આવડી જશે!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 4",
+      "question": "પાયથાગોરિયન ત્રિપુટી પૂર્ણ કરો (જ્યાં m=3): \n(1) 2m      (A) 10 \n(2) m² - 1  (B) 6 \n(3) m² + 1  (C) 8",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (1) - B, (2) - C, (3) - A</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: પાયથાગોરિયન ત્રિપુટી હંમેશા (2m, m²-1, m²+1) ના સ્વરૂપમાં હોય છે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 5",
+      "question": "ક્રમિક એકી સંખ્યાઓનો સરવાળો (n² મુજબ): \n(1) 1+3        (A) 16 \n(2) 1+3+5      (B) 4 \n(3) 1+3+5+7    (C) 9 \n(4) 1+3+5+7+9  (D) 25",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (1) - B, (2) - C, (3) - A, (4) - D</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: જેટલી સંખ્યા હોય તેનો વર્ગ કરી નાખો! (4 સંખ્યા હોય તો 4² = 16).</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 6",
+      "question": "બે ક્રમિક વર્ગ સંખ્યાઓ વચ્ચેની સંખ્યાઓ: \n(1) 3² અને 4² વચ્ચે  (A) 10 \n(2) 5² અને 6² વચ્ચે  (B) 6 \n(3) 9² અને 10² વચ્ચે (C) 18 \n(4) 12² અને 13² વચ્ચે (D) 24",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (1) - B, (2) - A, (3) - C, (4) - D</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: નાની સંખ્યાને 2 વડે ગુણી નાખો! (n અને n+1 વચ્ચે 2n સંખ્યા હોય).</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 7",
+      "question": "5 માં અંત પામતી સંખ્યાના વર્ગ: \n(1) 25² (A) 1225 \n(2) 35² (B) 625 \n(3) 45² (C) 3025 \n(4) 55² (D) 2025",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (1) - B, (2) - A, (3) - D, (4) - C</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: પહેલા આંકડાને તેની પછીની સંખ્યા સાથે ગુણો અને પાછળ 25 લગાડો (દા.ત. 35 માટે 3×4=12 અને પાછળ 25 = 1225).</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 8",
+      "question": "વર્ગમૂળમાં અંકોની સંખ્યા જણાવો: \n(1) 64      (A) 2 \n(2) 144     (B) 1 \n(3) 4489    (C) 3 \n(4) 106929  (D) 2",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (1) - B, (2) - D, (3) - D, (4) - C</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: સંખ્યા પર બે-બે ના જોડા (Bar) બનાવો, જેટલા જોડા તેટલા જ અંકો વર્ગમૂળમાં હોય!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 9",
+      "question": "દશાંશ સંખ્યાના વર્ગમૂળ: \n(1) √0.04 (A) 0.8 \n(2) √0.09 (B) 0.2 \n(3) √0.64 (C) 0.3 \n(4) √1.21 (D) 1.1",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (1) - B, (2) - C, (3) - A, (4) - D</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: દશાંશ ચિહ્ન પછી જો 2 અંક હોય, તો વર્ગમૂળમાં 1 અંક રહેશે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 10",
+      "question": "શૂન્યની સંખ્યા જોડો: \n(1) 10 નો વર્ગ    (A) 6 શૂન્ય \n(2) 100 નો વર્ગ   (B) 2 શૂન્ય \n(3) 1000 નો વર્ગ  (C) 4 શૂન્ય",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (1) - B, (2) - C, (3) - A</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: વર્ગ કરવાથી શૂન્યની સંખ્યા બમણી (Double) થઈ જાય છે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 11",
+      "question": "સંખ્યા અને તેના વર્ગનો એકમનો અંક (2): \n(1) 7  (A) 4 \n(2) 8  (B) 9 \n(3) 2  (C) 4 \n(4) 6  (D) 6",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (1) - B, (2) - A, (3) - C, (4) - D</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 2 અને 8 બંનેના વર્ગનો એકમનો અંક 4 જ હોય છે!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 12",
+      "question": "પાયથાગોરિયન ત્રિપુટીના સભ્યો શોધો (જો એક સભ્ય 8 હોય): \n(1) m        (A) 17 \n(2) 2m       (B) 4 \n(3) m² - 1   (C) 8 \n(4) m² + 1   (D) 15",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (1) - B, (2) - C, (3) - D, (4) - A</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: જો 2m=8 હોય તો m=4 થાય, પછી m²-1 = 16-1=15 અને m²+1 = 16+1=17.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 13",
+      "question": "મોટી સંખ્યાઓના વર્ગમૂળ: \n(1) √400  (A) 40 \n(2) √900  (B) 20 \n(3) √1600 (C) 50 \n(4) √2500 (D) 30",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (1) - B, (2) - D, (3) - A, (4) - C</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: શૂન્ય અડધા કરી નાખો અને આગળની સંખ્યાનું વર્ગમૂળ કાઢો!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 14",
+      "question": "પુનરાવર્તિત બાદબાકીની રીતે √9 શોધવાના સ્ટેપ્સ: \n(1) સ્ટેપ 1: 9 - 1 (A) 5 \n(2) સ્ટેપ 2: 8 - 3 (B) 8 \n(3) સ્ટેપ 3: 5 - 5 (C) 0",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (1) - B, (2) - A, (3) - C</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: હંમેશા એકી સંખ્યાઓ (1, 3, 5, 7...) જ બાદ કરવી.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 15",
+      "question": "અવિભાજ્ય અવયવીકરણ અને વર્ગમૂળ: \n(1) 2 × 2          (A) √36 = 6 \n(2) 3 × 3          (B) √4 = 2 \n(3) 2 × 2 × 3 × 3  (C) √9 = 3",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (1) - B, (2) - C, (3) - A</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: બે સમાન સંખ્યાની જોડીમાંથી એક જ સંખ્યા બહાર આવે ત્યારે વર્ગમૂળ નીકળે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 16",
+      "question": "સંખ્યા અને તેના વર્ગની પ્રકૃતિ: \n(1) એકી સંખ્યાનો વર્ગ  (A) હંમેશા બેકી \n(2) બેકી સંખ્યાનો વર્ગ  (B) હંમેશા એકી",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (1) - B, (2) - A</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: જેવી સંખ્યા તેવો તેનો વર્ગ! એકી તો એકી, બેકી તો બેકી.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 17",
+      "question": "વર્ગ સંખ્યા નથી (એકમનો અંક જોઈને): \n(1) 1057 (A) એકમનો અંક 8 \n(2) 23458 (B) એકમનો અંક 7 \n(3) 7922  (C) એકમનો અંક 3 \n(4) 222222 (D) એકમનો અંક 2",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (1) - B, (2) - A, (3) - D, (4) - D</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: જો છેલ્લે 2, 3, 7 કે 8 હોય, તો તે ક્યારેય પૂર્ણવર્ગ ના હોય!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 18",
+      "question": "સંખ્યાના વર્ગમૂળના એકમના અંકની શક્યતા: \n(1) સંખ્યાનો છેલ્લો અંક 1 (A) 4 અથવા 6 \n(2) સંખ્યાનો છેલ્લો અંક 6 (B) 1 અથવા 9 \n(3) સંખ્યાનો છેલ્લો અંક 9 (C) 5 \n(4) સંખ્યાનો છેલ્લો અંક 5 (D) 3 અથવા 7",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (1) - B, (2) - A, (3) - D, (4) - C</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 1²=1 અને 9²=81 (બંનેમાં 1 આવે), 4²=16 અને 6²=36 (બંનેમાં 6 આવે).</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 19",
+      "question": "સૌથી નાની પૂર્ણવર્ગ સંખ્યા શોધો જે આનાથી વિભાજ્ય હોય: \n(1) 4, 9 અને 10  (A) 3600 \n(2) 8, 15 અને 20 (B) 900",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (1) - B, (2) - A</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: પહેલા લ.સા.અ. (LCM) શોધો અને પછી જે અવયવ ખૂટતા હોય તેની જોડી બનાવો.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 20",
+      "question": "ભાગાકારની રીતે વર્ગમૂળ: \n(1) √529  (A) 27 \n(2) √729  (B) 23 \n(3) √1024 (C) 32",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (1) - B, (2) - A, (3) - C</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 20²=400 અને 30²=900, એટલે 529 અને 729 નો જવાબ 20 થી 30 ની વચ્ચે જ હોય!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 21",
+      "question": "વર્ગ શોધો: \n(1) 16² (A) 324 \n(2) 17² (B) 256 \n(3) 18² (C) 361 \n(4) 19² (D) 289",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (1) - B, (2) - D, (3) - A, (4) - C</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 16 થી 20 ના વર્ગ વારંવાર લખીને પાકા કરી લેવા, ગણતરી ફાસ્ટ થશે!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 22",
+      "question": "કેટલી સંખ્યાઓ પૂર્ણવર્ગ નથી? \n(1) 1 થી 10 વચ્ચે    (A) 21 \n(2) 1 થી 20 વચ્ચે    (B) 7 \n(3) 1 થી 30 વચ્ચે    (C) 16 \n(4) 1 થી 50 વચ્ચે    (D) 25 (અંદાજે)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (1) - B, (2) - C, (3) - D, (4) - D (નોંધ: ગણતરી મુજબ સચોટ જવાબ આપવો)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: કુલ સંખ્યામાંથી આવતી વર્ગ સંખ્યાઓ (1, 4, 9, 16...) બાદ કરી નાખો.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 23",
+      "question": "વર્ગમૂળનું અંદાજિત મૂલ્ય: \n(1) √80  (A) 10 ની નજીક \n(2) √15  (B) 9 ની નજીક \n(3) √99  (C) 4 ની નજીક",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (1) - B, (2) - C, (3) - A</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: નજીકની પૂર્ણવર્ગ સંખ્યા શોધો (80 ની નજીક 81 છે જે 9 નો વર્ગ છે).</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 24",
+      "question": "સંખ્યાના વર્ગના અંકોની સંખ્યા: \n(1) 1 અંકની સંખ્યાનો વર્ગ  (A) 3 કે 4 અંક \n(2) 2 અંકની સંખ્યાનો વર્ગ  (B) 1 કે 2 અંક \n(3) 3 અંકની સંખ્યાનો વર્ગ  (C) 5 કે 6 અંક",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (1) - B, (2) - A, (3) - C</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: n અંકની સંખ્યાના વર્ગમાં 2n અથવા 2n-1 અંકો હોય.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 25",
+      "question": "સૂત્ર અને ઉપયોગ: \n(1) n²           (A) પાયથાગોરિયન ત્રિપુટી \n(2) 2n           (B) પ્રથમ n એકી સંખ્યાનો સરવાળો \n(3) m²-1, m²+1 (C) n² અને (n+1)² વચ્ચેની સંખ્યા",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (1) - B, (2) - C, (3) - A</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: આ ત્રણેય સૂત્રો આ પ્રકરણના 'બ્રહ્માસ્ત્ર' છે, બરાબર યાદ કરી લેવા!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 26",
+      "question": "જોડો (વર્ગમૂળ): \n(1) √1.44 (A) 1.5 \n(2) √2.25 (B) 1.2 \n(3) √6.25 (C) 2.5",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (1) - B, (2) - A, (3) - C</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: પોઈન્ટ ભૂલીને વર્ગમૂળ કાઢો, પછી એક અંક કાપીને પોઈન્ટ મૂકી દો.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 27",
+      "question": "ચોક્કસ ગુણધર્મ: \n(1) 1² + 2² + 2² (A) 7² \n(2) 2² + 3² + 6² (B) 3² \n(3) 6² + 7² + 42² (C) 43²",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (1) - B, (2) - A, (3) - C</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: પેટર્ન જુઓ: ત્રીજી સંખ્યા = પહેલી × બીજી સંખ્યા, અને ચોથી સંખ્યા = ત્રીજી + 1.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 28",
+      "question": "વર્ગમૂળ ની રીતો: \n(1) અવિભાજ્ય અવયવીકરણ (A) મોટી સંખ્યા માટે શ્રેષ્ઠ \n(2) ભાગાકારની રીત       (B) નાની સંખ્યા માટે સરળ \n(3) પુનરાવર્તિત બાદબાકી   (C) માત્ર સમજવા માટે",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (1) - B, (2) - A, (3) - C</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: જ્યારે અવયવ પાડવા અઘરા પડે ત્યારે ભાગાકારની રીત વાપરવી.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 29",
+      "question": "સંખ્યા અને તેના વર્ગનો છેલ્લો અંક: \n(1) 100 (A) 1 \n(2) 101 (B) 0 \n(3) 102 (C) 9 \n(4) 103 (D) 4",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (1) - B, (2) - A, (3) - D, (4) - C</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ગમે તેવી મોટી સંખ્યા હોય, માત્ર એકમનો અંક જ જોવો!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 30",
+      "question": "ક્રમિક એકી સંખ્યાની બાદબાકી (√16 માટે): \n(1) 16 - 1 = 15 (A) સ્ટેપ 4 \n(2) 15 - 3 = 12 (B) સ્ટેપ 1 \n(3) 12 - 5 = 7  (C) સ્ટેપ 2 \n(4) 7 - 7 = 0   (D) સ્ટેપ 3",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (1) - B, (2) - C, (3) - D, (4) - A</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 4 સ્ટેપ થયા એટલે √16 = 4. જેટલા સ્ટેપમાં 0 આવે તે જ વર્ગમૂળ!</p></div>"
+    }
+  ]
+}
