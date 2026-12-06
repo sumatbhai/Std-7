@@ -804,3 +804,136 @@ var Std8_Maths_MatchPairs = {
     }
   ]
 }
+,
+"8": {
+  "chapterName": "પ્રકરણ 8",
+  "chapterTitle": "બૈજિક પદાવલિઓ અને નિત્યસમ",
+  "questionType": "જોડકાં જોડો",
+  "qa_list": [
+    {
+      "questionNumber": "પ્રશ્ન 1",
+      "question": "વિભાગ A: (1) $(a+b)^2$ <br> વિભાગ B: (A) $a^2-b^2$, (B) $a^2+2ab+b^2$, (C) $a^2-2ab+b^2$",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (1) - (B)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: જો કૌંસમાં પ્લસ (+) હોય, તો મધ્યમ પદ પણ હંમેશા પ્લસ (+) જ આવે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 2",
+      "question": "વિભાગ A: (1) $(a-b)^2$ <br> વિભાગ B: (A) $a^2+2ab+b^2$, (B) $a^2-b^2$, (C) $a^2-2ab+b^2$",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (1) - (C)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: જો રકમમાં માઈનસ (-) હોય, તો મધ્યમ પદમાં માઈનસ (-) લગાડવું, પણ છેલ્લું પદ તો હંમેશા પ્લસ (+) જ રહેશે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 3",
+      "question": "વિભાગ A: (1) $(a+b)(a-b)$ <br> વિભાગ B: (A) $a^2-b^2$, (B) $a^2+b^2$, (C) $(a-b)^2$",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (1) - (A)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: એક વાર વત્તા (+) અને એક વાર ઓછા (-), એટલે પહેલાનો વર્ગ ઓછા બીજાનો વર્ગ!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 4",
+      "question": "વિભાગ A: (1) $(x+a)(x+b)$ <br> વિભાગ B: (A) $x^2+(a+b)x+ab$, (B) $x^2+abx+(a+b)$, (C) $x^2+ax+b$",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (1) - (A)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: મધ્યમ પદમાં સરવાળો અને છેલ્લા પદમાં ગુણાકાર (સર-ગુણુ ટ્રીક).</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 5",
+      "question": "વિભાગ A: (1) $7xy$ <br> વિભાગ B: (A) દ્વિપદી, (B) ત્રિપદી, (C) એકપદી",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (1) - (C)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: પદો વચ્ચે + કે - ન હોય ત્યાં સુધી તે એક જ પદ ગણાય.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 6",
+      "question": "વિભાગ A: (1) $x + y$ <br> વિભાગ B: (A) એકપદી, (B) દ્વિપદી, (C) ત્રિપદી",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (1) - (B)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: બે પદો વચ્ચે એક નિશાની (+/-) હોય એટલે દ્વિપદી.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 7",
+      "question": "વિભાગ A: (1) $a + b + c$ <br> વિભાગ B: (A) દ્વિપદી, (B) એકપદી, (C) ત્રિપદી",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (1) - (C)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 'ત્રિ' એટલે ત્રણ, જેમાં ત્રણ પદો દેખાય તે ત્રિપદી.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 8",
+      "question": "વિભાગ A: (1) $-5xy$ માં $xy$ નો સહગુણક <br> વિભાગ B: (A) $5$, (B) $-5$, (C) $xy$",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (1) - (B)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: સહગુણક એટલે પદની આગળ રહેલી સંખ્યા (નિશાની સાથે!).</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 9",
+      "question": "વિભાગ A: (1) $3x \times 4y$ <br> વિભાગ B: (A) $7xy$, (B) $12xy$, (C) $12x^2y^2$",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (1) - (B)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: સંખ્યાનો સંખ્યા સાથે ગુણાકાર (3*4=12) અને ચલનો ચલ સાથે ગુણાકાર.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 10",
+      "question": "વિભાગ A: (1) $2x, 5x$ <br> વિભાગ B: (A) વિજાતીય પદો, (B) સજાતીય પદો, (C) એકપદી",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (1) - (B)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: જો ચલ (x, y વગેરે) અને તેની ઘાત સમાન હોય, તો તેને 'સજાતીય' કહેવાય.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 11",
+      "question": "વિભાગ A: (1) લંબચોરસનું ક્ષેત્રફળ <br> વિભાગ B: (A) લંબાઈ + પહોળાઈ, (B) લંબાઈ $\times$ પહોળાઈ, (C) $2 \times$ (લંબાઈ + પહોળાઈ)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (1) - (B)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ક્ષેત્રફળ એટલે હંમેશા ગુણાકાર (L $\times$ B).</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 12",
+      "question": "વિભાગ A: (1) $x^2 - y^2$ <br> વિભાગ B: (A) $(x-y)(x-y)$, (B) $(x+y)(x+y)$, (C) $(x+y)(x-y)$",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (1) - (C)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: તફાવતની રીત - બે ચોરસ વચ્ચે માઈનસ હોય તો એક વાર પ્લસ, એક વાર માઈનસ.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 13",
+      "question": "વિભાગ A: (1) $102^2$ માટે કયું નિત્યસમ અનુકૂળ? <br> વિભાગ B: (A) $(100-2)^2$, (B) $(100+2)^2$, (C) $(100 \times 2)^2$",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (1) - (B)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 100 ની નજીકની સંખ્યા શોધો. 102 = 100 + 2.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 14",
+      "question": "વિભાગ A: (1) $98^2$ માટે કયું નિત્યસમ અનુકૂળ? <br> વિભાગ B: (A) $(100-2)^2$, (B) $(90+8)^2$, (C) $(100+2)^2$",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (1) - (A)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: રાઉન્ડ ફિગર (100) માંથી બાદબાકી કરવી સહેલી પડે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 15",
+      "question": "વિભાગ A: (1) $(x+3)^2$ નું વિસ્તરણ <br> વિભાગ B: (A) $x^2+9$, (B) $x^2+6x+9$, (C) $x^2+3x+9$",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (1) - (B)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: મધ્યમ પદ એટલે 2 $\times$ પહેલું પદ $\times$ બીજું પદ (2 $\times$ x $\times$ 3 = 6x).</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 16",
+      "question": "વિભાગ A: (1) લંબઘનનું ઘનફળ <br> વિભાગ B: (A) $l \times b \times h$, (B) $l+b+h$, (C) $2(lb+bh+hl)$",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (1) - (A)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ઘનફળ એટલે ત્રણેય પરિમાણનો ગુણાકાર.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 17",
+      "question": "વિભાગ A: (1) $x^2$ અને $x^3$ <br> વિભાગ B: (A) સજાતીય પદો, (B) વિજાતીય પદો, (C) એકપદી",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (1) - (B)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ચલ સમાન હોય પણ જો ઘાત અલગ હોય, તો તે વિજાતીય પદો કહેવાય.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 18",
+      "question": "વિભાગ A: (1) $a-b$ ની વિરોધી પદાવલિ <br> વિભાગ B: (A) $b-a$, (B) $a+b$, (C) $-a-b$",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (1) - (A)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: વિરોધી કરવા માટે નિશાની ઉલટાવી દો: +a નું -a અને -b નું +b, એટલે કે b-a.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 19",
+      "question": "વિભાગ A: (1) $4x, -3x, 7x$ નો સરવાળો <br> વિભાગ B: (A) $14x$, (B) $8x$, (C) $11x$",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (1) - (B)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 4 - 3 + 7 = 8. પ્લસ વાળા ભેગા કરો (4+7=11) અને તેમાંથી 3 બાદ કરો.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 20",
+      "question": "વિભાગ A: (1) $(a+b)^2 - (a-b)^2$ <br> વિભાગ B: (A) $2a^2+2b^2$, (B) $4ab$, (C) $0$",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (1) - (B)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: જો બંનેના વર્ગોની બાદબાકી કરો, તો માત્ર વચ્ચેનું પદ $2ab - (-2ab) = 4ab$ વધે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 21",
+      "question": "વિભાગ A: (1) $x=1$ માટે $5x-4$ ની કિંમત <br> વિભાગ B: (A) $1$, (B) $9$, (C) $-1$",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (1) - (A)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: x ની જગ્યાએ 1 મૂકો: (5*1) - 4 = 5 - 4 = 1.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 22",
+      "question": "વિભાગ A: (1) $(-4xy) \times (-2x)$ <br> વિભાગ B: (A) $-8x^2y$, (B) $8x^2y$, (C) $6x^2y$",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (1) - (B)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: બે વાર માઈનસ હોય તો ગુણાકાર પ્લસ (+) થઈ જાય.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 23",
+      "question": "વિભાગ A: (1) $p^2 - 100$ ના અવયવ <br> વિભાગ B: (A) $(p-10)(p-10)$, (B) $(p+10)(p-10)$, (C) $(p+50)(p-50)$",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (1) - (B)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 100 એ 10 નો વર્ગ છે, એટલે એક વાર +10 અને એક વાર -10.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 24",
+      "question": "વિભાગ A: (1) $x^2y^2$ નો સહગુણક જો પદ $-x^2y^2$ હોય <br> વિભાગ B: (A) $0$, (B) $1$, (C) $-1$",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (1) - (C)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: જ્યારે કોઈ સંખ્યા ન દેખાય ત્યારે 1 હોય, અને આગળ માઈનસ છે એટલે -1.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 25",
+      "question": "વિભાગ A: (1) $(m+n)(m-n) + n^2$ <br> વિભાગ B: (A) $m^2$, (B) $m^2+2n^2$, (C) $m^2-2n^2$",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (1) - (A)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: $(m^2-n^2) + n^2$ માં $-n^2$ અને $+n^2$ ઉડી જશે, વધશે ફક્ત $m^2$.</p></div>"
+    }
+  ]
+}
