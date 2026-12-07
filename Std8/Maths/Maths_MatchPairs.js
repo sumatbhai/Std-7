@@ -937,3 +937,86 @@ var Std8_Maths_MatchPairs = {
     }
   ]
 }
+,
+"9": {
+  "chapterName": "પ્રકરણ 9",
+  "chapterTitle": "માપન",
+  "questionType": "જોડકાં જોડો",
+  "qa_list": [
+    {
+      "questionNumber": "પ્રશ્ન 1",
+      "question": "વિભાગ A (આકાર) - વિભાગ B (ક્ષેત્રફળનું સૂત્ર): \n(1) ચોરસ \n(2) લંબચોરસ \n(3) ત્રિકોણ \n(4) સમાંતરબાજુ ચતુષ્કોણ \n--- \n(A) પાયો × વેધ \n(B) બાજુ × બાજુ \n(C) લંબાઈ × પહોળાઈ \n(D) 1/2 × પાયો × વેધ",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (1) - B, (2) - C, (3) - D, (4) - A</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 'ત્રિકોણ એ સમાંતરબાજુ ચતુષ્કોણ કરતાં અડધો હોય, એટલે સૂત્રમાં 1/2 આવે.' (NJ Classes)</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 2",
+      "question": "વિભાગ A (ચતુષ્કોણ) - વિભાગ B (ક્ષેત્રફળ): \n(1) સમલંબ ચતુષ્કોણ \n(2) સમબાજુ ચતુષ્કોણ \n--- \n(A) 1/2 × વિકર્ણોનો ગુણાકાર \n(B) 1/2 × (સમાંતર બાજુઓનો સરવાળો) × ઊંચાઈ",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (1) - B, (2) - A</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 'સમલંબમાં બે બાજુઓ વચ્ચેનું અંતર (ઊંચાઈ) મહત્વનું છે, જ્યારે સમબાજુમાં વિકર્ણો (d1, d2) યાદ રાખો!' (NJ Classes)</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 3",
+      "question": "વિભાગ A (ઘન પદાર્થ) - વિભાગ B (પૃષ્ઠફળનું સૂત્ર): \n(1) સમઘનનું કુલ પૃષ્ઠફળ \n(2) લંબઘનનું કુલ પૃષ્ઠફળ \n(3) નળાકારનું કુલ પૃષ્ઠફળ \n--- \n(A) 2(lb + bh + hl) \n(B) 6L² \n(C) 2πr(r + h)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (1) - B, (2) - A, (3) - C</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 'કુલ પૃષ્ઠફળ એટલે બધી જ સપાટીઓનો સરવાળો. સમઘનમાં 6 સરખી બાજુ એટલે 6L².' (NJ Classes)</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 4",
+      "question": "વિભાગ A (ઘન પદાર્થ) - વિભાગ B (ઘનફળનું સૂત્ર): \n(1) સમઘનનું ઘનફળ \n(2) લંબઘનનું ઘનફળ \n(3) નળાકારનું ઘનફળ \n--- \n(A) l × b × h \n(B) L³ \n(C) πr²h",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (1) - B, (2) - A, (3) - C</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 'ઘનફળ એટલે પાયાનું ક્ષેત્રફળ × ઊંચાઈ. નળાકારનો પાયો વર્તુળ (πr²) છે, એટલે πr²h.' (NJ Classes)</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 5",
+      "question": "વિભાગ A (એકમ પરિવર્તન) - વિભાગ B (સાચું માપ): \n(1) 1 cm³ \n(2) 1 લિટર \n(3) 1 m³ \n--- \n(A) 10,00,000 cm³ \n(B) 1 મિલીલિટર \n(C) 1000 cm³",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (1) - B, (2) - C, (3) - A</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 'યાદ રાખો: 1 લિટર એટલે 10 સેમી બાજુવાળો ડબ્બો (10x10x10=1000).' (NJ Classes)</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 6",
+      "question": "વિભાગ A (વક્રસપાટીનું પૃષ્ઠફળ) - વિભાગ B (સૂત્ર): \n(1) નળાકારની વક્રસપાટી \n(2) લંબઘન ચાર દીવાલોનું ક્ષેત્રફળ \n(3) સમઘનની ચાર બાજુઓનું ક્ષેત્રફળ \n--- \n(A) 4L² \n(B) 2πrh \n(C) 2h(l + b)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (1) - B, (2) - C, (3) - A</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 'વક્રસપાટી કે પાશ્વ પૃષ્ઠફળમાં તળિયા અને છતને ગણવાના નથી.' (NJ Classes)</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 7",
+      "question": "વિભાગ A (વર્તુળના ભાગ) - વિભાગ B (માપ): \n(1) વર્તુળનું ક્ષેત્રફળ \n(2) વર્તુળનો પરિધ \n--- \n(A) 2πr \n(B) πr²",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (1) - B, (2) - A</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 'ક્ષેત્રફળમાં એકમનો વર્ગ (square) હોય એટલે ઘાતમાં 2 આવે.' (NJ Classes)</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 8",
+      "question": "વિભાગ A (ક્ષેત્રફળ એકમ) - વિભાગ B (સાચો સંબંધ): \n(1) 1 m² \n(2) 1 હેક્ટર \n--- \n(A) 10,000 m² \n(B) 10,000 cm²",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (1) - B, (2) - A</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: '1 મીટર = 100 સેમી, તો 1 મી² = 100 × 100 = 10,000 સેમી².' (NJ Classes)</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 9",
+      "question": "વિભાગ A (સૂત્રના અચળાંકો) - વિભાગ B (કિંમત): \n(1) π (પાઈ) \n(2) નળાકારના પાયાનો આકાર \n--- \n(A) વર્તુળ \n(B) 22/7 અથવા 3.14",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (1) - B, (2) - A</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 'π એ વર્તુળના પરિધ અને વ્યાસનો ગુણોત્તર છે.' (NJ Classes)</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 10",
+      "question": "વિભાગ A (લંબઘન પરિમાણ) - વિભાગ B (જથ્થો): \n(1) લંબઘનનું ક્ષેત્રફળ \n(2) લંબઘનનું ઘનફળ \n--- \n(A) જગ્યા રોકવાની ક્ષમતા (માપ) \n(B) બધી સપાટીના ક્ષેત્રફળનો સરવાળો",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (1) - B, (2) - A</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 'ઘનફળ = અંદર કેટલી હવા કે પાણી સમાઈ શકે તે માપ.' (NJ Classes)</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 11",
+      "question": "વિભાગ A (વિશિષ્ટ માપ) - વિભાગ B (સંબંધ): \n(1) 1 m³ \n(2) 1000 મિલી \n--- \n(A) 1 લિટર \n(B) 1000 લિટર",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (1) - B, (2) - A</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: '1 મીટર લાંબી-પહોળી-ઊંચી ટાંકીમાં 1000 લિટર પાણી સમાય.' (NJ Classes)</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 12",
+      "question": "વિભાગ A (આકૃતિ) - વિભાગ B (સૂત્ર વિગત): \n(1) સામાન્ય ચતુષ્કોણનું ક્ષેત્રફળ \n(2) સમાંતરબાજુ ચતુષ્કોણનું ક્ષેત્રફળ \n--- \n(A) b × h \n(B) 1/2 × d × (h1 + h2)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (1) - B, (2) - A</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 'સામાન્ય ચતુષ્કોણમાં વિકર્ણ (d) પર દોરેલા બે વેધ (h1, h2) નો ઉપયોગ થાય.' (NJ Classes)</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 13",
+      "question": "વિભાગ A (ઘન પદાર્થ) - વિભાગ B (ધારની સંખ્યા): \n(1) સમઘન \n(2) લંબઘન \n--- \n(A) 12 \n(B) 12",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (1) - A, (2) - B</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 'સમઘન અને લંબઘન બંનેના ફલક, શિરોબિંદુ અને ધાર સમાન જ હોય છે.' (NJ Classes)</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 14",
+      "question": "વિભાગ A (સૂત્રના સંકેત) - વિભાગ B (અર્થ): \n(1) r \n(2) h \n(3) l \n--- \n(A) ઊંચાઈ \n(B) લંબાઈ \n(C) ત્રિજ્યા",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (1) - C, (2) - A, (3) - B</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 'English શબ્દો યાદ રાખો: r = radius, h = height, l = length.' (NJ Classes)</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 15",
+      "question": "વિભાગ A (માપ) - વિભાગ B (સૂત્ર લાગુ પડે): \n(1) ઓરડાની દીવાલોને રંગવા માટે \n(2) પાણીની ટાંકીમાં પાણી ભરવા માટે \n--- \n(A) ઘનફળ \n(B) પાશ્વ પૃષ્ઠફળ (4 દીવાલનું ક્ષેત્રફળ)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (1) - B, (2) - A</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 'જ્યારે સપાટી પર કામ કરવાનું હોય ત્યારે પૃષ્ઠફળ અને અંદર કશું ભરવાનું હોય ત્યારે ઘનફળ.' (NJ Classes)</p></div>"
+    }
+  ]
+}
