@@ -1020,3 +1020,111 @@ var Std8_Maths_MatchPairs = {
     }
   ]
 }
+,
+"10": {
+  "chapterName": "પ્રકરણ 10",
+  "chapterTitle": "ઘાત અને ઘાતાંક",
+  "questionType": "જોડકાં જોડો",
+  "qa_list": [
+    {
+      "questionNumber": "પ્રશ્ન 1",
+      "question": "વિભાગ 'અ' ને વિભાગ 'બ' સાથે જોડો:<br>1. $a^m \\times a^n$<br>2. $a^m \\div a^n$<br><br>વિભાગ 'બ':<br>(A) $a^{m-n}$<br>(B) $a^{m+n}$",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> 1-B, 2-A</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): ગુણાકાર હોય તો ઘાતનો ‘ગુ’ણકારી સરવાળો (+) અને ભાગાકાર હોય તો બાદબાકી (-) થાય.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 2",
+      "question": "વિભાગ 'અ' ને વિભાગ 'બ' સાથે જોડો:<br>1. $(a^m)^n$<br>2. $a^0$<br><br>વિભાગ 'બ':<br>(A) 1<br>(B) $a^{mn}$",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> 1-B, 2-A</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): ઘાતની ઘાતનો હંમેશા ગુણાકાર થાય, અને ગમે તેટલી મોટી સંખ્યાની 0 ઘાત એટલે જવાબ હંમેશા 'એકડો' (1) જ આવે!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 3",
+      "question": "વિભાગ 'અ' ને વિભાગ 'બ' સાથે જોડો:<br>1. $2^{-3}$<br>2. $3^{-2}$<br><br>વિભાગ 'બ':<br>(A) $1/9$<br>(B) $1/8$",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> 1-B, 2-A</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): ઋણ ઘાતને ધન કરવા માટે સંખ્યાને છેદમાં (ઉંધી) કરી નાખવાની.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 4",
+      "question": "વિભાગ 'અ' (સંખ્યા) ને વિભાગ 'બ' (પ્રમાણિત સ્વરૂપ) સાથે જોડો:<br>1. 0.000007<br>2. 7,00,000<br><br>વિભાગ 'બ':<br>(A) $7 \\times 10^5$<br>(B) $7 \\times 10^{-6}$",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> 1-B, 2-A</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): પોઈન્ટ 'જમણી' બાજુ જાય તો ઘાત 'ઋણ' (-) અને 'ડાબી' બાજુ જાય તો ઘાત 'ધન' (+) લેવી.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 5",
+      "question": "વિભાગ 'અ' ને વિભાગ 'બ' સાથે જોડો:<br>1. $(\\frac{2}{3})^{-1}$<br>2. $(\\frac{3}{2})^{0}$<br><br>વિભાગ 'બ':<br>(A) 1<br>(B) $\\frac{3}{2}$",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> 1-B, 2-A</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): અપૂર્ણાંકની ઘાત -1 હોય તો અંશ-છેદ ઉલટાવી દેવા.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 6",
+      "question": "વિભાગ 'અ' ને વિભાગ 'બ' સાથે જોડો:<br>1. $a^m \\times b^m$<br>2. $\\frac{a^m}{b^m}$<br><br>વિભાગ 'બ':<br>(A) $(\\frac{a}{b})^m$<br>(B) $(ab)^m$",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> 1-B, 2-A</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): જો ઘાત સરખી હોય, તો આધારનો ગુણાકાર કે ભાગાકાર ભેગો કરી શકાય.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 7",
+      "question": "વિભાગ 'અ' ને વિભાગ 'બ' સાથે જોડો:<br>1. $10^{-1}$<br>2. $10^{-2}$<br><br>વિભાગ 'બ':<br>(A) 0.01<br>(B) 0.1",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> 1-B, 2-A</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): 10ની જેટલી ઋણ ઘાત હોય, પોઈન્ટ પછી તેટલા આંકડા આવે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 8",
+      "question": "વિભાગ 'અ' ને વિભાગ 'બ' સાથે જોડો:<br>1. $(-1)^{सम (બેકી સંખ્યા)}$<br>2. $(-1)^{विषम (એકી સંખ્યા)}$<br><br>વિભાગ 'બ':<br>(A) -1<br>(B) 1",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> 1-B, 2-A</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): બેકી ઘાત હોય તો ઋણનું ધન થઈ જાય, એકી ઘાત હોય તો ઋણનું ઋણ જ રહે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 9",
+      "question": "વિભાગ 'અ' ને વિભાગ 'બ' સાથે જોડો:<br>1. $5^2 \\times 5^{-2}$<br>2. $5^2 \\div 5^2$<br><br>વિભાગ 'બ':<br>(A) 1<br>(B) $5^0 = 1$",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> 1-B, 2-A</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): વિરોધી ઘાતનો ગુણાકાર હંમેશા 1 થાય.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 10",
+      "question": "વિભાગ 'અ' (સંખ્યા) ને વિભાગ 'બ' (વિસ્તૃત સ્વરૂપ) સાથે જોડો:<br>1. 1024<br>2. 10.24<br><br>વિભાગ 'બ':<br>(A) $1 \\times 10^1 + 0 \\times 10^0 + 2 \\times 10^{-1} + 4 \\times 10^{-2}$<br>(B) $1 \\times 10^3 + 0 \\times 10^2 + 2 \\times 10^1 + 4 \\times 10^0$",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> 1-B, 2-A</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): એકમથી ડાબી બાજુ 10ની ધન ઘાત વધે, પોઈન્ટથી જમણી બાજુ 10ની ઋણ ઘાત વધે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 11",
+      "question": "વિભાગ 'અ' ને વિભાગ 'બ' સાથે જોડો:<br>1. $2^5 / 2^3$<br>2. $2^3 / 2^5$<br><br>વિભાગ 'બ':<br>(A) $2^{-2}$<br>(B) $2^2$",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> 1-B, 2-A</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): ભાગાકારમાં (અંશની ઘાત - છેદની ઘાત) કરવી.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 12",
+      "question": "વિભાગ 'અ' ને વિભાગ 'બ' સાથે જોડો:<br>1. $0.00085$<br>2. $85000$<br><br>વિભાગ 'બ':<br>(A) $8.5 \\times 10^4$<br>(B) $8.5 \\times 10^{-4}$",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> 1-B, 2-A</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): પ્રમાણિત સ્વરૂપમાં હંમેશા એક જ આંકડા પછી પોઈન્ટ મૂકવો.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 13",
+      "question": "વિભાગ 'અ' ને વિભાગ 'બ' સાથે જોડો:<br>1. $(3^{-1} + 4^{-1})^0$<br>2. $(3^0 + 4^0)$<br><br>વિભાગ 'બ':<br>(A) 2<br>(B) 1",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> 1-B, 2-A</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): કૌંસની બહાર 0 ઘાત દેખાય એટલે અંદર ગમે તે હોય, જવાબ 1 જ લખવો!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 14",
+      "question": "વિભાગ 'અ' ને વિભાગ 'બ' સાથે જોડો:<br>1. $(2^2)^3$<br>2. $2^2 \\times 2^3$<br><br>વિભાગ 'બ':<br>(A) $2^5$<br>(B) $2^6$",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> 1-B, 2-A</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): કૌંસ હોય તો ઘાતનો 'ગુણાકાર' અને કૌંસ વગર ગુણાકાર હોય તો ઘાતનો 'સરવાળો'.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 15",
+      "question": "વિભાગ 'અ' ને વિભાગ 'બ' સાથે જોડો:<br>1. $1/2^{-2}$<br>2. $(1/2)^2$<br><br>વિભાગ 'બ':<br>(A) $1/4$<br>(B) 4",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> 1-B, 2-A</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): છેદમાં ઋણ ઘાત હોય તો ઉપર આવીને ધન થઈ જાય.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 16",
+      "question": "વિભાગ 'અ' ને વિભાગ 'બ' સાથે જોડો:<br>1. $3.61 \\times 10^4$<br>2. $3.61 \\times 10^{-4}$<br><br>વિભાગ 'બ':<br>(A) 0.000361<br>(B) 36100",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> 1-B, 2-A</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): ધન ઘાત એટલે સંખ્યા મોટી (પોઈન્ટ જમણે), ઋણ ઘાત એટલે સંખ્યા નાની (પોઈન્ટ ડાબે).</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 17",
+      "question": "વિભાગ 'અ' ને વિભાગ 'બ' સાથે જોડો:<br>1. $4^{-3}$<br>2. $(-4)^3$<br><br>વિભાગ 'બ':<br>(A) -64<br>(B) 1/64",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> 1-B, 2-A</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): ઘાત ઋણ હોય તો છેદમાં જાય, પણ જો આધાર ઋણ હોય અને ઘાત એકી હોય તો જવાબ ઋણ જ રહે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 18",
+      "question": "વિભાગ 'અ' ને વિભાગ 'બ' સાથે જોડો:<br>1. 1 મિલીમીટર<br>2. 1 માઈક્રોમીટર<br><br>વિભાગ 'બ':<br>(A) $10^{-6}$ મીટર<br>(B) $10^{-3}$ મીટર",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> 1-B, 2-A</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): 'મિલી' એટલે 10ની -3 ઘાત અને 'માઈક્રો' એટલે 10ની -6 ઘાત યાદ રાખવું.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 19",
+      "question": "વિભાગ 'અ' ને વિભાગ 'બ' સાથે જોડો:<br>1. $(2/5)^{-2}$<br>2. $(5/2)^{-2}$<br><br>વિભાગ 'બ':<br>(A) 4/25<br>(B) 25/4",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> 1-B, 2-A</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): ઉલટ-સુલટ રમત! ઋણ ઘાત હોય ત્યારે અંશ અને છેદની અદલાબદલી કરી ઘાત ધન કરી દેવી.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 20",
+      "question": "વિભાગ 'અ' ને વિભાગ 'બ' સાથે જોડો:<br>1. $2^n = 16$ હોય તો n<br>2. $2^n = 1/16$ હોય તો n<br><br>વિભાગ 'બ':<br>(A) -4<br>(B) 4",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> 1-B, 2-A</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): $2 \\times 2 \\times 2 \\times 2 = 16$, એટલે 4 ઘાત. છેદમાં હોય તો -4 ઘાત.</p></div>"
+    }
+  ]
+}
