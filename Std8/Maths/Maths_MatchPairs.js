@@ -1211,3 +1211,111 @@ var Std8_Maths_MatchPairs = {
     }
   ]
 }
+,
+"12": {
+  "chapterName": "પ્રકરણ 12",
+  "chapterTitle": "ઘાત અને ઘાતાંક",
+  "questionType": "જોડકાં જોડો",
+  "qa_list": [
+    {
+      "questionNumber": "પ્રશ્ન 1",
+      "question": "વિભાગ 'અ' ને વિભાગ 'બ' સાથે જોડો: <br> (1) $a^m \\times a^n$ <br> (2) $a^m \\div a^n$",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (1) → $a^{m+n}$, (2) → $a^{m-n}$</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: આધાર સરખો અને ગુણાકાર તો ઘાતનો 'સરવાળો', ભાગાકાર તો ઘાતની 'બાદબાકી'!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 2",
+      "question": "વિભાગ 'અ' ને વિભાગ 'બ' સાથે જોડો: <br> (1) $(a^m)^n$ <br> (2) $a^0$",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (1) → $a^{mn}$, (2) → 1</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ઘાતની ઘાતનો ગુણાકાર થાય અને કોઈપણની 0 ઘાત એટલે જવાબ હંમેશા 'એકડો' (1) જ આવે!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 3",
+      "question": "વિભાગ 'અ' ને વિભાગ 'બ' સાથે જોડો: <br> (1) $a^{-m}$ <br> (2) $(\\frac{a}{b})^{-m}$",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (1) → $\\frac{1}{a^m}$, (2) → $(\\frac{b}{a})^m$</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ઋણ ઘાતને ધન કરવા માટે પદને 'ઉલટાવી' (વ્યસ્ત કરી) નાખવું.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 4",
+      "question": "વિભાગ 'અ' ને વિભાગ 'બ' સાથે જોડો: <br> (1) $2^{-3}$ <br> (2) $3^{-2}$",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (1) → $\\frac{1}{8}$, (2) → $\\frac{1}{9}$</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: $2^3=8$ થાય, તો $2^{-3}$ એટલે $1$ ના છેદમાં $8$ મૂકી દેવા.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 5",
+      "question": "વિભાગ 'અ' (સંખ્યા) ને વિભાગ 'બ' (પ્રમાણિત સ્વરૂપ) સાથે જોડો: <br> (1) 0.00007 <br> (2) 70000",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (1) → $7 \\times 10^{-5}$, (2) → $7 \\times 10^4$</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: પોઈન્ટ જમણી બાજુ ખસે તો ઘાત 'માઈનસ' થાય, ડાબી બાજુ ખસે તો 'પ્લસ' થાય.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 6",
+      "question": "વિભાગ 'અ' ને વિભાગ 'બ' સાથે જોડો: <br> (1) $(-1)^{બેકી સંખ્યા}$ <br> (2) $(-1)^{એકી સંખ્યા}$",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (1) → 1, (2) → -1</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: જો જોડી (બેકી) હોય તો માઈનસ ઉડી જાય (+1), એકલો (એકી) હોય તો માઈનસ રહે (-1)!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 7",
+      "question": "વિભાગ 'અ' ને વિભાગ 'બ' સાથે જોડો: <br> (1) $5^2 \\times 5^{-2}$ <br> (2) $5^2 \\div 5^{-2}$",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (1) → $5^0 = 1$, (2) → $5^4 = 625$</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: $2 + (-2) = 0$ અને $2 - (-2) = 2 + 2 = 4$. નિશાનીનું ખાસ ધ્યાન રાખવું!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 8",
+      "question": "વિભાગ 'અ' ને વિભાગ 'બ' સાથે જોડો: <br> (1) $10^{-1}$ <br> (2) $10^{-2}$",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (1) → 0.1, (2) → 0.01</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: $10$ ની જેટલી માઈનસ ઘાત, પોઈન્ટ પછી એટલા આંકડા હોવા જોઈએ!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 9",
+      "question": "વિભાગ 'અ' ને વિભાગ 'બ' સાથે જોડો: <br> (1) $(2 \\times 3)^2$ <br> (2) $2^2 \\times 3^2$",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (1) → 36, (2) → 36</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ઘાત સમાન હોય તો આધારનો ગુણાકાર કરી શકાય. $(2 \\times 3)^2 = 6^2 = 36$. બંને સમાન જ છે!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 10",
+      "question": "વિભાગ 'અ' ને વિભાગ 'બ' સાથે જોડો: <br> (1) $(\\frac{1}{2})^{-3}$ <br> (2) $(\\frac{1}{3})^{-2}$",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (1) → 8, (2) → 9</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: છેદની સંખ્યા ઉપર લાવી ઘાત ધન કરી નાખો. $2^3=8$ અને $3^2=9$.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 11",
+      "question": "વિભાગ 'અ' ને વિભાગ 'બ' સાથે જોડો: <br> (1) $0.00000000085$ <br> (2) $850000000000$",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (1) → $8.5 \\times 10^{-10}$, (2) → $8.5 \\times 10^{11}$</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: પ્રમાણિત સ્વરૂપમાં હંમેશા પહેલા આંકડા પછી જ પોઈન્ટ મૂકવો.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 12",
+      "question": "વિભાગ 'અ' ને વિભાગ 'બ' સાથે જોડો: <br> (1) $a^m \\times b^m$ <br> (2) $\\frac{a^m}{b^m}$",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (1) → $(ab)^m$, (2) → $(\\frac{a}{b})^m$</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: જો ઘાત સરખી હોય તો તે કોમન (સામાન્ય) કાઢી શકાય!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 13",
+      "question": "વિભાગ 'અ' ને વિભાગ 'બ' સાથે જોડો: <br> (1) $4^{-3}$ નો વ્યસ્ત <br> (2) $4^3$ નો વ્યસ્ત",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (1) → $4^3$, (2) → $4^{-3}$</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: વ્યસ્ત કરવા માટે ઘાતની નિશાની બદલી નાખવી (+ હોય તો - અને - હોય તો +).</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 14",
+      "question": "વિભાગ 'અ' ને વિભાગ 'બ' સાથે જોડો: <br> (1) $2^0 + 3^0 + 4^0$ <br> (2) $2^0 \\times 3^0 \\times 4^0$",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (1) → 3, (2) → 1</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: $1+1+1=3$ થાય, પણ $1 \\times 1 \\times 1=1$ જ થાય!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 15",
+      "question": "વિભાગ 'અ' ને વિભાગ 'બ' સાથે જોડો: <br> (1) $3.02 \\times 10^{-6}$ નું સામાન્ય સ્વરૂપ <br> (2) $3.02 \\times 10^6$ નું સામાન્ય સ્વરૂપ",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (1) → 0.00000302, (2) → 3020000</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: $10^{-6}$ છે એટલે પોઈન્ટની ડાબી બાજુ કુલ 6 આંકડા (પોઈન્ટ પછી 5 મીંડા અને એક આંકડો) આવશે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 16",
+      "question": "વિભાગ 'અ' ને વિભાગ 'બ' સાથે જોડો: <br> (1) $(-4)^{-2}$ <br> (2) $(-2)^{-4}$",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (1) → $\\frac{1}{16}$, (2) → $\\frac{1}{16}$</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: અહીં ઘાત 'બેકી' છે, તેથી જવાબ ધન (+) જ આવશે. $4^2=16$ અને $2^4=16$.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 17",
+      "question": "વિભાગ 'અ' ને વિભાગ 'બ' સાથે જોડો: <br> (1) $1$ માઈક્રોન <br> (2) બેક્ટેરિયાનું માપ $0.0000005$ મી",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (1) → $10^{-6}$ મી, (2) → $5 \\times 10^{-7}$ મી</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: વિજ્ઞાનના દાખલામાં હંમેશા ઋણ ઘાત 'ખૂબ નાની' વસ્તુઓ માટે વપરાય છે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 18",
+      "question": "વિભાગ 'અ' ને વિભાગ 'બ' સાથે જોડો: <br> (1) $(\\frac{2}{3})^2$ <br> (2) $(\\frac{2}{3})^{-2}$",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (1) → $\\frac{4}{9}$, (2) → $\\frac{9}{4}$</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: માઈનસ ઘાત એટલે અંશ અને છેદની અદલા-બદલી!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 19",
+      "question": "વિભાગ 'અ' ને વિભાગ 'બ' સાથે જોડો: <br> (1) $x^m \\cdot x^0$ <br> (2) $x^m \\div x^0$",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (1) → $x^m$, (2) → $x^m$</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: $x^0=1$ છે. કોઈપણ સંખ્યાને 1 વડે ગુણો કે ભાગો, જવાબ તેની તે જ સંખ્યા રહે!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 20",
+      "question": "વિભાગ 'અ' ને વિભાગ 'બ' સાથે જોડો: <br> (1) $1000$ <br> (2) $0.001$",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (1) → $10^3$, (2) → $10^{-3}$</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: મીંડાં ગણો! 3 મીંડાં પાછળ હોય તો $+3$ ઘાત, પોઈન્ટ પછી 3 આંકડા હોય તો $-3$ ઘાત.</p></div>"
+    }
+  ]
+}
