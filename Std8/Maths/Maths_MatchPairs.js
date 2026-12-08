@@ -1128,3 +1128,86 @@ var Std8_Maths_MatchPairs = {
     }
   ]
 }
+,
+"11": {
+  "chapterName": "પ્રકરણ 11",
+  "chapterTitle": "સમપ્રમાણ અને વ્યસ્ત પ્રમાણ",
+  "questionType": "જોડકાં જોડો",
+  "qa_list": [
+    {
+      "questionNumber": "પ્રશ્ન 1",
+      "question": "વિભાગ 'અ' ને વિભાગ 'બ' સાથે સાચી રીતે જોડો:\n\nવિભાગ 'અ':\n(1) સમપ્રમાણ માટેની શરત\n(2) વ્યસ્ત પ્રમાણ માટેની શરત\n\nવિભાગ 'બ':\n(A) x₁y₁ = x₂y₂\n(B) x₁/y₁ = x₂/y₂\n(C) x + y = અચળ",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (1) - (B), (2) - (A)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 'સ' એટલે 'સરખું' (ભાગાકાર સરખો રહે) અને 'વ્યસ્ત' એટલે 'વધ-ઘટ' (ગુણાકાર અચળ રહે).</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 2",
+      "question": "નીચેના વ્યવહારુ ઉદાહરણોને તેના પ્રમાણ સાથે જોડો:\n\nવિભાગ 'અ':\n(1) ખાંડનું વજન અને તેની કિંમત\n(2) વાહનની ઝડપ અને લાગતો સમય (નિશ્ચિત અંતર માટે)\n\nવિભાગ 'બ':\n(A) વ્યસ્ત પ્રમાણ\n(B) સમપ્રમાણ\n(C) એક પણ નહીં",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (1) - (B), (2) - (A)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: જો બંને સાથે વધે તો સમપ્રમાણ (Direct), જો એક વધે ને બીજું ઘટે તો વ્યસ્ત (Inverse).</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 3",
+      "question": "વિભાગ 'અ' માં આપેલ સંબંધને વિભાગ 'બ' ના અચળાંક (k) સાથે જોડો:\n\nવિભાગ 'અ':\n(1) y એ x ના સમપ્રમાણમાં હોય ત્યારે\n(2) y એ x ના વ્યસ્ત પ્રમાણમાં હોય ત્યારે\n\nવિભાગ 'બ':\n(A) xy = k\n(B) x/y = k\n(C) x - y = k",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (1) - (B), (2) - (A)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: Direct Proportion માં ગુણોત્તર (Ratio) અચળ હોય, Inverse Proportion માં ગુણાકાર (Product) અચળ હોય.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 4",
+      "question": "નીચેના કિસ્સાઓને યોગ્ય પ્રમાણ સાથે જોડો:\n\nવિભાગ 'અ':\n(1) કામદારોની સંખ્યા અને કામ પૂર્ણ કરવા માટેના દિવસો\n(2) વસ્તુની નંગ અને તેની કુલ કિંમત\n\nવિભાગ 'બ':\n(A) વ્યસ્ત પ્રમાણ\n(B) સમપ્રમાણ\n(C) નિશ્ચિત પ્રમાણ",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (1) - (A), (2) - (B)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: માણસો વધે તો કામ જલ્દી થાય (સમય ઘટે) = વ્યસ્ત પ્રમાણ. વસ્તુ વધુ લો તો પૈસા વધુ આપવા પડે = સમપ્રમાણ.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 5",
+      "question": "જો x અને y સમપ્રમાણમાં હોય, તો નીચેના કોષ્ટક મુજબ ખાલી જગ્યા જોડો:\nx: 2, 4\ny: 10, y₂\n\nવિભાગ 'અ':\n(1) y₂ ની કિંમત\n(2) અચળાંક k (x/y મુજબ)\n\nવિભાગ 'બ':\n(A) 20\n(B) 1/5\n(C) 5",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (1) - (A), (2) - (B)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 2 ના 10 થયા (5 ગણા), તો 4 ના 5 ગણા 20 થાય. k = 2/10 = 1/5.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 6",
+      "question": "જો x અને y વ્યસ્ત પ્રમાણમાં હોય, તો વિભાગો જોડો:\nx: 3, 6\ny: 8, y₂\n\nવિભાગ 'અ':\n(1) y₂ ની કિંમત\n(2) અચળાંક k (x * y મુજબ)\n\nવિભાગ 'બ':\n(A) 24\n(B) 4\n(C) 16",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (1) - (B), (2) - (A)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: વ્યસ્ત પ્રમાણમાં ગુણાકાર સરખો રહે. 3 × 8 = 24. તો 6 સાથે શું ગુણીએ તો 24 આવે? 4!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 7",
+      "question": "નકશાના સ્કેલ માપ અને અંતર વચ્ચેના સંબંધને જોડો:\n\nવિભાગ 'અ':\n(1) નકશા પરનું અંતર અને વાસ્તવિક અંતર\n(2) જો 1 cm = 100 km, તો 5 cm =\n\nવિભાગ 'બ':\n(A) 500 km\n(B) સમપ્રમાણ\n(C) વ્યસ્ત પ્રમાણ",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (1) - (B), (2) - (A)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: નકશામાં અંતર વધે તો જમીન પર પણ અંતર વધે, એટલે આ 'સમપ્રમાણ' જ હોય.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 8",
+      "question": "ભૌમિતિક આકારોમાં સંબંધો જોડો:\n\nવિભાગ 'અ':\n(1) ચોરસની બાજુ અને તેની પરિમિતિ\n(2) એક જ ક્ષેત્રફળ ધરાવતા લંબચોરસની લંબાઈ અને પહોળાઈ\n\nવિભાગ 'બ':\n(A) વ્યસ્ત પ્રમાણ\n(B) સમપ્રમાણ\n(C) અચળ પ્રમાણ",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (1) - (B), (2) - (A)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: બાજુ વધે તો પરિમિતિ વધે (સમ). લંબચોરસમાં ક્ષેત્રફળ ફિક્સ હોય તો લંબાઈ વધારતા પહોળાઈ ઘટાડવી પડે (વ્યસ્ત).</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 9",
+      "question": "વિજ્ઞાન અને ગણિતના સમન્વયના જોડકાં:\n\nવિભાગ 'અ':\n(1) નિયમિત ઝડપે પદાર્થે કાપેલું અંતર અને સમય\n(2) નિશ્ચિત જથ્થાના વાયુનું દબાણ અને કદ (તાપમાન અચળ)\n\nવિભાગ 'બ':\n(A) સમપ્રમાણ\n(B) વ્યસ્ત પ્રમાણ\n(C) અસમાન પ્રમાણ",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (1) - (A), (2) - (B)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: વધુ સમય ચાલો તો વધુ અંતર કપાય (સમપ્રમાણ). દબાણ વધારો તો કદ ઘટે (વ્યસ્ત પ્રમાણ).</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 10",
+      "question": "ચક્રના આરા (Spokes) અને બે આરા વચ્ચેના ખૂણાને જોડો:\n\nવિભાગ 'અ':\n(1) આરાની સંખ્યા અને બે આરા વચ્ચેનો ખૂણો\n(2) જો 4 આરા હોય તો ખૂણો 90°, તો 8 આરા હોય તો ખૂણો...\n\nવિભાગ 'બ':\n(A) 45°\n(B) વ્યસ્ત પ્રમાણ\n(C) 180°",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (1) - (B), (2) - (A)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: જેમ આરા વધે તેમ વચ્ચેની જગ્યા સાંકડી થાય (ખૂણો ઘટે), એટલે કે વ્યસ્ત પ્રમાણ.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 11",
+      "question": "જો x અને y સમપ્રમાણમાં છે. x = 5 હોય ત્યારે y = 20 છે.\n\nવિભાગ 'અ':\n(1) જો x = 10 હોય તો y =\n(2) જો y = 60 હોય તો x =\n\nવિભાગ 'બ':\n(A) 15\n(B) 40\n(C) 12",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (1) - (B), (2) - (A)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: અહીં y એ x કરતા 4 ગણું છે (5 × 4 = 20). તેથી 10 × 4 = 40 અને 60 / 4 = 15.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 12",
+      "question": "વ્યસ્ત પ્રમાણના દાખલા:\n6 યંત્રો એક દિવસમાં 10 કલાક કામ કરે છે. \n\nવિભાગ 'અ':\n(1) યંત્રોની સંખ્યા અને સમયનો સંબંધ\n(2) જો 12 યંત્રો હોય તો સમય કેટલો લાગે?\n\nવિભાગ 'બ':\n(A) 5 કલાક\n(B) 20 કલાક\n(C) વ્યસ્ત પ્રમાણ",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (1) - (C), (2) - (A)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: મશીન બમણા થયા (6 ના 12), તો સમય અડધો થઈ જાય (10 ના 5). વ્યસ્ત પ્રમાણનો જાદુ!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 13",
+      "question": "પુસ્તકની સંખ્યા અને તેની કિંમત (સમપ્રમાણ):\n\nવિભાગ 'અ':\n(1) 5 પુસ્તકની કિંમત ₹ 250 હોય, તો 1 પુસ્તકની કિંમત\n(2) ₹ 500 માં કેટલા પુસ્તક મળે?\n\nવિભાગ 'બ':\n(A) 10 પુસ્તક\n(B) ₹ 50\n(C) ₹ 100",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (1) - (B), (2) - (A)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: એક પુસ્તકની કિંમત શોધી લો (250/5 = 50). હવે ગમે તેટલા પુસ્તક માટે 50 વડે ગુણો કે ભાગો.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 14",
+      "question": "હોસ્ટેલમાં ખોરાકની સામગ્રી અને વિદ્યાર્થીઓ:\n\nવિભાગ 'અ':\n(1) વિદ્યાર્થીઓની સંખ્યા વધે તો ખોરાક ચાલવાના દિવસો\n(2) સંબંધનો પ્રકાર\n\nવિભાગ 'બ':\n(A) વધે\n(B) ઘટે\n(C) વ્યસ્ત પ્રમાણ",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (1) - (B), (2) - (C)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ખાનારા વધે તો ખાવાનું જલ્દી પૂરું થાય, એટલે કે દિવસો ઘટે (વ્યસ્ત પ્રમાણ).</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 15",
+      "question": "નીચેના કોષ્ટક માટે સાચા વિકલ્પ જોડો:\nx: 10, 20\ny: 5, 10\n\nવિભાગ 'અ':\n(1) x અને y વચ્ચેનો સંબંધ\n(2) x/y ની કિંમત\n\nવિભાગ 'બ':\n(A) 2\n(B) સમપ્રમાણ\n(C) વ્યસ્ત પ્રમાણ",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (1) - (B), (2) - (A)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ચેક કરો: 10/5 = 2 અને 20/10 = 2. ભાગાકાર સરખો છે, એટલે 'સમપ્રમાણ'.</p></div>"
+    }
+  ]
+}
