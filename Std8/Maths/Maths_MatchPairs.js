@@ -1319,3 +1319,61 @@ var Std8_Maths_MatchPairs = {
     }
   ]
 }
+,
+"13": {
+  "chapterName": "પ્રકરણ 13",
+  "chapterTitle": "સમપ્રમાણ અને વ્યસ્ત પ્રમાણ",
+  "questionType": "જોડકાં જોડો",
+  "qa_list": [
+    {
+      "questionNumber": "પ્રશ્ન 1",
+      "question": "યોગ્ય રીતે જોડકાં જોડો: <br> વિભાગ A: <br> (1) સમપ્રમાણ માટેનું સૂત્ર <br> (2) વ્યસ્ત પ્રમાણ માટેનું સૂત્ર <br> વિભાગ B: <br> (A) $x \cdot y = k$ <br> (B) $\\frac{x}{y} = k$",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (1) → (B), (2) → (A)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: (NJ Classes) 'સ' એટલે સરવાળો નહીં પણ 'ભાગાકાર' (સમપ્રમાણ = ભાગાકાર) અને વ્યસ્ત એટલે ગુણાકાર!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 2",
+      "question": "યોગ્ય રીતે જોડકાં જોડો: <br> વિભાગ A: <br> (1) પેટ્રોલનો જથ્થો અને તેની કિંમત <br> (2) વાહનની ઝડપ અને લાગતો સમય <br> વિભાગ B: <br> (A) વ્યસ્ત પ્રમાણ <br> (B) સમપ્રમાણ",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (1) → (B), (2) → (A)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: જો બંને વધે તો 'સમ', જો એક વધે ને બીજું ઘટે તો 'વ્યસ્ત'. વધુ પેટ્રોલ = વધુ પૈસા (સમ), વધુ ઝડપ = ઓછો સમય (વ્યસ્ત).</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 3",
+      "question": "જો $x$ અને $y$ સમપ્રમાણમાં હોય, તો સાચી જોડ બનાવો: <br> વિભાગ A: <br> (1) $x_1 = 2, y_1 = 10$ હોય તો $k$ શોધો <br> (2) $x_1 = 5, y_1 = 25$ હોય તો $k$ શોધો <br> વિભાગ B: <br> (A) $k = 1/5$ <br> (B) $k = 5$",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (1) → (A), (2) → (A) [નોંધ: અહીં બંનેમાં ગુણોત્તર સમાન છે]</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: સમપ્રમાણમાં હંમેશા $k = x/y$ લેવું. $2/10 = 1/5$ અને $5/25 = 1/5$.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 4",
+      "question": "વ્યસ્ત પ્રમાણના કિસ્સામાં ખાલી જગ્યા પૂરો: <br> વિભાગ A: <br> (1) મજૂરોની સંખ્યા અને કામ પૂર્ણ કરવા લાગતા દિવસો <br> (2) વસ્તુની સંખ્યા અને તેની કુલ કિંમત <br> વિભાગ B: <br> (A) સમપ્રમાણ <br> (B) વ્યસ્ત પ્રમાણ",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (1) → (B), (2) → (A)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 'કામ અને મજૂર' હંમેશા વ્યસ્ત હોય, કારણ કે મજૂર વધે તો કામ જલ્દી પતે!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 5",
+      "question": "ગણિતની ભાષામાં સંબંધ ઓળખો: <br> વિભાગ A: <br> (1) $x_1 \cdot y_1 = x_2 \cdot y_2$ <br> (2) $x_1/y_1 = x_2/y_2$ <br> વિભાગ B: <br> (A) સમપ્રમાણ <br> (B) વ્યસ્ત પ્રમાણ",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (1) → (B), (2) → (A)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ગુણાકાર (Multiplication) એટલે ઊલટું અથવા વ્યસ્ત સંબંધ!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 6",
+      "question": "યોગ્ય ઉદાહરણ સાથે જોડો: <br> વિભાગ A: <br> (1) નકશામાં પ્રમાણમાપ અને વાસ્તવિક અંતર <br> (2) એક નિશ્ચિત અંતર કાપવા માટે ઝડપ અને સમય <br> વિભાગ B: <br> (A) વ્યસ્ત પ્રમાણ <br> (B) સમપ્રમાણ",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (1) → (B), (2) → (A)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: નકશો મોટો તો અંતર પણ મોટું (સમપ્રમાણ). ઝડપ વધુ તો સમય ઓછો (વ્યસ્ત પ્રમાણ).</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 7",
+      "question": "અચળાંક $k$ ની કિંમત માટે જોડો ($x=4, y=8$): <br> વિભાગ A: <br> (1) સમપ્રમાણ હોય ત્યારે $k$ <br> (2) વ્યસ્ત પ્રમાણ હોય ત્યારે $k$ <br> વિભાગ B: <br> (A) 32 <br> (B) 0.5",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (1) → (B), (2) → (A)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: સમ એટલે ભાગાકાર ($4/8 = 0.5$), વ્યસ્ત એટલે ગુણાકાર ($4 \times 8 = 32$).</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 8",
+      "question": "વ્યવહારુ દાખલાની જોડ બનાવો: <br> વિભાગ A: <br> (1) 1 કલાકમાં 60 કિમી કાપતી કાર <br> (2) 5 પાઈપ ટાંકી ભરે અને 10 પાઈપ ટાંકી ભરે <br> વિભાગ B: <br> (A) પાઈપ વધતા સમય ઘટશે (વ્યસ્ત) <br> (B) સમય વધતા અંતર વધશે (સમ)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (1) → (B), (2) → (A)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ટાંકી ભરવા પાઈપ વધારવી એ 'વ્યસ્ત' છે કારણ કે સમય બચે છે!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 9",
+      "question": "જોડકાં જોડો (પરિવર્તનનો પ્રકાર): <br> વિભાગ A: <br> (1) ખેતરનું ક્ષેત્રફળ અને લણણી માટેના દિવસો <br> (2) શાળામાં પિરિયડની સંખ્યા અને પિરિયડનો સમય <br> વિભાગ B: <br> (A) વ્યસ્ત પ્રમાણ <br> (B) સમપ્રમાણ",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (1) → (B), (2) → (A)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: પિરિયડ વધે તો સમય (મિનિટ) ઘટાડવી પડે જેથી રજા વહેલી મળે! (વ્યસ્ત).</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 10",
+      "question": "ગણિતના પાયાના ખ્યાલો: <br> વિભાગ A: <br> (1) $y$ વધે તો $x$ તેટલા જ પ્રમાણમાં વધે <br> (2) $y$ વધે તો $x$ તેટલા જ પ્રમાણમાં ઘટે <br> વિભાગ B: <br> (A) વ્યસ્ત પ્રમાણ <br> (B) સમપ્રમાણ",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (1) → (B), (2) → (A)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 'સમ' એટલે સાથે-સાથે (બંને ઉપર અથવા બંને નીચે). 'વ્યસ્ત' એટલે વિરુદ્ધ દિશામાં.</p></div>"
+    }
+  ]
+}
