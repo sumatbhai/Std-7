@@ -1377,3 +1377,161 @@ var Std8_Maths_MatchPairs = {
     }
   ]
 }
+,
+"14": {
+  "chapterName": "પ્રકરણ 14",
+  "chapterTitle": "અવયવીકરણ",
+  "questionType": "જોડકાં જોડો",
+  "qa_list": [
+    {
+      "questionNumber": "પ્રશ્ન 1",
+      "question": "વિભાગ A: (1) 12x અને 36 નો સામાન્ય અવયવ | વિભાગ B: (A) 12x (B) 12 (C) 3 (D) 6",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (1) - (B) 12</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: સામાન્ય અવયવ એટલે એવી મોટામાં મોટી સંખ્યા જે બંને પદને ભાગી શકે. અહીં 12 એ 12 અને 36 બંનેના ઘડિયામાં આવે છે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 2",
+      "question": "વિભાગ A: (1) 2y અને 22xy નો સામાન્ય અવયવ | વિભાગ B: (A) 2 (B) y (C) 2y (D) 11x",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (1) - (C) 2y</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: બંને પદમાં જે દેખાતું હોય તે બહાર કાઢો. અહીં 2 અને y બંનેમાં છે, તેથી 2y સામાન્ય ગણાય.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 3",
+      "question": "વિભાગ A: (1) 14pq અને 28p²q² નો સામાન્ય અવયવ | વિભાગ B: (A) 7pq (B) 14 (C) 28pq (D) 14pq",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (1) - (D) 14pq</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ચલની હંમેશા નાની ઘાત સામાન્ય લેવી. p અને p² માંથી p, તથા q અને q² માંથી q સામાન્ય નીકળે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 4",
+      "question": "વિભાગ A: (1) 2x, 3x² અને 4 નો સામાન્ય અવયવ | વિભાગ B: (A) x (B) 2 (C) 1 (D) 0",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (1) - (C) 1</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: જ્યારે પદોમાં કંઈ પણ સરખું ન દેખાય, ત્યારે 'સબકા માલિક એક' એટલે કે 1 હંમેશા સામાન્ય અવયવ હોય જ.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 5",
+      "question": "વિભાગ A: (1) 6abc, 24ab² અને 12a²b નો સામાન્ય અવયવ | વિભાગ B: (A) 6ab (B) 6abc (C) 12ab (D) 6",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (1) - (A) 6ab</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: અંકોમાં 6, 24, 12 નો ગુ.સા.અ 6 છે અને ચલોમાં a અને b ત્રણેયમાં છે. c ત્રણેયમાં નથી એટલે તે ન આવે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 6",
+      "question": "વિભાગ A: (1) 7x - 42 ના અવયવ | વિભાગ B: (A) 7(x-7) (B) 7(x-6) (C) x(7-42) (D) 42(x-7)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (1) - (B) 7(x-6)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 42 ને 7 વડે ભાગતા 6 વધે. 7 કૌંસની બહાર કાઢો એટલે (x-6) અંદર વધે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 7",
+      "question": "વિભાગ A: (1) a² + 8a + 16 ના અવયવ | વિભાગ B: (A) (a+8)² (B) (a+4)(a-4) (C) (a+4)² (D) (a+2)²",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (1) - (C) (a+4)²</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: પ્રથમ પદનું વર્ગમૂળ 'a', અંતિમ પદ 16 નું વર્ગમૂળ '4'. જો મધ્યમ પદ ધન હોય તો (a+4)² જવાબ આવે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 8",
+      "question": "વિભાગ A: (1) p² - 10p + 25 ના અવયવ | વિભાગ B: (A) (p-5)² (B) (p+5)² (C) (p-10)² (D) (p-5)(p+5)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (1) - (A) (p-5)²</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: છેલ્લે 25 (5 નો વર્ગ) છે અને મધ્યમાં 'માઈનસ' ચિહ્ન છે, એટલે (p-5)² બને.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 9",
+      "question": "વિભાગ A: (1) 25m² + 30m + 9 ના અવયવ | વિભાગ B: (A) (5m-3)² (B) (25m+9)² (C) (5m+3)² (D) (5m+3)(5m-3)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (1) - (C) (5m+3)²</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 25 નું વર્ગમૂળ 5 અને 9 નું 3. મધ્યમ પદ +30m હોવાથી (5m+3)² થાય.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 10",
+      "question": "વિભાગ A: (1) 49y² + 84yz + 36z² ના અવયવ | વિભાગ B: (A) (7y+6z)² (B) (7y-6z)² (C) (49y+36z)² (D) 7y+6z",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (1) - (A) (7y+6z)²</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 49 નું વર્ગમૂળ 7 અને 36 નું 6. (7 × 6 × 2 = 84) સેટ થાય છે, માટે પૂર્ણવર્ગ ત્રિપદીની રીત વાપરવી.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 11",
+      "question": "વિભાગ A: (1) 4x² - 25 ના અવયવ | વિભાગ B: (A) (2x-5)² (B) (2x+5)² (C) (2x-5)(2x+5) (D) (4x-25)(4x+25)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (1) - (C) (2x-5)(2x+5)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: બે પદો વચ્ચે માઈનસ હોય અને બંને પૂર્ણવર્ગ હોય ત્યારે 'એક વાર વત્તા અને એક વાર ઓછા' (a²-b² = (a-b)(a+b)).</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 12",
+      "question": "વિભાગ A: (1) x² - 9 ના અવયવ | વિભાગ B: (A) (x-3)(x+3) (B) (x-3)² (C) (x-9)(x+9) (D) x-3",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (1) - (A) (x-3)(x+3)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 9 એ 3 નો વર્ગ છે. x² - 3² ના અવયવો (x-3) અને (x+3) જ થાય.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 13",
+      "question": "વિભાગ A: (1) 16x⁵ - 144x³ ના અવયવ | વિભાગ B: (A) 16x³(x-3)(x+3) (B) 16x³(x-9) (C) x³(16x²-144) (D) 16(x-3)(x+3)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (1) - (A) 16x³(x-3)(x+3)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: પહેલા 16x³ સામાન્ય કાઢો, અંદર x²-9 વધશે, જેના અવયવ (x-3)(x+3) થાય.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 14",
+      "question": "વિભાગ A: (1) (l+m)² - 4lm નું સાદુંરૂપ | વિભાગ B: (A) (l+m)² (B) (l-m)² (C) l²+m² (D) 2lm",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (1) - (B) (l-m)²</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: (l+m)² = l² + 2lm + m². તેમાંથી 4lm બાદ કરો તો l² - 2lm + m² વધે, જે (l-m)² નું વિસ્તરણ છે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 15",
+      "question": "વિભાગ A: (1) a⁴ - b⁴ ના અવયવ | વિભાગ B: (A) (a²-b²)(a²+b²) (B) (a-b)(a+b)(a²+b²) (C) (a-b)⁴ (D) (a+b)⁴",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (1) - (B) (a-b)(a+b)(a²+b²)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ઘાત અડધી કરતા જાઓ. a⁴-b⁴ → (a²-b²)(a²+b²). હજુ a²-b² ના ભાગ પડશે (a-b)(a+b).</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 16",
+      "question": "વિભાગ A: (1) x² + 5x + 6 ના અવયવ | વિભાગ B: (A) (x+1)(x+6) (B) (x+2)(x+3) (C) (x-2)(x-3) (D) (x+5)(x+1)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (1) - (B) (x+2)(x+3)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: એવી બે સંખ્યા શોધો જેનો ગુણાકાર 6 અને સરવાળો 5 થાય. 2 × 3 = 6 અને 2 + 3 = 5.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 17",
+      "question": "વિભાગ A: (1) q² - 10q + 21 ના અવયવ | વિભાગ B: (A) (q-7)(q-3) (B) (q+7)(q+3) (C) (q-7)(q+3) (D) (q+10)(q+21)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (1) - (A) (q-7)(q-3)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ગુણાકાર +21 અને સરવાળો -10. બંને સંખ્યા ઋણ લેવી પડે: -7 અને -3.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 18",
+      "question": "વિભાગ A: (1) p² + 6p - 16 ના અવયવ | વિભાગ B: (A) (p+8)(p-2) (B) (p-8)(p+2) (C) (p+4)(p-4) (D) (p+8)(p+2)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (1) - (A) (p+8)(p-2)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ગુણાકાર -16 અને બાદબાકી +6. મોટી સંખ્યા ધન (+) રાખવી: +8 અને -2.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 19",
+      "question": "વિભાગ A: (1) 28x⁴ ÷ 56x નો જવાબ | વિભાગ B: (A) 2x³ (B) 1/2 x³ (C) 1/2 x⁴ (D) 2x",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (1) - (B) 1/2 x³</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 28/56 એટલે 1/2. ઘાતાંકના નિયમ મુજબ x⁴ / x¹ = x⁴⁻¹ = x³.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 20",
+      "question": "વિભાગ A: (1) -36y³ ÷ 9y² નો જવાબ | વિભાગ B: (A) -4y (B) 4y (C) -4y² (D) -4",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (1) - (A) -4y</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: અંકોનો ભાગાકાર -36/9 = -4. ચલોની ઘાતની બાદબાકી 3-2 = 1. એટલે -4y.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 21",
+      "question": "વિભાગ A: (1) 66pq²r³ ÷ 11qr² નો જવાબ | વિભાગ B: (A) 6pqr (B) 6pq²r (C) 6pr (D) 6qr",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (1) - (A) 6pqr</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 66/11 = 6. p એમ જ રહેશે, q²/q = q, r³/r² = r. ત્રણેય ભેગા કરો 6pqr.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 22",
+      "question": "વિભાગ A: (1) (5x² - 6x) ÷ x નો જવાબ | વિભાગ B: (A) 5x-6 (B) 5x²-6 (C) 5x-6x (D) 5-6x",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (1) - (A) 5x-6</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: અંશમાંથી x સામાન્ય કાઢી છેદના x સાથે ઉડાડી દો. (5x-6) વધશે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 23",
+      "question": "વિભાગ A: (1) 10x - 25 ÷ 5 નો જવાબ | વિભાગ B: (A) 2x-5 (B) 2x-25 (C) 10x-5 (D) 5x-5",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (1) - (A) 2x-5</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: બંને પદોને અલગ અલગ 5 વડે ભાગો. 10x/5 = 2x અને 25/5 = 5.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 24",
+      "question": "વિભાગ A: (1) 10x - 25 ÷ (2x-5) નો જવાબ | વિભાગ B: (A) 5 (B) 2 (C) x (D) 10",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (1) - (A) 5</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: અંશમાંથી 5 સામાન્ય લો: 5(2x-5). હવે છેદનો (2x-5) કૌંસ આખેઆખો ઉડી જશે. ફક્ત 5 વધશે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 25",
+      "question": "વિભાગ A: (1) x³ + 2x² + 3x ÷ 2x નો જવાબ | વિભાગ B: (A) 1/2(x²+2x+3) (B) x²+2x+3 (C) 1/2x(x²+2x+3) (D) 2(x²+2x+3)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (1) - (A) 1/2(x²+2x+3)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: અંશમાંથી x સામાન્ય લો અને છેદના x સાથે ઉડાડો. છેદમાં 2 વધશે જેને 1/2 તરીકે લખાય.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 26",
+      "question": "વિભાગ A: (1) z(5z² - 80) ÷ 5z(z + 4) નો જવાબ | વિભાગ B: (A) z-4 (B) z+4 (C) 5(z-4) (D) 5",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (1) - (A) z-4</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 5z²-80 માંથી 5 સામાન્ય લો, એટલે 5(z²-16) થાય. z²-16 ના અવયવ (z-4)(z+4) થાય. બધું ઉડાડતા (z-4) વધશે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 27",
+      "question": "વિભાગ A: (1) m² - 14m - 32 ના અવયવ | વિભાગ B: (A) (m-16)(m+2) (B) (m+16)(m-2) (C) (m-8)(m-4) (D) (m+8)(m-4)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (1) - (A) (m-16)(m+2)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ગુણાકાર -32 અને બાદબાકી -14. મોટી સંખ્યા ઋણ: -16 અને +2. (-16+2 = -14).</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 28",
+      "question": "વિભાગ A: (1) 4y² - 12y + 9 ના અવયવ | વિભાગ B: (A) (2y-3)² (B) (2y+3)² (C) (2y-3)(2y+3) (D) (4y-9)²",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (1) - (A) (2y-3)²</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 4y² નું 2y અને 9 નું 3. મધ્યમાં માઈનસ હોવાથી હોલ સ્ક્વેર (2y-3)² થશે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 29",
+      "question": "વિભાગ A: (1) x² - 2xy + y² ના અવયવ | વિભાગ B: (A) (x-y)² (B) (x+y)² (C) x²-y² (D) (x-y)(x+y)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (1) - (A) (x-y)²</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: આ એક પ્રમાણિત નિત્યસમ છે. મધ્યમાં -2xy હોય ત્યારે હંમેશા (x-y)² જ જવાબ આવે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 30",
+      "question": "વિભાગ A: (1) xy + x + y + 1 ના અવયવ | વિભાગ B: (A) (x+1)(y+1) (B) (x+y)(1+1) (C) xy(1+1) (D) (x+y+1)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (1) - (A) (x+1)(y+1)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: બબ્બેની જોડી બનાવો. x(y+1) + 1(y+1). હવે (y+1) સામાન્ય લો, એટલે (x+1)(y+1) વધે.</p></div>"
+    }
+  ]
+}
