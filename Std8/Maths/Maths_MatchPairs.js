@@ -1535,3 +1535,111 @@ var Std8_Maths_MatchPairs = {
     }
   ]
 }
+,
+"15": {
+  "chapterName": "પ્રકરણ 15",
+  "chapterTitle": "આલેખનો પરિચય",
+  "questionType": "જોડકાં જોડો",
+  "qa_list": [
+    {
+      "questionNumber": "પ્રશ્ન 1",
+      "question": "વિભાગ A ને વિભાગ B સાથે જોડો: \n1. ઉગમબિંદુના યામ \n2. X-અક્ષ પરના બિંદુના યામ \n\n(A) (x, 0) \n(B) (0, 0) \n(C) (0, y)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> 1 - (B), 2 - (A)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ઉગમબિંદુ એટલે 'ઝીરો-ઝીરો' (0,0). X-અક્ષ પર હોય તો X ની કિંમત હોય પણ Y હંમેશા 0 હોય!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 2",
+      "question": "વિભાગ A ને વિભાગ B સાથે જોડો: \n1. આડી ધરી \n2. ઊભી ધરી \n\n(A) Y-અક્ષ \n(B) ઉગમબિંદુ \n(C) X-અક્ષ",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> 1 - (C), 2 - (A)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 'આડી' માં 'X' (X-અક્ષ) અને 'ઊભી' માં 'Y' (Y-અક્ષ). યાદ રાખો: આડો ક્ષિતિજ (X) અને ઊભો સ્તંભ (Y).</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 3",
+      "question": "વિભાગ A ને વિભાગ B સાથે જોડો: \n1. બિંદુ (4, 0) નું સ્થાન \n2. બિંદુ (0, 4) નું સ્થાન \n\n(A) Y-અક્ષ પર \n(B) X-અક્ષ પર \n(C) ઉગમબિંદુ પર",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> 1 - (B), 2 - (A)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: જેનો યામ 'જીવતો' (non-zero) હોય, તે અક્ષ પર બિંદુ હોય. (4,0) માં 4 એ X છે, તો X-અક્ષ!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 4",
+      "question": "વિભાગ A ને વિભાગ B સાથે જોડો: \n1. પાય-ચાર્ટ (Pie Chart) \n2. સ્તંભ આલેખ (Bar Graph) \n\n(A) માહિતીની તુલના માટે \n(B) વર્તુળ આલેખ \n(C) સતત માહિતી માટે",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> 1 - (B), 2 - (A)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: પાય (Pie) હંમેશા ગોળ હોય એટલે 'વર્તુળ આલેખ'. સ્તંભો હંમેશા સરખામણી (Comparison) કરવા માટે વપરાય.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 5",
+      "question": "વિભાગ A ને વિભાગ B સાથે જોડો: \n1. બિંદુ (3, 5) માં X-યામ \n2. બિંદુ (3, 5) માં Y-યામ \n\n(A) 5 \n(B) 3 \n(C) 8",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> 1 - (B), 2 - (A)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: હંમેશા પહેલો ભાઈ X અને બીજો ભાઈ Y. (X, Y) ક્રમ ક્યારેય બદલાતો નથી!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 6",
+      "question": "વિભાગ A ને વિભાગ B સાથે જોડો: \n1. રેખીય આલેખ (Linear Graph) \n2. લાઇન ગ્રાફ (Line Graph) \n\n(A) તૂટક રેખાઓથી બનેલો \n(B) એક જ સીધી રેખામાં હોય \n(C) વર્તુળના ભાગ",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> 1 - (B), 2 - (A)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 'રેખીય' એટલે રેખા જેવો સીધો (Straight Line). લાઇન ગ્રાફમાં ડેટા પોઈન્ટ્સ જોડતી રેખાઓ હોય છે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 7",
+      "question": "વિભાગ A ને વિભાગ B સાથે જોડો: \n1. સ્વતંત્ર ચલ (Independent Variable) \n2. પરતંત્ર ચલ (Dependent Variable) \n\n(A) Y-અક્ષ પર દર્શાવાય \n(B) X-અક્ષ પર દર્શાવાય \n(C) ઉગમબિંદુ પર દર્શાવાય",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> 1 - (B), 2 - (A)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: સમય (Time) હંમેશા સ્વતંત્ર છે એટલે X પર આવે. અંતર (Distance) સમય પર આધારિત છે એટલે Y પર આવે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 8",
+      "question": "વિભાગ A ને વિભાગ B સાથે જોડો: \n1. બિંદુ (0, 0) \n2. બિંદુ (2, 2) \n\n(A) જેનો X અને Y યામ સમાન છે \n(B) બંને ધરીઓનું છેદબિંદુ \n(C) ફક્ત X-અક્ષ પર",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> 1 - (B), 2 - (A)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: (0,0) એટલે જ્યાં ગાડી શરૂ થાય - છેદબિંદુ! (2,2) માં બંને આંકડા સરખા છે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 9",
+      "question": "વિભાગ A ને વિભાગ B સાથે જોડો: \n1. બિંદુ (7, 2) નું Y-અક્ષથી લંબ અંતર \n2. બિંદુ (7, 2) નું X-અક્ષથી લંબ અંતર \n\n(A) 2 એકમ \n(B) 7 એકમ \n(C) 9 એકમ",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> 1 - (B), 2 - (A)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ઉલટું યાદ રાખો! Y થી અંતર એટલે X-યામ, અને X થી અંતર એટલે Y-યામ.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 10",
+      "question": "વિભાગ A ને વિભાગ B સાથે જોડો: \n1. સ્તંભાલેખ (Histogram) \n2. લંબ આલેખ (Bar Graph) \n\n(A) છૂટી છૂટી વિગતો માટે \n(B) સતત વર્ગો (Intervals) માટે \n(C) રેખા દોરવા માટે",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> 1 - (B), 2 - (A)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 'હિસ્ટોગ્રામ' માં થાંભલા વચ્ચે જગ્યા ન હોય (સતત), 'બાર ગ્રાફ' માં થાંભલા છૂટા હોય!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 11",
+      "question": "વિભાગ A ને વિભાગ B સાથે જોડો: \n1. બિંદુ (0, 8) \n2. બિંદુ (8, 0) \n\n(A) X-અક્ષ પર \n(B) Y-અક્ષ પર \n(C) ઉગમબિંદુ",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> 1 - (B), 2 - (A)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: જો X = 0, તો બિંદુ Y પર. જો Y = 0, તો બિંદુ X પર. જે હાજર હોય એના પર બિંદુ બેસે!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 12",
+      "question": "વિભાગ A ને વિભાગ B સાથે જોડો: \n1. સમય વિરુદ્ધ અંતરનો આલેખ \n2. વર્તુળ આલેખમાં કુલ ખૂણો \n\n(A) 180° \n(B) વેગ/ઝડપ દર્શાવે \n(C) 360°",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> 1 - (B), 2 - (C)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: આખું વર્તુળ એટલે 360 ડિગ્રી અને અંતર/સમય એટલે ગતિ (ઝડપ).</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 13",
+      "question": "વિભાગ A ને વિભાગ B સાથે જોડો: \n1. યામ (x, y) \n2. છેદબિંદુ (Intersection point) \n\n(A) બે ધરીઓ જ્યાં મળે \n(B) બિંદુનું સરનામું \n(C) આલેખ પત્ર",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> 1 - (B), 2 - (A)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: યામ એટલે બિંદુનું 'Address'. છેદબિંદુ એટલે જ્યાં બે રસ્તા (અક્ષો) ભેગા થાય.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 14",
+      "question": "વિભાગ A ને વિભાગ B સાથે જોડો: \n1. X-અક્ષ \n2. Y-અક્ષ \n\n(A) ઊભી રેખા \n(B) આડી રેખા \n(C) વર્તુળ",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> 1 - (B), 2 - (A)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ABC માં X પહેલા આવે (આડી), Y પછી આવે (ઊભી).</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 15",
+      "question": "વિભાગ A ને વિભાગ B સાથે જોડો: \n1. બિંદુ (5, 5) \n2. બિંદુ (0, 0) \n\n(A) ઉગમબિંદુ \n(B) બંને અક્ષોથી સમાન અંતરે \n(C) માત્ર X-અક્ષ પર",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> 1 - (B), 2 - (A)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: (5,5) એટલે X અને Y બંને બાજુથી 5 કદમ દૂર - એટલે કે સમાન અંતર!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 16",
+      "question": "વિભાગ A ને વિભાગ B સાથે જોડો: \n1. માહિતીનું આલેખન \n2. આલેખનું મુખ્ય અંગ \n\n(A) પ્રમાણમાપ (Scale) \n(B) ચિત્ર દ્વારા રજૂઆત \n(C) પેન્સિલ",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> 1 - (B), 2 - (A)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: આલેખ એટલે 'ચિત્ર' રજૂઆત. પ્રમાણમાપ વગર આલેખ અધૂરો છે!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 17",
+      "question": "વિભાગ A ને વિભાગ B સાથે જોડો: \n1. રેખીય આલેખમાં બિંદુઓ \n2. ડેટા પોઈન્ટ્સ \n\n(A) (x, y) સ્વરૂપે \n(B) સીધી રેખામાં ગોઠવાયેલ \n(C) આલેખની બહાર",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> 1 - (B), 2 - (A)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: રેખીય આલેખ એટલે 'એક જ લાઈન' માં બધા બિંદુઓ હોય!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 18",
+      "question": "વિભાગ A ને વિભાગ B સાથે જોડો: \n1. X-અક્ષ પરના કોઈ બિંદુનો Y-યામ \n2. Y-અક્ષ પરના કોઈ બિંદુનો X-યામ \n\n(A) શૂન્ય \n(B) એક \n(C) અનંત",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> 1 - (A), 2 - (A)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: જે ધરી પર હોઈએ, તેની વિરુદ્ધ ધરીની કિંમત હંમેશા 'ઝીરો' (0) જ હોય.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 19",
+      "question": "વિભાગ A ને વિભાગ B સાથે જોડો: \n1. બિંદુ (1, 10) \n2. બિંદુ (10, 1) \n\n(A) Y-યામ 1 છે \n(B) X-યામ 1 છે \n(C) ઉગમબિંદુ છે",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> 1 - (B), 2 - (A)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: (X, Y) માં જે જગ્યાએ 1 લખ્યો હોય તે તેનો યામ કહેવાય. પહેલા સ્થાને હોય તો X, બીજા સ્થાને હોય તો Y.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 20",
+      "question": "વિભાગ A ને વિભાગ B સાથે જોડો: \n1. આલેખપત્ર પર (1, 2) અને (2, 1) \n2. આલેખપત્ર પર (3, 3) અને (3, 3) \n\n(A) એક જ બિંદુ દર્શાવે \n(B) અલગ અલગ બિંદુઓ છે \n(C) ઉગમબિંદુ છે",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> 1 - (B), 2 - (A)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: જો ક્રમ બદલાય તો બિંદુ બદલાય! (1,2) ≠ (2,1). પણ (3,3) તો (3,3) જ રહે.</p></div>"
+    }
+  ]
+}
