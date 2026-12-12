@@ -206,3 +206,211 @@ var Std8_Maths_1_Mark = {
     }
   ]
 }
+,
+"2": {
+  "chapterName": "પ્રકરણ 2",
+  "chapterTitle": "એક ચલ રેખીય સમીકરણ",
+  "questionType": "એક વાક્યમાં ઉત્તર",
+  "qa_list": [
+    {
+      "questionNumber": "પ્રશ્ન 1",
+      "question": "એક ચલ રેખીય સમીકરણમાં ચલની મહત્તમ ઘાત કેટલી હોય છે?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> એક ચલ રેખીય સમીકરણમાં ચલની મહત્તમ ઘાત હંમેશા 1 હોય છે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 'રેખીય' એટલે 'એકડો' (1) - યાદ રાખવું કે ઘાત હંમેશા 1 જ હોવી જોઈએ!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 2",
+      "question": "સમીકરણમાં વપરાતા બરાબર (=) ના ચિહ્નને શું કહેવાય છે?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> સમીકરણમાં વપરાતા '=' ના ચિહ્નને 'સમતા' (Equality) કહેવામાં આવે છે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: = એટલે 'ઇક્વલ', જે દર્શાવે છે કે બંને બાજુ પલ્લું સમાન છે!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 3",
+      "question": "જો x + 5 = 12 હોય, તો x ની કિંમત શોધો.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> x = 12 - 5 = 7. તેથી x ની કિંમત 7 છે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: પ્લસ (+) બરાબરની પેલે પાર જાય તો માઇનસ (-) થઈ જાય!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 4",
+      "question": "જો y - 8 = 10 હોય, તો y ની કિંમત જણાવો.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> y = 10 + 8 = 18. તેથી y ની કિંમત 18 છે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: માઇનસ (-) બોર્ડર કૂદે તો પ્લસ (+) બની જાય!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 5",
+      "question": "3x = 21 સમીકરણનો ઉકેલ શું મળે?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> x = 21 / 3 = 7. તેથી ઉકેલ 7 મળે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ગુણાકારમાં હોય તે સામે જાય તો ભાગાકારમાં (છેદમાં) બેસી જાય!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 6",
+      "question": "ચલ એટલે શું?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> જેની કિંમત નિશ્ચિત ન હોય અને જુદી જુદી કિંમતો ધારણ કરી શકે તેને 'ચલ' કહેવાય (દા.ત. x, y, z).</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 'ચલ' એટલે જે 'ચાલતું' (બદલાતું) રહે તે!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 7",
+      "question": "જો x / 4 = 5 હોય, તો x બરાબર કેટલા થાય?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> x = 5 * 4 = 20. તેથી x ની કિંમત 20 થાય.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ભાગાકારમાં (નીચે) હોય તે સામે જાય તો ગુણાકારમાં (ઉપર) આવી જાય!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 8",
+      "question": "2x - 3 = 7 માં x ને શું કહેવામાં આવે છે?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> અહીં x ને 'ચલ' (Variable) કહેવામાં આવે છે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: અંગ્રેજી મૂળાક્ષરો ગણિતમાં આવે એટલે સમજી જવું કે તે 'ચલ' જ છે!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 9",
+      "question": "સમીકરણ 5x + 2 = 12 માં 'પદ' કયા કયા છે?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> આ સમીકરણમાં 5x, 2 અને 12 એ પદો છે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: પ્લસ, માઇનસ કે બરાબરથી જે અલગ પડે તે બધા જ 'પદ'!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 10",
+      "question": "જો કોઈ સંખ્યાના બમણા 20 હોય, તો તે સંખ્યા કઈ?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> ધારો કે સંખ્યા x છે, 2x = 20 માટે x = 10. તેથી તે સંખ્યા 10 છે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 'બમણા' આવે એટલે 2 વડે ભાગી નાખવાના!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 11",
+      "question": "સમીકરણના ઉકેલ વખતે કઈ ક્રિયા કરવાથી સમીકરણની ક્ષમતા જળવાઈ રહે છે?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> સમીકરણની બંને બાજુ સમાન ગાણિતિક ક્રિયા (ઉમેરવું, બાદ કરવું, ગુણવું કે ભાગવું) કરવાથી સમતા જળવાઈ રહે છે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ત્રાજવાની જેમ બંને બાજુ સરખું જ વજન આપવાનું!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 12",
+      "question": "2x / 3 = 10 નો ઉકેલ શોધો.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> 2x = 10 * 3 => 2x = 30 => x = 15. તેથી ઉકેલ 15 મળે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: નીચેવાળાને ઉપર મોકલો અને ઉપરવાળાને નીચે લાવો!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 13",
+      "question": "જો 1.6 = y / 1.5 હોય, તો y શોધો.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> y = 1.6 * 1.5 = 2.40. તેથી y ની કિંમત 2.4 છે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: દશાંશ ચિહ્ન ભૂલીને ગુણાકાર કરો (16 * 15 = 240) અને પછી બે પોઈન્ટ કાપો!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 14",
+      "question": "સમીકરણમાં LHS અને RHS નું પૂરું નામ આપો.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> LHS = Left Hand Side (ડાબી બાજુ) અને RHS = Right Hand Side (જમણી બાજુ).</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ડાબો હાથ એટલે LHS, જમણો હાથ એટલે RHS - વચ્ચે બોર્ડર '='!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 15",
+      "question": "જો 7x - 9 = 16 હોય, તો 7x ની કિંમત કેટલી થાય?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> 7x = 16 + 9 = 25. તેથી 7x ની કિંમત 25 થાય.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: જ્યારે આખું પદ શોધવાનું હોય ત્યારે બાકીના અચળને સામે મોકલી દો!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 16",
+      "question": "એક ચલ રેખીય સમીકરણનું પ્રમાણિત સ્વરૂપ જણાવો.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> ax + b = 0 (જ્યાં a ≠ 0).</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ચલ x સાથે 'a' અને એકલો 'b' - આ છે સમીકરણનો ઢાંચો!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 17",
+      "question": "જો 2y + 9 = 4 હોય, તો y ની કિંમત શું થાય?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> 2y = 4 - 9 = -5 => y = -5/2. તેથી y ની કિંમત -2.5 અથવા -5/2 છે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: નાની સંખ્યામાંથી મોટી બાદ થાય તો જવાબ ઋણ (-) આવે!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 18",
+      "question": "3x = 2x + 18 માં x ની કિંમત શોધો.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> 3x - 2x = 18 => x = 18. તેથી x ની કિંમત 18 છે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: સજાતીય પદોને (x વાળા પદો) એક બાજુ ભેગા કરો!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 19",
+      "question": "કોઈ સંખ્યાના અડધામાં 3 ઉમેરતા 10 મળે, તેને સમીકરણ સ્વરૂપે લખો.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> ધારો કે સંખ્યા x છે, સમીકરણ: x/2 + 3 = 10.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: અડધા એટલે છેદમાં 2, ઉમેરવું એટલે + !</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 20",
+      "question": "5t - 3 = 3t - 5 માં t વાળા પદો ડાબી બાજુ લાવતા શું મળે?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> 5t - 3t = 2t. (ડાબી બાજુ ફક્ત 2t રહેશે જો -3 ને સામે મોકલીએ).</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: સરખા ભાઈઓને ભેગા કરો, નિશાની બદલવાનું ના ભૂલો!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 21",
+      "question": "સમીકરણ 8x = 40 માં x નો સહગુણક કયો છે?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> x નો સહગુણક 8 છે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ચલની બાજુમાં જે સંખ્યા ચોંટેલી હોય, તેને જ સહગુણક કહેવાય!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 22",
+      "question": "બે ક્રમિક સંખ્યાઓનો સરવાળો 11 છે, તેને સમીકરણ સ્વરૂપે લખો.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> ધારો કે પ્રથમ સંખ્યા x છે, બીજી x + 1 છે. સમીકરણ: x + (x + 1) = 11 અથવા 2x + 1 = 11.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ક્રમિક એટલે એક પછી એક, એટલે કે +1 ઉમેરતા જવું!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 23",
+      "question": "જો z / 3 = -2 હોય, તો z ની કિંમત કેટલી?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> z = -2 * 3 = -6. તેથી z ની કિંમત -6 છે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: એક ઋણ (-) અને એક ધન (+) નો ગુણાકાર હંમેશા ઋણ (-) જ આવે!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 24",
+      "question": "શું x + y = 7 એ એક ચલ રેખીય સમીકરણ છે?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> ના, કારણ કે તેમાં બે ચલ (x અને y) છે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: નામમાં જ છે 'એક ચલ', એટલે ABC માંથી માત્ર એક જ અક્ષર હોવો જોઈએ!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 25",
+      "question": "સમીકરણ 2x - 3 = 7 નો ઉકેલ x = 5 સાચો છે કે ખોટો તે ચકાસો.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> LHS = 2(5) - 3 = 10 - 3 = 7. RHS પણ 7 છે. તેથી ઉકેલ સાચો છે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: આપેલી કિંમત સમીકરણમાં મૂકો, જો બંને બાજુ સરખી થાય તો તમે સાચા!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 26",
+      "question": "જો 15/4 - 7x = 9 હોય, તો આ કેવા પ્રકારનું સમીકરણ છે?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> આ એક ચલ રેખીય સમીકરણ છે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ચલ એક જ છે અને ઘાત 1 છે, એટલે તે રેખીય જ હોય!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 27",
+      "question": "સમીકરણ ઉકેલવામાં 'બાજુ બદલવી' (Transposing) એટલે શું?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> પદને LHS થી RHS તરફ અથવા RHS થી LHS તરફ લઈ જવાની ક્રિયાને બાજુ બદલવી કહે છે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: બાજુ બદલાય તો નિશાની પણ બદલાય - આ યાદ જ રાખી લેવું!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 28",
+      "question": "જો x/3 + 1 = 7/15 હોય, તો x/3 ની કિંમત શોધો.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> x/3 = 7/15 - 1 = (7-15)/15 = -8/15.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: લસાઅ (LCM) લઈને જ અપૂર્ણાંકની બાદબાકી કરવી!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 29",
+      "question": "3(x-3) = 15 હોય તો x - 3 ની કિંમત કેટલી?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> x - 3 = 15 / 3 = 5.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: કૌંસની બહારના ગુણાકારને પહેલા સામે ભાગાકારમાં મોકલો!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 30",
+      "question": "એક ચલ રેખીય સમીકરણને કેટલા ઉકેલ હોય છે?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> એક ચલ રેખીય સમીકરણને હંમેશા એક અને માત્ર એક જ (અનન્ય) ઉકેલ હોય છે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: એક ચલ અને એક ઘાત હોય તો ઉકેલ પણ એકડો (1) જ મળે!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 31",
+      "question": "14y - 8 = 13 માં -8 ને જમણી બાજુ લઈ જતા સમીકરણ શું બનશે?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> 14y = 13 + 8 એટલે કે 14y = 21.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: માઇનસનું પ્લસ કરવાનું ભૂલતા નહીં!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 32",
+      "question": "x/2 = 7 હોય તો x ની કિંમત કેટલી?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> x = 7 * 2 = 14.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: છેદમાં રહેલો 2 સામે જઈને 7 ને ગુણી નાખશે!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 33",
+      "question": "સમીકરણ 10 = 2 + x માં x ને સૂત્રનો કર્તા બનાવતા શું મળે?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> x = 10 - 2 = 8.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: x ને એકલો પાડી દો, તેની સાથે જે હોય તેને સામે ભગાડો!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 34",
+      "question": "કૌંસ છોડો: 2(x - 5)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> 2 * x - 2 * 5 = 2x - 10.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: બહાર બેઠેલો મહેમાન અંદરના દરેક સભ્ય સાથે ગુણાશે!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 35",
+      "question": "7x / 5 = 14 માં x શોધો.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> x = (14 * 5) / 7 = 2 * 5 = 10.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: પહેલા છેદને સામે ગુણાકારમાં મોકલો, પછી અંશને નીચે લાવો!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 36",
+      "question": "જો 6x = 12 હોય, તો x/2 ની કિંમત કેટલી?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> પેલા x શોધો: x = 12/6 = 2. હવે x/2 = 2/2 = 1. જવાબ 1 આવશે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ઉતાવળ ન કરવી, પેલા x શોધી પછી માંગેલી કિંમતમાં મૂકવો!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 37",
+      "question": "સમીકરણ 4z + 3 = 6 + 2z માં z વાળા પદો એકબાજુ લેતા શું મળે?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> 4z - 2z = 2z.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ચલ વાળા પદોને હંમેશા ડાબી બાજુ રાખો, ગણતરી સહેલી પડશે!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 38",
+      "question": "જો x = 4/5 (x + 10) હોય, તો 5 ને સામે મોકલતા શું પદ બને?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> 5x = 4(x + 10).</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: છેદ બરાબરની સામે જાય તો આખા અંશના ગુણાકારમાં આવે!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 39",
+      "question": "સમીકરણ (x+1)/(2x+3) = 3/8 માં ચોકડી ગુણાકાર કેવી રીતે થાય?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> 8(x + 1) = 3(2x + 3).</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ચોકડી ગુણાકાર એટલે સામ-સામે અંશ અને છેદનો ગુણાકાર!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 40",
+      "question": "સમીકરણ ઉકેલવાનો મુખ્ય હેતુ શું છે?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> સમીકરણમાં આપેલા અજ્ઞાત ચલની એવી કિંમત શોધવી કે જેથી ડાબી બાજુ અને જમણી બાજુ સમાન થાય.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: x ની સાચી વેલ્યુ શોધવી એ જ આપણું મિશન!</p></div>"
+    }
+  ]
+}
