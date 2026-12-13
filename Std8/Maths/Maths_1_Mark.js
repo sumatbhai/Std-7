@@ -622,3 +622,211 @@ var Std8_Maths_1_Mark = {
     }
   ]
 }
+,
+"4": {
+  "chapterName": "પ્રકરણ 4",
+  "chapterTitle": "માહિતીનું નિયમન",
+  "questionType": "એક વાક્યમાં ઉત્તર",
+  "qa_list": [
+    {
+      "questionNumber": "પ્રશ્ન 1",
+      "question": "માહિતી એટલે શું?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> જે બાબતો કે સંખ્યાઓ ભેગી કરવામાં આવે છે તેને માહિતી (Data) કહેવામાં આવે છે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: NJ Classes યાદ રાખો - માહિતી એટલે 'આંકડાકીય વિગતોનો સંગ્રહ'.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 2",
+      "question": "ચિત્ર આલેખ (Pictograph) કોને કહેવાય?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> આપેલી માહિતીને સંકેતોનો ઉપયોગ કરીને કરવામાં આવતી ચિત્રાત્મક રજૂઆતને ચિત્ર આલેખ કહે છે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ચિત્ર = ચિત્ર દ્વારા રજૂઆત (Picture + Graph).</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 3",
+      "question": "લંબ આલેખમાં સ્તંભોની પહોળાઈ કેવી રાખવામાં આવે છે?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> લંબ આલેખમાં દરેક સ્તંભની પહોળાઈ હંમેશા સમાન રાખવામાં આવે છે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: પહોળાઈ સરખી - ઊંચાઈ માહિતી મુજબ અલગ.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 4",
+      "question": "દ્વિ-લંબ આલેખનો ઉપયોગ ક્યારે થાય છે?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> જ્યારે માહિતીના બે સમૂહની એકસાથે સરખામણી કરવાની હોય ત્યારે દ્વિ-લંબ આલેખ વપરાય છે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: દ્વિ = બે, જ્યારે બે બાબતોની 'સરખામણી' કરવી હોય ત્યારે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 5",
+      "question": "આવૃત્તિ એટલે શું?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> કોઈ ચોક્કસ અવલોકન માહિતીમાં જેટલી વખત આવતું હોય, તે સંખ્યાને તે અવલોકનની આવૃત્તિ કહે છે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: સંખ્યાનું પુનરાવર્તન = તેની આવૃત્તિ.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 6",
+      "question": "વર્ગ એટલે શું?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> જ્યારે માહિતી ખૂબ મોટી હોય ત્યારે તેને ટૂંકમાં રજૂ કરવા માટે અવલોકનોના સમૂહ બનાવવામાં આવે છે, જેને વર્ગ કહે છે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: મોટા ડેટાને નાના ગૃપમાં વહેંચવો એટલે વર્ગ.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 7",
+      "question": "વર્ગ અંતરાલ 20-30 માં અધઃ સીમા કઈ છે?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> વર્ગ અંતરાલ 20-30 માં અધઃ સીમા 20 છે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ડાબી બાજુની નાની સંખ્યા = અધઃ સીમા.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 8",
+      "question": "વર્ગ અંતરાલ 50-60 માં ઊર્ધ્વ સીમા જણાવો.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> વર્ગ અંતરાલ 50-60 માં ઊર્ધ્વ સીમા 60 છે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: જમણી બાજુની મોટી સંખ્યા = ઊર્ધ્વ સીમા.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 9",
+      "question": "વર્ગ લંબાઈ એટલે શું?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> ઊર્ધ્વ સીમા અને અધઃ સીમાના તફાવતને વર્ગ લંબાઈ કહેવામાં આવે છે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: વર્ગ લંબાઈ = મોટી સંખ્યા - નાની સંખ્યા (તફાવત).</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 10",
+      "question": "સ્તંભ આલેખ (Histogram) ક્યારે દોરવામાં આવે છે?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> જ્યારે માહિતી સતત વર્ગોમાં વહેંચાયેલી હોય ત્યારે તેને દર્શાવવા સ્તંભ આલેખ દોરવામાં આવે છે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: સતત વર્ગો (0-10, 10-20...) હોય ત્યારે જ 'ચોંટેલા' સ્તંભો (Histogram) આવે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 11",
+      "question": "પાઈ ચાર્ટનું બીજું નામ શું છે?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> પાઈ ચાર્ટનું બીજું નામ વર્તુળ આલેખ (Circle Graph) છે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: પાઈ (Pie) ગોળ હોય એટલે વર્તુળ આલેખ.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 12",
+      "question": "વર્તુળ આલેખમાં બધા જ કેન્દ્રીય ખૂણાઓના માપનો સરવાળો કેટલો થાય?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> વર્તુળ આલેખમાં કેન્દ્ર પાસેના બધા જ ખૂણાઓના માપનો સરવાળો 360° થાય છે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: આખું વર્તુળ = 360 ડિગ્રી.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 13",
+      "question": "કેન્દ્રીય ખૂણો શોધવાનું સૂત્ર લખો.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> કેન્દ્રીય ખૂણો = (ઘટકનું મૂલ્ય / કુલ મૂલ્ય) × 360°</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: (માગેલ ભાગ / કુલ ભાગ) ગુણ્યા 360.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 14",
+      "question": "તક (Chance) એટલે શું?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> કોઈપણ ઘટના બનશે કે નહીં તેની શક્યતાને 'તક' કહેવામાં આવે છે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: તક એટલે 'શક્યતા' - જેમ કે આજે વરસાદ આવશે કે નહીં.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 15",
+      "question": "પ્રયોગમાં પરિણામ એટલે શું?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> યાદચ્છિક પ્રયોગ કરવાથી જે નિષ્કર્ષ મળે તેને પરિણામ કહેવામાં આવે છે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: સિક્કો ઉછાળતા 'છાપ' મળી - તો છાપ એ પરિણામ છે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 16",
+      "question": "સંભાવના શોધવાનું સામાન્ય સૂત્ર લખો.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> સંભાવના P(E) = ઘટના માટેના સાનુકૂળ પરિણામોની સંખ્યા / કુલ પરિણામોની સંખ્યા</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: (ઉપર: માગેલ, નીચે: કુલ).</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 17",
+      "question": "એક સિક્કો ઉછાળતા કુલ કેટલા પરિણામો મળે?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> એક સિક્કો ઉછાળતા કુલ 2 પરિણામો મળે (છાપ - H અને કાંટો - T).</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: સિક્કો = 2 બાજુ = 2 પરિણામ.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 18",
+      "question": "પાસો (Die) ફેંકતા કુલ કેટલા પરિણામો મળે?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> પાસો ફેંકતા કુલ 6 પરિણામો મળે (1, 2, 3, 4, 5, 6).</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: પાસાને 6 સપાટી હોય એટલે 6 પરિણામ.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 19",
+      "question": "ચોક્કસ ઘટનાની સંભાવના કેટલી હોય છે?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> જે ઘટના ચોક્કસપણે બનવાની જ હોય તેની સંભાવના 1 હોય છે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 100% ખાતરી = 1 સંભાવના.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 20",
+      "question": "અશક્ય ઘટનાની સંભાવના કેટલી હોય છે?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> જે ઘટના ક્યારેય બની શકે તેમ ન હોય તેની સંભાવના 0 હોય છે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: જે ન જ થાય તે શૂન્ય (0).</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 21",
+      "question": "વર્ગ 25-35 ની વર્ગ લંબાઈ કેટલી થાય?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> 35 - 25 = 10, તેથી વર્ગ લંબાઈ 10 થાય.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: મોટામાંથી નાનું બાદ કરો.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 22",
+      "question": "આવૃત્તિ ચિહ્ન '||||' (ચાર ઊભી લીટી અને એક ત્રાંસી) શું દર્શાવે છે?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> આ ચિહ્ન આવૃત્તિ 5 દર્શાવે છે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ચાર લીટીને પાંચમી કાપે એટલે 'પાંચનો પંજો'.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 23",
+      "question": "ઘટના (Event) એટલે શું?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> પ્રયોગના એક કે તેથી વધુ પરિણામોના સમૂહને ઘટના કહે છે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: પરિણામોનો મેળો એટલે ઘટના.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 24",
+      "question": "સંભાવનાની કિંમત હંમેશા કયા ગાળામાં હોય છે?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> સંભાવના હંમેશા 0 અને 1 ની વચ્ચે (0 અને 1 સહિત) હોય છે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: સંભાવના ક્યારેય ઋણ કે 1 થી મોટી ન હોય.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 25",
+      "question": "એક સિક્કો ઉછાળતા 'છાપ' મળવાની સંભાવના કેટલી?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> સિક્કાના કુલ 2 પરિણામ છે, છાપ 1 છે, તેથી સંભાવના 1/2 થાય.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: (છાપ 1 / કુલ 2) = 0.5 અથવા 1/2.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 26",
+      "question": "વર્ગ અંતરાલ 100-150 ની મધ્યકિંમત શું થાય?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> મધ્યકિંમત = (100 + 150) / 2 = 250 / 2 = 125.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: બંનેનો સરવાળો કરી અડધા કરો.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 27",
+      "question": "વર્ગીકૃત માહિતી એટલે શું?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> અવ્યવસ્થિત માહિતીને જ્યારે વર્ગોમાં ગોઠવવામાં આવે ત્યારે તેને વર્ગીકૃત માહિતી કહે છે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: માહિતીને સિસ્ટમેટિક ખાનામાં મુકવી એટલે વર્ગીકરણ.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 28",
+      "question": "પાસો ફેંકતા '7' અંક આવવાની સંભાવના કેટલી?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> પાસા પર 7 અંક હોતો નથી, તેથી આ અશક્ય ઘટના છે અને સંભાવના 0 છે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: પાસા પર 1 થી 6 જ હોય, 7 ન હોય!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 29",
+      "question": "સ્તંભ આલેખમાં x-અક્ષ પર શું દર્શાવવામાં આવે છે?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> સ્તંભ આલેખમાં x-અક્ષ પર સામાન્ય રીતે વર્ગ અંતરાલ દર્શાવવામાં આવે છે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: આડી લાઈન (X) = વર્ગો.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 30",
+      "question": "સ્તંભ આલેખમાં y-અક્ષ પર શું દર્શાવવામાં આવે છે?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> સ્તંભ આલેખમાં y-અક્ષ પર આવૃત્તિ દર્શાવવામાં આવે છે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ઊભી લાઈન (Y) = સંખ્યા (આવૃત્તિ).</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 31",
+      "question": "જો 100 માંથી 25 બાળકોને ગણિત ગમે છે, તો પાઈ ચાર્ટમાં તેનો ભાગ કેટલો ગણાય?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> ભાગ = 25 / 100 = 1/4 ભાગ.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 25 ચોક 100, એટલે કે ચોથો ભાગ.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 32",
+      "question": "માહિતીના પ્રસારને શું કહેવાય?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> માહિતીના સૌથી મોટા અને સૌથી નાના અવલોકન વચ્ચેના તફાવતને 'વિસ્તાર' (Range) કહે છે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: વિસ્તાર = Max - Min.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 33",
+      "question": "વર્તુળ આલેખમાં 50% માહિતીને કેટલા અંશના ખૂણા વડે દર્શાવાય?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> 50% એટલે અડધો ભાગ, તેથી 360° ના અડધા 180° થાય.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: અડધું વર્તુળ = 180°.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 34",
+      "question": "યાદચ્છિક પ્રયોગ એટલે શું?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> જે પ્રયોગના તમામ શક્ય પરિણામો પહેલેથી જ જાણતા હોઈએ પરંતુ ચોક્કસ શું પરિણામ આવશે તેનું અનુમાન ન કરી શકાય તેને યાદચ્છિક પ્રયોગ કહે છે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ખબર છે શું શું થશે, પણ શું થશે તે ખબર નથી! (Random Experiment).</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 35",
+      "question": "પાસો ફેંકતા 'યુગ્મ' (બેકી) સંખ્યા મળવાની સંભાવના કેટલી?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> કુલ 6 માંથી 3 બેકી સંખ્યા (2, 4, 6) છે, તેથી સંભાવના 3/6 = 1/2 થાય.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: અડધી એકી અને અડધી બેકી - એટલે જવાબ 1/2.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 36",
+      "question": "વર્ગ 0-10 માં કઈ સંખ્યાનો સમાવેશ કરવામાં આવતો નથી?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> વર્ગ 0-10 માં ઉર્ધ્વ સીમા 10 નો સમાવેશ તે વર્ગમાં થતો નથી (તે પછીના વર્ગ 10-20 માં લેવાય છે).</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: બોર્ડર લાઈન પરની સંખ્યા હંમેશા 'આગળ' ના ખાનામાં જાય.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 37",
+      "question": "માહિતીના ટૂંકા વર્ગીકરણ માટે કયું કોષ્ટક બનાવાય છે?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> માહિતીના ટૂંકા વર્ગીકરણ માટે આવૃત્તિ વિતરણ કોષ્ટક બનાવાય છે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ચિહ્ન વાળું ટેબલ = આવૃત્તિ વિતરણ કોષ્ટક.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 38",
+      "question": "વર્તુળ આલેખમાં 25% માહિતીને કેટલા અંશના ખૂણા વડે દર્શાવાય?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> 25% એટલે ચોથો ભાગ, તેથી 360° / 4 = 90°.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 25% = કાટખૂણો (90°).</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 39",
+      "question": "જો કુલ 40 અવલોકનો હોય અને કોઈ અવલોકનની આવૃત્તિ 10 હોય, તો પાઈ ચાર્ટમાં તેનો ખૂણો શોધો.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (10/40) × 360° = (1/4) × 360° = 90°.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 10 એ 40 નો ચોથો ભાગ છે, એટલે 360 નો ચોથો ભાગ 90.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 40",
+      "question": "ઘટના બનવાની સંભાવના ઋણ હોઈ શકે?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> ના, સંભાવના ક્યારેય ઋણ હોઈ શકે નહીં.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: સંભાવના 0 થી 1 ની વચ્ચે જ હોય, Never Negative.</p></div>"
+    }
+  ]
+}
