@@ -414,3 +414,211 @@ var Std8_Maths_1_Mark = {
     }
   ]
 }
+,
+"3": {
+  "chapterName": "પ્રકરણ 3",
+  "chapterTitle": "ચતુષ્કોણની સમજ",
+  "questionType": "એક વાક્યમાં ઉત્તર",
+  "qa_list": [
+    {
+      "questionNumber": "પ્રશ્ન 1",
+      "question": "બહુકોણ કોને કહેવાય?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> ફક્ત રેખાખંડોથી બનેલા સાદા બંધ વક્રને બહુકોણ કહેવામાં આવે છે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 'બહુ' એટલે વધારે અને 'કોણ' એટલે ખૂણા, એટલે કે જે રેખાખંડોથી બનેલી બંધ આકૃતિ હોય તેને બહુકોણ કહેવાય.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 2",
+      "question": "બહુકોણ બનવા માટે ઓછામાં ઓછી કેટલી બાજુઓ જોઈએ?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> બહુકોણ બનવા માટે ઓછામાં ઓછી 3 બાજુઓ હોવી જોઈએ.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 2 રેખાખંડથી આકૃતિ બંધ ન થાય, એટલે સૌથી નાનો બહુકોણ 'ત્રિકોણ' છે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 3",
+      "question": "બહિર્મુખ બહુકોણ એટલે શું?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> જે બહુકોણના તમામ વિકર્ણો તેના અંદરના ભાગમાં હોય, તેને બહિર્મુખ બહુકોણ કહે છે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 'બહિર' એટલે બહાર નીકળતા ખૂણા, જેમાં કોઈ ખૂણો અંદર દબાયેલો ન હોય.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 4",
+      "question": "અંતર્મુખ બહુકોણ કોને કહેવાય?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> જે બહુકોણનો ઓછામાં ઓછો એક વિકર્ણ બહુકોણના બહારના ભાગમાં હોય, તેને અંતર્મુખ બહુકોણ કહે છે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: જેનો એક ખૂણો ગુફા જેવો 'અંદર' જતો હોય તે અંતર્મુખ.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 5",
+      "question": "નિયમિત બહુકોણ એટલે શું?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> જે બહુકોણની બધી જ બાજુઓ અને બધા જ ખૂણા સમાન હોય, તેને નિયમિત બહુકોણ કહે છે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: નિયમિત એટલે 'બધું સરખું' (સમબાજુ + સમાનખૂણા).</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 6",
+      "question": "ચતુષ્કોણના અંદરના બધા જ ખૂણાઓના માપનો સરવાળો કેટલો થાય?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> ચતુષ્કોણના અંદરના ચારેય ખૂણાઓના માપનો સરવાળો 360° થાય છે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ચતુષ્કોણમાં 2 ત્રિકોણ બને (180° + 180° = 360°).</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 7",
+      "question": "બહુકોણના વિકર્ણની સંખ્યા શોધવાનું સૂત્ર શું છે?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> વિકર્ણની સંખ્યા = n(n-3)/2 , જ્યાં n = બાજુઓની સંખ્યા.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: n એટલે બાજુઓ, તેને 3 બાદ કરીને અડધા કરવાના.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 8",
+      "question": "ત્રિકોણના વિકર્ણોની સંખ્યા કેટલી હોય?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> ત્રિકોણને એક પણ વિકર્ણ હોતો નથી (0 વિકર્ણ).</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ત્રિકોણમાં પાડોશી સિવાયનો કોઈ ખૂણો હોતો જ નથી!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 9",
+      "question": "પંચકોણના અંદરના ખૂણાઓનો સરવાળો કેટલો થાય?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> પંચકોણના અંદરના ખૂણાઓનો સરવાળો 540° થાય.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: (5-2) × 180° = 3 × 180 = 540°.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 10",
+      "question": "બહુકોણના બહિષ્કોણના માપનો સરવાળો કેટલો હોય છે?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> કોઈપણ બહુકોણના બહિષ્કોણના માપનો સરવાળો હંમેશા 360° જ હોય છે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: બાજુઓ ભલે ગમે તેટલી હોય, બહારનો સરવાળો હંમેશા 360 ફિક્સ છે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 11",
+      "question": "જે નિયમિત બહુકોણની 9 બાજુઓ હોય તેના દરેક બહિષ્કોણનું માપ શોધો.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> બહિષ્કોણનું માપ = 360° / 9 = 40°.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 360 ને બાજુઓની સંખ્યા વડે ભાગી નાખો!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 12",
+      "question": "સમાંતરબાજુ ચતુષ્કોણના સામસામેના ખૂણા કેવા હોય છે?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> સમાંતરબાજુ ચતુષ્કોણના સામસામેના ખૂણા સમાન (સરખા) હોય છે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: સમાંતરબાજુમાં 'સામસામે બધું સરખું' (બાજુ અને ખૂણા બંને).</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 13",
+      "question": "સમાંતરબાજુ ચતુષ્કોણના પાસપાસેના ખૂણાઓ કેવા હોય છે?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> સમાંતરબાજુ ચતુષ્કોણના પાસપાસેના ખૂણાઓ પૂરક (સરવાળો 180°) હોય છે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: પાડોશીનો સરવાળો હંમેશા 180° થાય.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 14",
+      "question": "સમબાજુ ચતુષ્કોણના વિકર્ણો એકબીજાને ક્યાં અને કેવી રીતે છેદે?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> સમબાજુ ચતુષ્કોણના વિકર્ણો એકબીજાને કાટખૂણે (90°) દુભાગે છે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: સમબાજુ = 'કાટખૂણે દુભાગે' યાદ જ રાખી લેવું.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 15",
+      "question": "કયા ચતુષ્કોણના વિકર્ણો સમાન હોય છે અને પરસ્પર કાટખૂણે દુભાગે છે?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> ચોરસના વિકર્ણો સમાન હોય છે અને પરસ્પર કાટખૂણે દુભાગે છે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ચોરસ એ 'બધા ગુણધર્મોનો રાજા' છે, તેમાં બધું જ આવે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 16",
+      "question": "લંબચોરસના દરેક ખૂણાનું માપ કેટલું હોય?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> લંબચોરસનો દરેક ખૂણો કાટખૂણો એટલે કે 90° હોય છે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: લંબચોરસ એટલે '90 ડિગ્રીનો ખૂણો' પાક્કો!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 17",
+      "question": "સમલંબ ચતુષ્કોણ કોને કહેવાય?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> જે ચતુષ્કોણમાં સામસામેની બાજુઓની માત્ર એક જ જોડ સમાંતર હોય, તેને સમલંબ ચતુષ્કોણ કહે છે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: માત્ર 1 જોડી સમાંતર = સમલંબ.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 18",
+      "question": "પતંગાકાર ચતુષ્કોણની કોઈ પણ એક લાક્ષણિકતા જણાવો.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> પતંગાકાર ચતુષ્કોણમાં પાસપાસેની બાજુઓની બે અલગ-અલગ જોડી સમાન લંબાઈની હોય છે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: પતંગમાં ઉપરની બે પાંખો સરખી અને નીચેની બે પાંખો સરખી હોય.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 19",
+      "question": "ષટ્કોણના અંદરના બધા ખૂણાનો સરવાળો કેટલો થાય?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> ષટ્કોણના અંદરના ખૂણાનો સરવાળો 720° થાય.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: (6-2) × 180 = 4 × 180 = 720°.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 20",
+      "question": "જો નિયમિત બહુકોણનો દરેક બહિષ્કોણ 45° નો હોય, તો તેની બાજુઓની સંખ્યા કેટલી?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> બાજુઓની સંખ્યા = 360° / 45° = 8 બાજુઓ.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 360 ભાગ્યા આપેલ ખૂણો કરો એટલે બાજુઓ મળી જાય.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 21",
+      "question": "નિયમિત ચતુષ્કોણનું બીજું નામ શું છે?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> નિયમિત ચતુષ્કોણને 'ચોરસ' કહેવામાં આવે છે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: જેની ચારેય બાજુ અને ચારેય ખૂણા સરખા તે ચોરસ.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 22",
+      "question": "ચતુષ્કોણના કેટલા અંગો હોય છે?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> ચતુષ્કોણના કુલ 10 અંગો હોય છે (4 બાજુઓ, 4 ખૂણા અને 2 વિકર્ણો).</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 4 + 4 + 2 = 10 બસ આટલું જ યાદ રાખવું.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 23",
+      "question": "n બાજુવાળા બહુકોણના અંદરના ખૂણાઓના માપનો સરવાળો શોધવાનું સૂત્ર લખો.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> સરવાળો = (n - 2) × 180°.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: બાજુમાંથી 2 બાદ કરો અને 180 વડે ગુણો.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 24",
+      "question": "શું 22° એ કોઈ નિયમિત બહુકોણના બહિષ્કોણનું માપ હોઈ શકે?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> ના, કારણ કે 360 ને 22 વડે નિઃશેષ ભાગી શકાતા નથી.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: જો 360 વડે ભાગ ન ચાલે, તો તે બહુકોણ શક્ય નથી.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 25",
+      "question": "નિયમિત બહુકોણમાં અંતઃકોણનું ઓછામાં ઓછું માપ કેટલું હોઈ શકે?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> ઓછામાં ઓછું 60° (સમબાજુ ત્રિકોણ માટે).</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: સૌથી નાનો બહુકોણ ત્રિકોણ છે, તેના ખૂણા 60° ના હોય.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 26",
+      "question": "નિયમિત બહુકોણમાં બહિષ્કોણનું વધુમાં વધુ માપ કેટલું હોઈ શકે?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> વધુમાં વધુ 120° હોઈ શકે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 180 - 60 (અંતઃકોણ) = 120°.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 27",
+      "question": "સમાંતરબાજુ ચતુષ્કોણ ABCD માં જો ∠A = 70° હોય તો ∠B નું માપ શોધો.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> ∠B = 180° - 70° = 110°.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: પાસપાસેના ખૂણા પૂરક હોય (સરવાળો 180).</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 28",
+      "question": "ચોરસ એ લંબચોરસ છે? (હા/ના)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> હા, ચોરસ એ લંબચોરસ પણ છે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ચોરસ પાસે લંબચોરસના બધા જ લક્ષણો છે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 29",
+      "question": "લંબચોરસના વિકર્ણોના માપ કેવા હોય છે?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> લંબચોરસના વિકર્ણોના માપ સમાન હોય છે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: લંબચોરસ અને ચોરસ - બંનેમાં વિકર્ણો સરખા હોય.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 30",
+      "question": "વિકર્ણ એટલે શું?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> બહુકોણના ક્રમિક ન હોય તેવા શિરોબિંદુઓને જોડતા રેખાખંડને વિકર્ણ કહે છે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: પાડોશીને છોડીને સામેવાળાને જોડે તે વિકર્ણ.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 31",
+      "question": "જે ચતુષ્કોણની બધી જ બાજુઓ સમાન હોય પણ ખૂણા કાટખૂણા ન હોય, તેને શું કહેવાય?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> તેને સમબાજુ ચતુષ્કોણ (Rhombus) કહેવાય.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: બધી બાજુ સરખી પણ ખૂણા ત્રાંસા = સમબાજુ.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 32",
+      "question": "ચતુષ્કોણના સામસામેના શિરોબિંદુઓને જોડતા રેખાખંડને શું કહે છે?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> તેને વિકર્ણ કહે છે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: સામસામેના પોઈન્ટ્સ એટલે વિકર્ણ.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 33",
+      "question": "ષટ્કોણના વિકર્ણોની સંખ્યા કેટલી હોય?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> ષટ્કોણના વિકર્ણોની સંખ્યા 9 હોય છે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: n(n-3)/2 = 6(3)/2 = 9.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 34",
+      "question": "જો સમાંતરબાજુ ચતુષ્કોણના એક ખૂણાનું માપ 90° હોય, તો તે કયા પ્રકારનો ચતુષ્કોણ બને?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> તે લંબચોરસ બને.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: સમાંતરબાજુ + એક ખૂણો 90 = લંબચોરસ.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 35",
+      "question": "કયા ચતુષ્કોણના વિકર્ણો પરસ્પર કાટખૂણે છેદે છે પણ દુભાગતા નથી?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> પતંગાકાર ચતુષ્કોણ.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: પતંગની કરંટીઓ કાટખૂણે હોય પણ એક મોટી અને એક નાની હોય.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 36",
+      "question": "સમાંતરબાજુ ચતુષ્કોણના વિકર્ણો એકબીજાને શું કરે છે?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> સમાંતરબાજુ ચતુષ્કોણના વિકર્ણો એકબીજાને દુભાગે (બે સમાન ભાગ કરે) છે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 'દુભાગે' એટલે બે ટુકડા સરખા કરવા.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 37",
+      "question": "દરેક ચોરસ એ સમબાજુ ચતુષ્કોણ છે? (ખરું/ખોટું)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> ખરું.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ચોરસમાં સમબાજુના બધા જ ગુણધર્મો હોય છે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 38",
+      "question": "દરેક લંબચોરસ એ ચોરસ છે? (ખરું/ખોટું)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> ખોટું.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: લંબચોરસની બધી બાજુઓ સરખી હોતી નથી, તેથી તે ચોરસ નથી.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 39",
+      "question": "દસ બાજુવાળા નિયમિત બહુકોણના અંદરના ખૂણાનો સરવાળો કેટલો થાય?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (10-2) × 180 = 8 × 180 = 1440°.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: સૂત્ર (n-2) × 180 લગાવો.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 40",
+      "question": "બહિષ્કોણ અને તેના પાસપાસેના અંતઃકોણનો સરવાળો કેટલો થાય?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> 180° થાય (રૈખિક જોડના ખૂણા).</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: અંદર અને બહારનો ખૂણો હંમેશા સીધી રેખા બનાવે.</p></div>"
+    }
+  ]
+}
