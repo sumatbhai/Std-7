@@ -830,3 +830,311 @@ var Std8_Maths_1_Mark = {
     }
   ]
 }
+,
+"5": {
+  "chapterName": "પ્રકરણ 5",
+  "chapterTitle": "વર્ગ અને વર્ગમૂળ",
+  "questionType": "એક વાક્યમાં ઉત્તર",
+  "qa_list": [
+    {
+      "questionNumber": "પ્રશ્ન 1",
+      "question": "વર્ગ સંખ્યા એટલે શું?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> જો કોઈ પ્રાકૃતિક સંખ્યા 'm' ને બીજી કોઈ પ્રાકૃતિક સંખ્યા 'n' ના વર્ગ (n²) તરીકે દર્શાવી શકાય, તો 'm' એ પૂર્ણવર્ગ સંખ્યા છે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: સંખ્યાને તે જ સંખ્યા સાથે ગુણવાથી મળતું પરિણામ એટલે 'વર્ગ'. (દા.ત. 5 × 5 = 25)</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 2",
+      "question": "પૂર્ણવર્ગ સંખ્યાનો એકમનો અંક કયો કયો હોઈ શકે?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> પૂર્ણવર્ગ સંખ્યાનો એકમનો અંક 0, 1, 4, 5, 6 અથવા 9 જ હોય.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: '0, 1, 4, 5, 6, 9' યાદ રાખો, બાકીના (2, 3, 7, 8) ક્યારેય ન હોય!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 3",
+      "question": "કયા અંકો એકમના સ્થાને હોય તો તે સંખ્યા પૂર્ણવર્ગ ન જ હોય?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> જે સંખ્યાનો એકમનો અંક 2, 3, 7 કે 8 હોય તે સંખ્યા ક્યારેય પૂર્ણવર્ગ ન હોય.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: મોબાઇલ નંબરની જેમ યાદ રાખો: 2378 = No Square!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 4",
+      "question": "એકી સંખ્યાનો વર્ગ કેવી સંખ્યા મળે?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> એકી સંખ્યાનો વર્ગ હંમેશા એકી સંખ્યા જ મળે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: એકી → એકી (3² = 9), બેકી → બેકી (4² = 16).</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 5",
+      "question": "જે સંખ્યાના અંતે શૂન્યોની સંખ્યા એકી હોય, શું તે પૂર્ણવર્ગ હોઈ શકે?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> ના, જે સંખ્યાના અંતે શૂન્યોની સંખ્યા એકી (1, 3, 5...) હોય તે પૂર્ણવર્ગ ન હોય.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: શૂન્યો હંમેશા જોડીમાં (બેકી સંખ્યામાં) જ જોઈએ.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 6",
+      "question": "સંખ્યા 27 નો વર્ગ કરવાથી એકમનો અંક શું મળે?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> 27 નો એકમનો અંક 7 છે, અને 7 નો વર્ગ 49 થાય, તેથી એકમનો અંક 9 મળે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: માત્ર છેલ્લા અંકનો વર્ગ કરી લો! 7² = 49 → 9.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 7",
+      "question": "પ્રથમ 'n' એકી પ્રાકૃતિક સંખ્યાઓનો સરવાળો કેટલો થાય?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> પ્રથમ 'n' એકી સંખ્યાઓનો સરવાળો n² થાય.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: જેટલી સંખ્યા, તેનો જ વર્ગ! (1+3+5 = 3 સંખ્યા, તો 3² = 9).</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 8",
+      "question": "બે ક્રમિક વર્ગ સંખ્યાઓ n² અને (n+1)² ની વચ્ચે કેટલી પૂર્ણવર્ગ ન હોય તેવી સંખ્યાઓ આવેલી હોય?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> n² અને (n+1)² ની વચ્ચે '2n' જેટલી સંખ્યાઓ આવેલી હોય.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: નાની સંખ્યાને 2 વડે ગુણી નાખો! (3² અને 4² વચ્ચે 2 × 3 = 6 સંખ્યા હોય).</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 9",
+      "question": "જે સંખ્યાનો એકમનો અંક 5 હોય તેવી સંખ્યાનો વર્ગ શોધવાની રીત શું?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> દશકના અંકને તેની પછીની ક્રમિક સંખ્યા સાથે ગુણી પાછળ 25 મૂકવા.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 35² → 3 × 4 = 12 અને પાછળ 25 = 1225.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 10",
+      "question": "પાયથાગોરિયન ત્રિપુટીના ત્રણ સભ્યો કયા સૂત્રથી મળે?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> કોઈપણ પ્રાકૃતિક સંખ્યા m > 1 માટે: 2m, m² - 1 અને m² + 1.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: સૌથી નાનો સભ્ય શોધવા 2m નો ઉપયોગ કરો.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 11",
+      "question": "વર્ગમૂળ એટલે શું?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> વર્ગ કરવાની ક્રિયાની ઉલટી પ્રક્રિયાને વર્ગમૂળ કહે છે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: જો 4 નો વર્ગ 16 હોય, તો 16 નું મૂળ (વર્ગમૂળ) 4 છે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 12",
+      "question": "વર્ગમૂળને દર્શાવવા માટે કયો સંકેત વપરાય છે?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> વર્ગમૂળને દર્શાવવા માટે '√' સંકેત વપરાય છે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: આને 'રૂટ' (Root) ચિહ્ન પણ કહેવામાં આવે છે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 13",
+      "question": "પુનરાવર્તિત બાદબાકીની રીતે વર્ગમૂળ શોધવા માટે કઈ સંખ્યાઓ બાદ કરવામાં આવે છે?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> આપેલ સંખ્યામાંથી 1 થી શરૂ કરીને ક્રમિક એકી સંખ્યાઓ બાદ કરવામાં આવે છે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 1, 3, 5, 7... બાદ કરો, જ્યાં સુધી 0 ન આવે!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 14",
+      "question": "અવિભાજ્ય અવયવીકરણની રીતમાં વર્ગમૂળ માટે અવયવોની કેટલી જોડ બનાવવી પડે?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> સમાન અવિભાજ્ય અવયવોની બબ્બેની જોડ (Pairs) બનાવવી પડે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: બે-બે ની જોડી બનાવો અને દરેકમાંથી એક એક લઈ ગુણાકાર કરો.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 15",
+      "question": "625 નું વર્ગમૂળ કેટલું થાય?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> 625 નું વર્ગમૂળ 25 થાય. (√625 = 25)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: છેલ્લે 25 હોય તો વર્ગમૂળમાં છેલ્લે 5 જ આવે!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 16",
+      "question": "ભાગાકારની રીતમાં જમણી બાજુથી અંકો ઉપર શું મૂકવામાં આવે છે?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> ભાગાકારની રીતમાં જમણી બાજુથી બબ્બે અંકોની જોડી પર લીટી (Bar) મૂકવામાં આવે છે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: બાર (Bar) એટલે જોડીમાં કામ કરવાની નિશાની.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 17",
+      "question": "જો સંખ્યામાં n અંકો હોય અને n બેકી હોય, તો તેના વર્ગમૂળમાં કેટલા અંકો હશે?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> જો n બેકી હોય, તો વર્ગમૂળમાં n/2 અંકો હશે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: અંકો અડધા કરી નાખવા! (દા.ત. 4 અંકની સંખ્યાનું વર્ગમૂળ 2 અંકનું હોય).</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 18",
+      "question": "જો સંખ્યામાં n અંકો હોય અને n એકી હોય, તો તેના વર્ગમૂળમાં કેટલા અંકો હશે?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> જો n એકી હોય, તો વર્ગમૂળમાં (n+1)/2 અંકો હશે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: એકી અંકમાં 1 ઉમેરી અડધા કરવા. (દા.ત. 5 અંક → 6/2 = 3 અંક).</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 19",
+      "question": "0.04 નું વર્ગમૂળ શોધો.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> 0.04 નું વર્ગમૂળ 0.2 થાય.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: દશાંશ પછી બે અંક હોય તો વર્ગમૂળમાં એક અંક થાય.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 20",
+      "question": "1 થી 100 ની વચ્ચે કેટલી પૂર્ણવર્ગ સંખ્યાઓ આવેલી છે?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> 1 થી 100 ની વચ્ચે કુલ 10 પૂર્ણવર્ગ સંખ્યાઓ (1, 4, 9, 16, 25, 36, 49, 64, 81, 100) આવેલી છે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 10 નો વર્ગ 100 થાય, એટલે 10 સંખ્યાઓ મળે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 21",
+      "question": "શૂન્યનો વર્ગ શું થાય?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> શૂન્યનો વર્ગ 0 જ થાય.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 0 × 0 = 0.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 22",
+      "question": "8100 નું વર્ગમૂળ કેટલું?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> 8100 નું વર્ગમૂળ 90 થાય.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 81 નું 9 અને બે શૂન્યનું એક શૂન્ય = 90.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 23",
+      "question": "શું 32 પૂર્ણવર્ગ સંખ્યા છે? શા માટે?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> ના, કારણ કે તેનો એકમનો અંક 2 છે અને 25 (5²) અને 36 (6²) ની વચ્ચે કોઈ વર્ગ સંખ્યા નથી.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: એકમમાં '2' ક્યારેય પૂર્ણવર્ગમાં ન હોય!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 24",
+      "question": "1.21 નું વર્ગમૂળ કેટલું થાય?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> 1.21 નું વર્ગમૂળ 1.1 થાય.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 121 નું 11 થાય, પોઈન્ટ પછી બે અંક છે એટલે જવાબમાં એક અંક પહેલા પોઈન્ટ.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 25",
+      "question": "કઈ સંખ્યાનું વર્ગમૂળ તે સંખ્યા પોતે જ છે?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> 1 અને 0 નું વર્ગમૂળ તે સંખ્યા પોતે જ છે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 1 × 1 = 1 અને 0 × 0 = 0. બસ આ જ જાદુઈ અંકો છે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 26",
+      "question": "બેકી સંખ્યાનો વર્ગ હંમેશા કેવી સંખ્યા હોય?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> બેકી સંખ્યાનો વર્ગ હંમેશા બેકી સંખ્યા જ હોય.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: Even² = Even (દા.ત. 6² = 36).</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 27",
+      "question": "10² અને 11² ની વચ્ચે કેટલી પ્રાકૃતિક સંખ્યાઓ આવેલી છે?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> 10² અને 11² ની વચ્ચે 2 × 10 = 20 સંખ્યાઓ આવેલી છે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: પાયાની નાની સંખ્યાને ડબલ કરો!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 28",
+      "question": "1 થી 10 સુધીની એકી સંખ્યાઓના સરવાળા તરીકે 25 ને કેવી રીતે લખાય?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> 25 = 1 + 3 + 5 + 7 + 9.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 5 નો વર્ગ છે એટલે પ્રથમ 5 એકી સંખ્યા લખી દો.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 29",
+      "question": "પાયથાગોરિયન ત્રિપુટી (6, 8, 10) માં સૌથી મોટી સંખ્યા કઈ છે?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> સૌથી મોટી સંખ્યા 10 છે (કર્ણ).</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 6² + 8² = 36 + 64 = 100 = 10².</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 30",
+      "question": "સૌથી નાની પૂર્ણવર્ગ સંખ્યા કઈ?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> સૌથી નાની પૂર્ણવર્ગ પ્રાકૃતિક સંખ્યા 1 છે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ગણતરીની શરૂઆત 1 થી થાય.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 31",
+      "question": "જે સંખ્યાનો એકમનો અંક 1 અથવા 9 હોય, તેના વર્ગનો એકમનો અંક શું થાય?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> જે સંખ્યાનો એકમનો અંક 1 અથવા 9 હોય તેના વર્ગનો એકમનો અંક 1 થાય.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 1² = 1 અને 9² = 81 (બંનેમાં પાછળ 1 આવે).</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 32",
+      "question": "જે સંખ્યાનો એકમનો અંક 4 અથવા 6 હોય, તેના વર્ગનો એકમનો અંક શું થાય?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> તેના વર્ગનો એકમનો અંક 6 થાય.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 4² = 16 અને 6² = 36 (બંનેમાં પાછળ 6 આવે).</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 33",
+      "question": "વર્ગમૂળ શોધવા માટેની સૌથી સરળ રીત કઈ?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> નાની સંખ્યા માટે અવિભાજ્ય અવયવીકરણ અને મોટી સંખ્યા માટે ભાગાકારની રીત.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: અવયવ પાડો અથવા સીડી (Ladder) મેથડ વાપરો.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 34",
+      "question": "441 નું વર્ગમૂળ કેટલું?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> 441 નું વર્ગમૂળ 21 થાય.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 20² = 400, તો 441 એ 20 ની નજીકની સંખ્યા 21 નો વર્ગ હોય.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 35",
+      "question": "50 ના વર્ગમાં કેટલા શૂન્યો હોય?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> 50 ના વર્ગમાં 2 શૂન્યો હોય (50² = 2500).</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: વર્ગમાં શૂન્યોની સંખ્યા હંમેશા ડબલ થઈ જાય!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 36",
+      "question": "144 કઈ સંખ્યાનો વર્ગ છે?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> 144 એ 12 નો વર્ગ છે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ઓછામાં ઓછા 1 થી 20 ના વર્ગ મોઢે રાખો!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 37",
+      "question": "900 નું વર્ગમૂળ અવિભાજ્ય અવયવની રીતે શું થાય?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> 900 = 2 × 2 × 3 × 3 × 5 × 5, માટે √900 = 2 × 3 × 5 = 30.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: જોડી બનાવો: (2,2), (3,3), (5,5) → 2×3×5=30.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 38",
+      "question": "પૂર્ણાંક સંખ્યાનો વર્ગ હંમેશા કેવો હોય?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> પૂર્ણાંક સંખ્યાનો વર્ગ હંમેશા ધન (Positive) હોય.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: (-5) × (-5) પણ +25 જ થાય!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 39",
+      "question": "ત્રણ અંકની સૌથી મોટી પૂર્ણવર્ગ સંખ્યા કઈ?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> ત્રણ અંકની સૌથી મોટી પૂર્ણવર્ગ સંખ્યા 961 છે (31 નો વર્ગ).</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 32² = 1024 (ચાર અંક), એટલે 31² જવાબ આવે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 40",
+      "question": "બે અંકની સૌથી નાની પૂર્ણવર્ગ સંખ્યા કઈ?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> બે અંકની સૌથી નાની પૂર્ણવર્ગ સંખ્યા 16 છે (4 નો વર્ગ).</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 3²=9 (એક અંક), 4²=16 (બે અંક).</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 41",
+      "question": "શું દરેક બેકી સંખ્યા પૂર્ણવર્ગ હોય?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> ના, દાખલા તરીકે 2, 6, 8 બેકી છે પણ પૂર્ણવર્ગ નથી.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: બધી પૂર્ણવર્ગ બેકી હોય શકે, પણ બધી બેકી પૂર્ણવર્ગ ન હોય.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 42",
+      "question": "169 નું વર્ગમૂળ કેટલું?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> 169 નું વર્ગમૂળ 13 થાય.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 13 નો '3' અને વર્ગનો '9' યાદ રાખો!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 43",
+      "question": "સંખ્યા 400 માં શૂન્યોની સંખ્યા કેટલી છે અને તેના વર્ગમૂળમાં કેટલી હશે?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> 400 માં 2 શૂન્યો છે, તેના વર્ગમૂળ 20 માં 1 શૂન્ય હશે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: શૂન્યોની સંખ્યા અડધી થઈ જાય.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 44",
+      "question": "1 થી 20 માં આવતી પૂર્ણવર્ગ સંખ્યાઓ લખો.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> 1, 4, 9, 16.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 1², 2², 3², 4² સુધી જ 20 ની અંદર આવે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 45",
+      "question": "સંખ્યા 12² અને 13² વચ્ચે કેટલી સંખ્યાઓ આવે?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> 12² અને 13² વચ્ચે 2 × 12 = 24 સંખ્યાઓ આવે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: (2n) સૂત્ર ભૂલવું નહીં!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 46",
+      "question": "225 એ કોનો વર્ગ છે?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> 225 એ 15 નો વર્ગ છે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: છેલ્લે 25 હોય તો સંખ્યાનો એકમનો અંક 5 જ હોય.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 47",
+      "question": "સંખ્યા 1000 પૂર્ણવર્ગ છે? કેમ?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> ના, કારણ કે તેમાં શૂન્યોની સંખ્યા 3 (એકી) છે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: શૂન્યોની સંખ્યા હંમેશા 2, 4, 6... હોવી જોઈએ.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 48",
+      "question": "ભાગાકારની રીતે વર્ગમૂળ શોધતી વખતે શેષ 0 આવે તો ભાગફળ શું દર્શાવે છે?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> જો શેષ 0 આવે, તો ભાગફળ એ આપેલ સંખ્યાનું વર્ગમૂળ છે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ઉપરનો જવાબ એટલે 'વર્ગમૂળ'.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 49",
+      "question": "શું -4 પૂર્ણવર્ગ સંખ્યા છે?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> ના, ઋણ સંખ્યાઓ પૂર્ણવર્ગ હોઈ શકે નહીં.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: કોઈપણ સંખ્યાનો વર્ગ હંમેશા (+) જ આવે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 50",
+      "question": "7.29 નું વર્ગમૂળ કેટલું થાય?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> 7.29 નું વર્ગમૂળ 2.7 થાય.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 729 એ 27 નો વર્ગ છે, માટે 7.29 નું 2.7.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 51",
+      "question": "2500 નું વર્ગમૂળ કેટલું?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> 2500 નું વર્ગમૂળ 50 થાય.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 25 નું 5 અને બે મીંડાનું એક મીંડું = 50.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 52",
+      "question": "કોઈ સંખ્યાના વર્ગનો એકમનો અંક 5 હોય, તો તે સંખ્યાનો એકમનો અંક શું હશે?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> તે સંખ્યાનો એકમનો અંક 5 જ હશે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 5 એ એકલી એવી સંખ્યા છે જેનો વર્ગ અને વર્ગમૂળ બંનેમાં 5 જ આવે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 53",
+      "question": "121 નું વર્ગમૂળ કઈ પુનરાવર્તિત બાદબાકીથી મળે?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> 1 થી શરૂ કરીને 11 ક્રમિક એકી સંખ્યાઓ બાદ કરવાથી.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 11 પગલાં એટલે જવાબ 11.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 54",
+      "question": "શું 0.9 નું વર્ગમૂળ 0.3 થાય?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> ના, કારણ કે 0.3 × 0.3 = 0.09 થાય, 0.9 નહીં.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: પોઈન્ટ પછી હંમેશા બેકી સંખ્યામાં અંક હોય તો જ સીધું વર્ગમૂળ નીકળે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 55",
+      "question": "24² અને 25² ની વચ્ચે કેટલી સંખ્યાઓ છે?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> 2 × 24 = 48 સંખ્યાઓ.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: નાના પાયાને 2 વડે ગુણો!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 56",
+      "question": "જો m = 4 હોય, તો પાયથાગોરિયન ત્રિપુટીનો સભ્ય 2m શોધો.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> 2 × 4 = 8.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ત્રિપુટીના સભ્યો શોધવા m ની કિંમત સૂત્રમાં મૂકો.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 57",
+      "question": "1.44 નું વર્ગમૂળ શું થાય?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> 1.44 નું વર્ગમૂળ 1.2 થાય.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 144 → 12, દશાંશ 2 અંક પછી છે એટલે જવાબમાં 1 અંક પછી.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 58",
+      "question": "શું 10000 પૂર્ણવર્ગ સંખ્યા છે?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> હા, કારણ કે તેમાં 4 (બેકી) શૂન્યો છે અને 1 એ પૂર્ણવર્ગ છે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: √10000 = 100.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 59",
+      "question": "8 ના વર્ગમાં એકમનો અંક કયો હોય?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> 8 નો વર્ગ 64 થાય, માટે એકમનો અંક 4 હોય.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 8 × 8 = 64 → 4.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 60",
+      "question": "સંખ્યા 20 અને 30 ની વચ્ચે આવતી પૂર્ણવર્ગ સંખ્યા કઈ?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> 25 (5 નો વર્ગ) એ 20 અને 30 ની વચ્ચે આવતી એકમાત્ર પૂર્ણવર્ગ સંખ્યા છે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ઘડિયા બોલો: 4²=16, 5²=25, 6²=36. 25 જ વચ્ચે આવે!</p></div>"
+    }
+  ]
+}
