@@ -1138,3 +1138,261 @@ var Std8_Maths_1_Mark = {
     }
   ]
 }
+,
+"6": {
+  "chapterName": "પ્રકરણ 6",
+  "chapterTitle": "ઘન અને ઘનમૂળ",
+  "questionType": "એક વાક્યમાં ઉત્તર",
+  "qa_list": [
+    {
+      "questionNumber": "પ્રશ્ન 1",
+      "question": "સંખ્યાનો 'ઘન' એટલે શું?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> જ્યારે કોઈ સંખ્યાનો તે જ સંખ્યા સાથે ત્રણ વખત ગુણાકાર કરવામાં આવે, ત્યારે મળતી સંખ્યાને તે સંખ્યાનો ઘન કહેવાય છે. (દા.ત., x³ = x × x × x)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ઘન એટલે પાવર 3! એક જ સંખ્યાની ત્રણ વારની મિટીંગ!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 2",
+      "question": "કઈ સંખ્યાને 'હાર્ડી-રામાનુજન' સંખ્યા તરીકે ઓળખવામાં આવે છે?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> 1729 ને સૌથી નાની 'હાર્ડી-રામાનુજન' સંખ્યા કહેવામાં આવે છે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 1729 યાદ રાખવા માટે: 10³ + 9³ અને 12³ + 1³ નો સરવાળો!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 3",
+      "question": "1 થી 1000 વચ્ચે કેટલી પૂર્ણ ઘન સંખ્યાઓ આવેલી છે?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> 1 થી 1000 વચ્ચે કુલ 10 પૂર્ણ ઘન સંખ્યાઓ છે (1, 8, 27, 64, 125, 216, 343, 512, 729, 1000).</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 1 થી 10 ના ઘન મોઢે હોય તો આ જવાબ સેકન્ડોમાં મળી જાય!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 4",
+      "question": "જે સંખ્યાનો એકમનો અંક 2 હોય, તેના ઘનનો એકમનો અંક શું થાય?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> જે સંખ્યાનો એકમનો અંક 2 હોય, તેના ઘનનો એકમનો અંક 8 થાય (કારણ કે 2³ = 8).</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 2 હોય તો 8, અને 8 હોય તો 2! (સરવાળો 10 થાય તે રીતે યાદ રાખો)</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 5",
+      "question": "એકી સંખ્યાનો ઘન હંમેશા કેવી સંખ્યા હોય?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> એકી સંખ્યાનો ઘન હંમેશા 'એકી' સંખ્યા જ હોય છે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: એકી ના ઘરમાં એકી જ રહે, અને બેકી ના ઘરમાં બેકી!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 6",
+      "question": "ઘનમૂળ દર્શાવવા માટે કયા સંકેતનો ઉપયોગ થાય છે?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> ઘનમૂળ દર્શાવવા માટે '∛' સંકેતનો ઉપયોગ થાય છે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: વર્ગમૂળના નિશાનના પાંખિયામાં નાનો 3 બેસાડી દેવાનો!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 7",
+      "question": "8000 નું ઘનમૂળ કેટલું થાય?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> 8000 નું ઘનમૂળ 20 થાય.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 8 નું ઘનમૂળ 2 અને 3 શૂન્યનું 1 શૂન્ય મૂકી દો!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 8",
+      "question": "કઈ સંખ્યાના ઘનનો એકમનો અંક તે સંખ્યા પોતે જ હોય છે?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> 1, 4, 5, 6, 9 અને 0 એકમનો અંક ધરાવતી સંખ્યાઓના ઘનનો એકમનો અંક તે જ રહે છે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 'નો ચેન્જ' ગ્રુપ: 1, 4, 5, 6, 9, 0!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 9",
+      "question": "જો કોઈ સંખ્યાના એકમમાં 3 હોય, તો તેના ઘનનો એકમનો અંક કયો હશે?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> એકમમાં 3 હોય તેવી સંખ્યાના ઘનનો એકમનો અંક 7 થાય (3 × 3 × 3 = 27).</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 3 અને 7 એકબીજાના પાકા મિત્રો છે, અદલાબદલી થાય!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 10",
+      "question": "સૌથી નાની પૂર્ણ ઘન સંખ્યા કઈ છે?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> સૌથી નાની પ્રાકૃતિક પૂર્ણ ઘન સંખ્યા 1 છે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 1 નો ઘન, વર્ગ અને મૂળ બધું 1 જ થાય!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 11",
+      "question": "પૂર્ણ ઘન સંખ્યા મેળવવા અવિભાજ્ય અવયવીકરણમાં દરેક અવયવની કેટલી જોડ (ત્રિપુટી) હોવી જોઈએ?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> પૂર્ણ ઘન સંખ્યામાં દરેક અવિભાજ્ય અવયવ ત્રણ-ત્રણના સમૂહમાં (ત્રિપુટીમાં) હોવો જોઈએ.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: વર્ગમાં બબ્બેની જોડી, ઘનમાં ત્રણની ટોળી!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 12",
+      "question": "27000 નું ઘનમૂળ શોધો.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> 27000 નું ઘનમૂળ 30 થાય.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 27 નું 3 અને ત્રણ 0 ના બદલે એક 0!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 13",
+      "question": "શું 100 પૂર્ણ ઘન સંખ્યા છે?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> ના, 100 પૂર્ણ ઘન નથી કારણ કે તેમાં ફક્ત બે જ શૂન્યો છે, પૂર્ણ ઘન માટે શૂન્યોની સંખ્યા 3 ના ગુણાંકમાં હોવી જોઈએ.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: શૂન્યોની સંખ્યા 3, 6 કે 9 હોય તો જ વિચારવાનું!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 14",
+      "question": "15 નો ઘન કેટલો થાય?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> 15 નો ઘન 3375 થાય (15 × 15 × 15).</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 11 થી 15 ના ઘન યાદ રાખવા ગણતરીમાં સ્પીડ વધારશે!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 15",
+      "question": "કોઈ સંખ્યાનો ઘન કરવાથી મળતી સંખ્યામાં શૂન્યોની સંખ્યા કેટલી હોય?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> કોઈ સંખ્યાના અંતે જેટલા શૂન્યો હોય, તેના ઘનમાં તેનાથી ત્રણ ગણા શૂન્યો હોય.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 1 શૂન્ય -> 3 શૂન્ય, 2 શૂન્ય -> 6 શૂન્ય!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 16",
+      "question": "64 નું ઘનમૂળ શું થાય?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> 64 નું ઘનમૂળ 4 થાય (4³ = 64).</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 64 એ એવી સંખ્યા છે જે પૂર્ણ વર્ગ (8²) પણ છે અને પૂર્ણ ઘન (4³) પણ!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 17",
+      "question": "બેકી સંખ્યાનો ઘન હંમેશા કેવી સંખ્યા હોય?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> બેકી સંખ્યાનો ઘન હંમેશા 'બેકી' સંખ્યા જ હોય છે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: બેકી સાથે બેકી જ ભળે!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 18",
+      "question": "125 નું ઘનમૂળ શું થાય?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> 125 નું ઘનમૂળ 5 થાય.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: એકમમાં 5 હોય એટલે જવાબમાં 5 ફિક્સ!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 19",
+      "question": "સંખ્યા 7 ના ઘનનો એકમનો અંક શું હશે?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> સંખ્યા 7 ના ઘનનો એકમનો અંક 3 હશે (7³ = 343).</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 7 હોય તો 3 (યાદ કરો: 7+3 = 10)!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 20",
+      "question": "શું 9 એ પૂર્ણ ઘન સંખ્યા છે?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> ના, 9 એ પૂર્ણ વર્ગ (3²) છે પણ પૂર્ણ ઘન નથી.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ઉતાવળ ન કરવી, 9 વર્ગ છે, ઘન માટે 27 જોઈએ!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 21",
+      "question": "ઋણ સંખ્યાનો ઘન કેવી સંખ્યા મળે?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> ઋણ સંખ્યાનો ઘન હંમેશા 'ઋણ' સંખ્યા જ મળે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: (-) × (-) × (-) = (-) નિશાની સચવાય છે!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 22",
+      "question": "343 નું ઘનમૂળ શોધો.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> 343 નું ઘનમૂળ 7 છે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 3+4+3=10, એકમમાં 3 એટલે જવાબ 7!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 23",
+      "question": "અંદાજની રીતે 1331 નું ઘનમૂળ કેટલું થાય?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> 1331 નું ઘનમૂળ 11 થાય.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: પાછળથી 3 ના ગ્રુપ પાડો, 331 (એકમ 1) અને વધ્યો 1!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 24",
+      "question": "સૌથી નાની કઈ સંખ્યા વડે 81 ને ગુણવાથી તે પૂર્ણ ઘન બને?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> 81 = 3 × 3 × 3 × 3. અહીં એક 3 ઓછો છે, માટે 3 વડે ગુણવા પડે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: અવયવ પાડો અને જેની ત્રિપુટી અધૂરી હોય તે સંખ્યા વડે ગુણી નાખો!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 25",
+      "question": "10 લાખ (1,000,000) નું ઘનમૂળ કેટલું?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> 1,000,000 નું ઘનમૂળ 100 થાય.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 6 શૂન્ય છે, એટલે જવાબમાં 6 ÷ 3 = 2 શૂન્ય આવે!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 26",
+      "question": "જો સંખ્યાનો એકમનો અંક 8 હોય, તો તેના ઘનમૂળનો એકમનો અંક શું હશે?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> જો સંખ્યાનો એકમનો અંક 8 હોય, તો તેના ઘનમૂળનો એકમનો અંક 2 હશે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ઘન હોય કે ઘનમૂળ, 2-8 અને 3-7 ની જોડી યાદ રાખવી!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 27",
+      "question": "512 કોનો ઘન છે?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> 512 એ 8 નો ઘન છે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: એકમમાં 2 છે એટલે જવાબ 8 જ હોય!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 28",
+      "question": "216 નું ઘનમૂળ અવિભાજ્ય અવયવની રીતે શું મળે?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> 216 = 2³ × 3³, તેથી ઘનમૂળ = 2 × 3 = 6.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 216 એટલે 6 નો ઘન, આ તો ગણિતનો ફેવરિટ આંકડો છે!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 29",
+      "question": "ક્રમિક એકી સંખ્યાઓના સરવાળાની ભાત મુજબ, પ્રથમ બે એકી સંખ્યાઓનો સરવાળો કોનો ઘન દર્શાવે છે?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> તે બીજા પદ (3+5=8) માટે 2 નો ઘન દર્શાવે છે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ઘન માટે ક્રમિક એકી સંખ્યાઓની સુંદર પેટર્ન બને છે!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 30",
+      "question": "1728 નું ઘનમૂળ શોધો.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> 1728 નું ઘનમૂળ 12 થાય.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: હાર્ડી-રામાનુજન યાદ કરો: 1729 - 1 = 1728!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 31",
+      "question": "0.1 નો ઘન કેટલો થાય?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> 0.1 નો ઘન 0.001 થાય.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: પોઈન્ટ પછી 1 આંકડો હોય તો ઘનમાં પોઈન્ટ પછી 3 આંકડા થાય!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 32",
+      "question": "સંખ્યા 4 ના ઘનનો એકમનો અંક જણાવો.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> 4 ના ઘનનો એકમનો અંક 4 જ હોય (4³ = 64).</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 4 તો 'નો ચેન્જ' વાળા ગ્રુપનો મેમ્બર છે!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 33",
+      "question": "સૌથી નાની કઈ સંખ્યા વડે 250 ને ભાગવાથી તે પૂર્ણ ઘન બને?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> 250 = 2 × 5 × 5 × 5. અહીં 2 વધારાનો છે, માટે 2 વડે ભાગવા પડે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: જે અવયવની ત્રિપુટી ન બનતી હોય તેને કાઢી નાખો (ભાગાકાર)!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 34",
+      "question": "729 કોનો ઘન છે?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> 729 એ 9 નો ઘન છે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 9³ = 729. (9 એ 'નો ચેન્જ' સંખ્યા છે)</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 35",
+      "question": "4096 નું ઘનમૂળ શું થાય?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> 4096 નું ઘનમૂળ 16 થાય.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: એકમમાં 6 છે એટલે જવાબના એકમમાં પણ 6 જ આવે!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 36",
+      "question": "1 થી 100 ની વચ્ચે કેટલી પૂર્ણ ઘન સંખ્યાઓ આવે?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> 1 થી 100 ની વચ્ચે 4 પૂર્ણ ઘન સંખ્યાઓ છે: 1, 8, 27 અને 64.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 5 નો ઘન 125 થાય જે 100 થી વધી જાય, એટલે 4 સુધી જ જવાય!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 37",
+      "question": "1000 નું ઘનમૂળ કેટલું થાય?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> 1000 નું ઘનમૂળ 10 થાય.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 3 શૂન્ય છે એટલે 1 શૂન્ય બહાર આવશે!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 38",
+      "question": "કઈ સંખ્યા પોતે જ પોતાનો ઘન છે?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> 1 (અને 0) એ એવી સંખ્યા છે જે પોતે જ પોતાનો ઘન છે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 1 × 1 × 1 = 1. કિંગ ઓફ નંબર્સ!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 39",
+      "question": "900 પૂર્ણ ઘન છે કે નહીં? કારણ આપો.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> ના, કારણ કે તેમાં શૂન્યોની સંખ્યા 2 છે, જે 3 ના ગુણાંકમાં નથી.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: શૂન્યો હંમેશા 3 ની ટીમમાં હોવા જોઈએ!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 40",
+      "question": "2/3 નો ઘન શોધો.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (2/3)³ = 8/27.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: અંશનો ઘન અંશમાં અને છેદનો છેદમાં!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 41",
+      "question": "11 નો ઘન કેટલો થાય?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> 11 નો ઘન 1331 થાય.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 11 ના ઘન ની સંખ્યા 'પેલિન્ડ્રોમ' જેવી છે (1-3-3-1)!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 42",
+      "question": "5 ના ઘનનો એકમનો અંક કયો હોય?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> 5 ના ઘનનો એકમનો અંક 5 જ હોય.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 5 સાથે ગમે તે કરો, એકમનો અંક 5 જ પકડી રાખશે!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 43",
+      "question": "શું કોઈ એવી સંખ્યા છે જેના ઘનનો એકમનો અંક 0 હોય પણ તે સંખ્યાના એકમમાં 0 ન હોય?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> ના, ઘનનો એકમનો અંક 0 થવા માટે સંખ્યાનો એકમનો અંક 0 હોવો અનિવાર્ય છે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: શૂન્ય તો શૂન્યમાંથી જ પેદા થાય!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 44",
+      "question": "સંખ્યા 6 ના ઘનનો એકમનો અંક જણાવો.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> 6 ના ઘનનો એકમનો અંક 6 જ હોય (6³ = 216).</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 6 પણ 'નો ચેન્જ' આર્મીનો સભ્ય છે!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 45",
+      "question": "3375 નું ઘનમૂળ શોધો.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> 3375 નું ઘનમૂળ 15 છે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: પાછળ 75 અને એકમ 5 હોય એટલે 5 વાળી જ સંખ્યા હોય!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 46",
+      "question": "એવી કઈ સંખ્યા છે જેનું ઘનમૂળ અને વર્ગમૂળ સમાન હોય?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> સંખ્યા 1 અને 0 ના વર્ગમૂળ અને ઘનમૂળ સમાન હોય છે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 1 તો સર્વવ્યાપી છે, ગમે તે મૂળ કાઢો 1 જ આવે!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 47",
+      "question": "20 નો ઘન કેટલો થાય?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> 20 નો ઘન 8000 થાય.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 2 નો ઘન 8 અને 1 મીંડાના 3 મીંડા!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 48",
+      "question": "4² અને 4³ વચ્ચેનો તફાવત કેટલો?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> 4³ (64) - 4² (16) = 48.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ઘન અને વર્ગમાં કન્ફ્યુઝ ન થવું, ઘન હંમેશા મોટો હોય!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 49",
+      "question": "9261 નું ઘનમૂળ કેટલું થાય?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> 9261 નું ઘનમૂળ 21 થાય.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: એકમમાં 1 છે અને 20 નો ઘન 8000 થાય, એટલે 21 જ જવાબ હોય!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 50",
+      "question": "કઈ હાર્ડી-રામાનુજન સંખ્યા 9³ + 10³ સ્વરૂપે લખાય છે?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> 1729 = 729 + 1000 = 9³ + 10³.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 1729 ની આ ખાસિયત યાદ રાખજો, પરીક્ષામાં વારંવાર પૂછાય છે!</p></div>"
+    }
+  ]
+}
