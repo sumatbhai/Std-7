@@ -2994,3 +2994,161 @@ var Std8_Maths_1_Mark = {
     }
   ]
 }
+,
+"13": {
+  "chapterName": "પ્રકરણ 13",
+  "chapterTitle": "આલેખનો પરિચય",
+  "questionType": "એક વાક્યમાં ઉત્તર",
+  "qa_list": [
+    {
+      "questionNumber": "પ્રશ્ન 1",
+      "question": "આલેખ એટલે શું?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> આલેખ એ સંખ્યાત્મક માહિતીની ચિત્રાત્મક રજૂઆત છે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: આલેખ = માહિતીનું ચિત્ર. યાદ રાખો કે જોયેલું જલ્દી યાદ રહે!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 2",
+      "question": "આલેખપત્ર પર દોરેલી આડી રેખાને શું કહેવામાં આવે છે?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> આલેખપત્ર પર દોરેલી આડી રેખાને 'X-અક્ષ' કહેવામાં આવે છે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 'આ' થી આડી અને 'X' (ક્ષ) - ક્ષિતિજ સમાંતર!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 3",
+      "question": "આલેખપત્ર પર દોરેલી ઊભી રેખાને કયા નામે ઓળખવામાં આવે છે?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> આલેખપત્ર પર દોરેલી ઊભી રેખાને 'Y-અક્ષ' કહેવામાં આવે છે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: Y નો આકાર ઊભો (Vertical) જેવો લાગે છે, માટે ઊભી રેખા એટલે Y-અક્ષ.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 4",
+      "question": "X-અક્ષ અને Y-અક્ષના છેદબિંદુને શું કહે છે?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> X-અક્ષ અને Y-અક્ષના છેદબિંદુને 'ઉગમબિંદુ' (Origin) કહે છે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ઉગમબિંદુ એટલે જ્યાંથી આલેખની 'શરૂઆત' (ઉગમ) થાય છે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 5",
+      "question": "ઉગમબિંદુના નિર્દેશાંકો શું હોય છે?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> ઉગમબિંદુના નિર્દેશાંકો (0, 0) હોય છે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: સેન્ટર પોઈન્ટ હંમેશા ડબલ ઝીરો (0,0) હોય.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 6",
+      "question": "બિંદુ (4, 3) માં x-નિર્દેશાંક કયો છે?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> બિંદુ (4, 3) માં x-નિર્દેશાંક 4 છે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: (x, y) મુજબ પહેલો નંબર હંમેશા x જ હોય.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 7",
+      "question": "બિંદુ (5, 2) માં y-નિર્દેશાંક કયો છે?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> બિંદુ (5, 2) માં y-નિર્દેશાંક 2 છે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: (x, y) માં બીજો નંબર એટલે y-અક્ષની કિંમત.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 8",
+      "question": "જો કોઈ બિંદુનો x-નિર્દેશાંક શૂન્ય હોય, તો તે બિંદુ કયા અક્ષ પર આવેલું હોય?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> જો x-નિર્દેશાંક શૂન્ય હોય, તો તે બિંદુ Y-અક્ષ પર આવેલું હોય.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: જે શૂન્ય હોય તેની વિરુદ્ધ અક્ષ પર બિંદુ હોય. x=0 તો અક્ષ Y.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 9",
+      "question": "જો કોઈ બિંદુનો y-નિર્દેશાંક શૂન્ય હોય, તો તે બિંદુ કયા અક્ષ પર હોય?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> જો y-નિર્દેશાંક શૂન્ય હોય, તો તે બિંદુ X-અક્ષ પર આવેલું હોય.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: y=0 તો અક્ષ X. (જે જીવતું હોય તે અક્ષ પર બેસવાનું!)</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 10",
+      "question": "બિંદુ (0, 7) કયા અક્ષ પર આવેલું છે?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> બિંદુ (0, 7) માં x=0 હોવાથી તે Y-અક્ષ પર આવેલું છે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: પહેલો અંક 0 એટલે 'આડી લાઈન' પર નથી, 'ઊભી લાઈન' પર છે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 11",
+      "question": "બિંદુ (8, 0) કયા અક્ષ પર આવેલું છે?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> બિંદુ (8, 0) માં y=0 હોવાથી તે X-અક્ષ પર આવેલું છે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: બીજો અંક 0 એટલે 'ઊંચાઈ' નથી, માત્ર 'પહોળાઈ' (X) છે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 12",
+      "question": "રેખીય આલેખ (Linear Graph) કોને કહેવાય?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> જે આલેખ સળંગ રેખા સ્વરૂપે હોય તેને રેખીય આલેખ કહેવામાં આવે છે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: રેખીય = એક સીધી રેખા!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 13",
+      "question": "સ્તંભ આલેખનો ઉપયોગ ક્યારે થાય છે?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> જુદી-જુદી શ્રેણીઓ (Categories) વચ્ચે તુલના કરવા માટે સ્તંભ આલેખનો ઉપયોગ થાય છે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: તુલના (Comparison) = સ્તંભ આલેખ.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 14",
+      "question": "નિર્ભર ચલ (Dependent Variable) એટલે શું?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> જે ચલની કિંમત બીજા ચલ પર આધારિત હોય તેને નિર્ભર ચલ કહે છે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: જેમ કે 'પેટ્રોલનો ભાવ' એ 'લિટર' પર આધારિત છે. ભાવ = નિર્ભર.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 15",
+      "question": "સ્વતંત્ર ચલ (Independent Variable) સામાન્ય રીતે કયા અક્ષ પર દર્શાવાય છે?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> સ્વતંત્ર ચલ સામાન્ય રીતે X-અક્ષ પર દર્શાવવામાં આવે છે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: X-અક્ષ પાયો છે, પાયો હંમેશા સ્વતંત્ર હોય!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 16",
+      "question": "નિર્ભર ચલ સામાન્ય રીતે કયા અક્ષ પર દર્શાવાય છે?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> નિર્ભર ચલ સામાન્ય રીતે Y-અક્ષ પર દર્શાવવામાં આવે છે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: Y-અક્ષ એ X પર ઉભી છે, એટલે કે તેના પર નિર્ભર છે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 17",
+      "question": "વૃત્તાલેખ (Pie Chart) એટલે શું?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> સમગ્ર માહિતીના સાપેક્ષ ભાગોને વર્તુળ દ્વારા દર્શાવતા આલેખને વૃત્તાલેખ કહે છે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ગોળ આલેખ = પીઝા જેવો આલેખ = વૃત્તાલેખ.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 18",
+      "question": "રેખા આલેખમાં શું દર્શાવવામાં આવે છે?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> સમયના ગાળામાં સતત બદલાતી જતી માહિતી દર્શાવવા રેખા આલેખ વપરાય છે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: શેરબજાર કે ક્રિકેટનો સ્કોર જે સતત બદલાય તે રેખા આલેખ.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 19",
+      "question": "આલેખમાં 'પ્રમાણમાપ' (Scale) શા માટે જરૂરી છે?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> મોટી સંખ્યાઓને આલેખપત્ર પર ચોકસાઈથી દર્શાવવા માટે પ્રમાણમાપ જરૂરી છે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: હાથીને કાગળ પર દોરવો હોય તો તેનું કદ 'સ્કેલ' વડે નાનું કરવું પડે!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 20",
+      "question": "શું (2, 3) અને (3, 2) એક જ બિંદુ દર્શાવે છે?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> ના, (2, 3) અને (3, 2) અલગ-અલગ બિંદુઓ દર્શાવે છે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: નિર્દેશાંકોમાં ક્રમનું ખૂબ મહત્વ છે, ક્રમ બદલાય તો બિંદુ બદલાય.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 21",
+      "question": "ચોરસની બાજુ અને તેની પરિમિતિ વચ્ચેનો આલેખ કેવો હોય?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> ચોરસની બાજુ અને પરિમિતિ વચ્ચેનો આલેખ 'રેખીય આલેખ' હોય છે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: બાજુ વધે તો પરિમિતિ સરખા પ્રમાણમાં વધે, એટલે સીધી રેખા મળે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 22",
+      "question": "દરેક x-નિર્દેશાંકને બીજા કયા નામે ઓળખાય છે?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> x-નિર્દેશાંકને 'કોટિ' (Abscissa) પણ કહેવામાં આવે છે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: x = કોટિ (X-Ray નો કોટ પહેર્યો છે!).</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 23",
+      "question": "દરેક y-નિર્દેશાંકને બીજા કયા નામે ઓળખાય છે?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> y-નિર્દેશાંકને 'ભુજ' (Ordinate) પણ કહેવામાં આવે છે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: y = ભુજ (Y આકારની ભુજા એટલે કે હાથ!).</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 24",
+      "question": "આલેખપત્ર પર બિંદુ (3, 5) કઈ રીતે દર્શાવાય?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> X-અક્ષ પર 3 એકમ અને Y-અક્ષ પર 5 એકમ અંતર કાપીને બિંદુ (3, 5) દર્શાવાય.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: પહેલા 3 ડગલાં આડા ચાલો, પછી 5 ડગલાં સીધા ઉપર ચઢો!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 25",
+      "question": "આલેખમાં 'દ્રશ્ય રજૂઆત'નો મુખ્ય ફાયદો શું છે?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> આલેખ દ્વારા જટિલ માહિતીને ઝડપથી અને સરળતાથી સમજી શકાય છે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 1 આલેખ = 1000 શબ્દો!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 26",
+      "question": "હિસ્ટોગ્રામ (લંબ આલેખ) અને સ્તંભ આલેખ વચ્ચેનો મુખ્ય તફાવત શું છે?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> હિસ્ટોગ્રામમાં સ્તંભો વચ્ચે જગ્યા હોતી નથી, જ્યારે સ્તંભ આલેખમાં સ્તંભો વચ્ચે જગ્યા હોય છે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: સતત માહિતી (Grouped data) હોય તો ચોંટેલા સ્તંભ (Histogram) બને.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 27",
+      "question": "બિંદુ (4, 4) ક્યાં આવેલું હશે?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> બિંદુ (4, 4) પ્રથમ ચરણમાં જ્યાં x અને y બંને સમાન હોય ત્યાં આવેલું હશે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: બંને અંક સમાન હોવાથી તે ઉગમબિંદુમાંથી નીકળતી 45 ડિગ્રીની લાઈન પર હશે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 28",
+      "question": "સમય-અંતરના આલેખમાં પદાર્થ સ્થિર હોય ત્યારે આલેખ કેવો મળે?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> પદાર્થ સ્થિર હોય ત્યારે આલેખ X-અક્ષને સમાંતર આડી રેખા મળે છે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: પદાર્થ ઉભો છે, એટલે તેની ઊંચાઈ (અંતર) વધતી નથી, માત્ર સમય જાય છે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 29",
+      "question": "આલેખમાં 'મૂળ બિંદુ' ના યામ જણાવો.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> આલેખમાં મૂળ બિંદુ (ઉગમબિંદુ) ના યામ (0, 0) છે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: મૂળ એટલે જ ઉગમબિંદુ!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 30",
+      "question": "જો આલેખમાં બિંદુઓ એક જ સીધી રેખામાં હોય, તો તે આલેખને શું કહેવાય?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> જો બિંદુઓ એક જ સીધી રેખામાં હોય, તો તેને રેખીય આલેખ (Linear Graph) કહેવાય છે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: Line માં હોય તે Linear!</p></div>"
+    }
+  ]
+}
