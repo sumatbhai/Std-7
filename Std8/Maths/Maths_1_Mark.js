@@ -2378,3 +2378,311 @@ var Std8_Maths_1_Mark = {
     }
   ]
 }
+,
+"11": {
+  "chapterName": "પ્રકરણ 11",
+  "chapterTitle": "સમપ્રમાણ અને વ્યસ્ત પ્રમાણ",
+  "questionType": "એક વાક્યમાં ઉત્તર",
+  "qa_list": [
+    {
+      "questionNumber": "પ્રશ્ન 1",
+      "question": "સમપ્રમાણ એટલે શું?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> જ્યારે એક રાશિ વધે ત્યારે બીજી રાશિમાં પણ તેટલા જ પ્રમાણમાં વધારો થાય, તેને સમપ્રમાણ કહેવાય.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 'બંને સાથે વધે અથવા બંને સાથે ઘટે' = સમપ્રમાણ (D=D: Direct = Division)</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 2",
+      "question": "વ્યસ્ત પ્રમાણ એટલે શું?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> જ્યારે એક રાશિ વધે ત્યારે બીજી રાશિમાં તેટલા જ પ્રમાણમાં ઘટાડો થાય, તેને વ્યસ્ત પ્રમાણ કહેવાય.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 'એક વધે તો બીજું ઘટે' = વ્યસ્ત પ્રમાણ (I=M: Inverse = Multiplication)</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 3",
+      "question": "સમપ્રમાણ માટેનું ગાણિતિક સૂત્ર જણાવો.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> x / y = k (જ્યાં k અચળાંક છે) અથવા x₁/y₁ = x₂/y₂</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: સમપ્રમાણ હોય તો ભાગાકાર (Division) જ કરવાનો!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 4",
+      "question": "વ્યસ્ત પ્રમાણ માટેનું ગાણિતિક સૂત્ર જણાવો.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> x × y = k (જ્યાં k અચળાંક છે) અથવા x₁y₁ = x₂y₂</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: વ્યસ્ત પ્રમાણ હોય તો ગુણાકાર (Multiplication) જ કરવાનો!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 5",
+      "question": "જો 1 પેનની કિંમત ₹5 હોય, તો 10 પેનની કિંમત કેટલી થાય? આ કયું પ્રમાણ છે?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> ₹50, આ 'સમપ્રમાણ' છે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: વસ્તુ વધે તો કિંમત વધે જ, એટલે સમપ્રમાણ!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 6",
+      "question": "ઝડપ વધારતા મુસાફરીનો સમય ઘટે છે, તો આ કયા પ્રકારનું પ્રમાણ છે?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> આ 'વ્યસ્ત પ્રમાણ' છે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ઝડપથી ચલાવો તો વહેલા પહોંચાય (સમય ઘટે) = વ્યસ્ત!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 7",
+      "question": "જો 5 મજૂરો એક કામ 10 દિવસમાં કરે, તો 10 મજૂરો તે કામ કેટલા દિવસમાં કરે?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> 5 દિવસ (વ્યસ્ત પ્રમાણ મુજબ 5 × 10 = 10 × x).</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: માણસો બમણા થાય તો કામનો સમય અડધો થઈ જાય!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 8",
+      "question": "1 કિમી = કેટલા સેમી થાય?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> 1,00,000 (એક લાખ) સેમી.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 1 કિમી = 1000 મીટર અને 1 મીટર = 100 સેમી (3+2 = 5 મીંડા).</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 9",
+      "question": "નકશામાં દર્શાવેલ પ્રમાણમાપ 1 : 50,000 હોય, તો 1 સેમી બરાબર કેટલા કિમી થાય?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> 0.5 કિમી (અડધો કિમી).</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: સેમીને કિમીમાં ફેરવવા 5 મીંડા કાઢી નાખવા!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 10",
+      "question": "જો x અને y સમપ્રમાણમાં હોય અને x = 2 હોય ત્યારે y = 10, તો અચળાંક k શોધો.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> k = x / y = 2 / 10 = 1 / 5 અથવા 0.2</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: k = નાની સંખ્યા / મોટી સંખ્યા (ગુણોત્તર).</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 11",
+      "question": "એક કાર 5 લિટર પેટ્રોલમાં 80 કિમી અંતર કાપે છે, તો 10 લિટરમાં કેટલું કાપશે?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> 160 કિમી.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: પેટ્રોલ બમણું (5 માંથી 10), તો અંતર પણ બમણું (80 માંથી 160)!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 12",
+      "question": "જો x અને y વ્યસ્ત પ્રમાણમાં હોય, તો x વધે તો y માં શું ફેરફાર થાય?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> y માં ઘટાડો થાય.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: વ્યસ્ત એટલે 'ઉલટું' કામકાજ!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 13",
+      "question": "ખાંડનું વજન અને તેની કિંમત વચ્ચે કયા પ્રકારનું પ્રમાણ હોય છે?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> સમપ્રમાણ.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: વધુ ખાંડ = વધુ પૈસા. એટલે સમપ્રમાણ!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 14",
+      "question": "કામદારોની સંખ્યા અને કામ પૂર્ણ કરવા માટે લાગતા દિવસો વચ્ચે કયું પ્રમાણ હોય?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> વ્યસ્ત પ્રમાણ.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: વધુ માણસો ભેગા થાય તો કામ જલ્દી પતે (સમય ઘટે)!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 15",
+      "question": "જો x₁ = 3, y₁ = 9 અને x₂ = 5 હોય, તો સમપ્રમાણ માટે y₂ શોધો.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> 15 (3/9 = 5/y₂ => y₂ = 5 × 3 = 15).</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 3 ના 3 ગણા 9 છે, તો 5 ના 3 ગણા 15 થાય!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 16",
+      "question": "પદાર્થ દ્વારા કપાયેલ અંતર અને તે માટે લાગતો સમય (અચળ ઝડપે) કયા પ્રમાણમાં હોય છે?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> સમપ્રમાણમાં.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: જેટલો વધુ સમય ચાલશો, તેટલું વધુ અંતર કપાશે!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 17",
+      "question": "જ્યારે બે રાશિઓ x અને y વ્યસ્ત પ્રમાણમાં હોય ત્યારે x/y અચળ રહે કે xy?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> xy અચળ રહે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: વ્યસ્ત = ગુણાકાર (Multiplication) અચળ.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 18",
+      "question": "એક પાઈપ એક ટાંકીને 60 મિનિટમાં ભરે છે, તો તેવી 2 પાઈપ ટાંકીને કેટલી મિનિટમાં ભરે?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> 30 મિનિટમાં.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: પાઈપ વધી તો સમય ઘટશે (વ્યસ્ત પ્રમાણ).</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 19",
+      "question": "જો 10 ચોકલેટની કિંમત ₹20 હોય, તો ₹1 માં કેટલી ચોકલેટ મળે?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> અડધી (0.5) ચોકલેટ (અથવા 2 રૂપિયાની એક ચોકલેટ).</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ₹20 માં 10 ચોકલેટ, તો ₹2 માં 1 ચોકલેટ.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 20",
+      "question": "કૂવો ખોદનારા મજૂરોની સંખ્યા અને ખોદકામની ઊંડાઈ (નિયત સમયમાં) કયા પ્રમાણમાં હોય?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> સમપ્રમાણ.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: વધુ મજૂરો = વધુ ખોદકામ!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 21",
+      "question": "જો x અને y વ્યસ્ત પ્રમાણમાં હોય અને x = 4, y = 6 હોય, તો જ્યારે x = 8 હોય ત્યારે y કેટલા?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> y = 3 (કારણ કે 4 × 6 = 8 × 3 = 24).</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: x બમણો થયો તો y અડધો થઈ જાય!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 22",
+      "question": "ખેતરનું ક્ષેત્રફળ અને લણણી માટે લાગતો સમય કયા પ્રમાણમાં હોય?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> સમપ્રમાણ.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: મોટું ખેતર = વધુ સમય.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 23",
+      "question": "પાર્કિંગમાં વાહનોની સંખ્યા અને પાર્કિંગ ચાર્જ કયા પ્રમાણમાં હોઈ શકે?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> સમપ્રમાણ.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: દરેક વાહનનો ચાર્જ હોય, એટલે વધુ વાહન તો વધુ ચાર્જ.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 24",
+      "question": "જો ગુણોત્તર x/y અચળ રહેતો હોય, તો તેને કયા પ્રકારનું ચલણ કહેવાય?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> સમચલન (સમપ્રમાણ).</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ભાગાકાર અચળ = સમપ્રમાણ.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 25",
+      "question": "જો 15 માણસો એક દિવાલ 48 કલાકમાં બનાવે, તો 30 કલાકમાં કામ પૂરું કરવા કેટલા માણસો જોઈએ?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> 24 માણસો (15 × 48 = x × 30).</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: વ્યસ્ત પ્રમાણમાં સામસામે ગુણાકાર કરો!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 26",
+      "question": "એક હોસ્ટેલમાં 100 વિદ્યાર્થીઓ માટે 20 દિવસનું અનાજ છે, જો 25 વિદ્યાર્થીઓ નવા આવે તો અનાજ કેટલા દિવસ ચાલશે?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> 16 દિવસ (100 × 20 = 125 × x).</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ખાનારા વધે તો અનાજ ઓછું ચાલે (વ્યસ્ત પ્રમાણ).</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 27",
+      "question": "વર્તુળની ત્રિજ્યા અને તેનો પરિઘ કયા પ્રમાણમાં હોય છે?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> સમપ્રમાણ.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: મોટી ત્રિજ્યા = મોટું વર્તુળ!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 28",
+      "question": "પરીક્ષામાં પ્રશ્નોની સંખ્યા અને દરેક પ્રશ્ન માટે મળતો સમય (કુલ સમય અચળ હોય તો) કયા પ્રમાણમાં હોય?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> વ્યસ્ત પ્રમાણ.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: પ્રશ્નો વધી જાય તો એક પ્રશ્ન માટે સમય ઓછો મળે!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 29",
+      "question": "જો 12 નોટબુકની કિંમત ₹480 હોય, તો 1 નોટબુકની કિંમત કેટલી?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> ₹40 (480 / 12 = 40).</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: એકની કિંમત શોધવા કુલ કિંમત / કુલ સંખ્યા.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 30",
+      "question": "એક થેલીમાં દડાની સંખ્યા અને વજન કયા પ્રમાણમાં હશે?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> સમપ્રમાણ.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: થેલીમાં દડા વધે તો વજન વધે જ!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 31",
+      "question": "જો 2 કિલો સફરજનની કિંમત ₹240 હોય, તો 5 કિલોની કિંમત કેટલી?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> ₹600 (1 કિલોના 120, તો 5 કિલોના 5 × 120 = 600).</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: પહેલા એકની કિંમત શોધી લો, પછી ગુણી નાખો!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 32",
+      "question": "વ્યસ્ત પ્રમાણમાં અચળાંક k નું મૂલ્ય કેવી રીતે મળે?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> બે ચલ x અને y ના ગુણાકાર (x × y) દ્વારા.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: વ્યસ્ત = ગુણાકાર!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 33",
+      "question": "જો x અને y સમપ્રમાણમાં હોય, તો x₁ = 2, y₁ = 4, x₂ = 10 માટે y₂ શોધો.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> 20.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 2 ના પાંચ ગણા 10, તો 4 ના પાંચ ગણા 20!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 34",
+      "question": "એક ગાડી 75 કિમી/કલાકની ઝડપે 20 મિનિટમાં અમુક અંતર કાપે છે, તો 100 કિમી/કલાકની ઝડપે તે કેટલો સમય લેશે?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> 15 મિનિટ (75 × 20 = 100 × x).</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ઝડપ વધી તો સમય ઘટશે (વ્યસ્ત પ્રમાણ).</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 35",
+      "question": "વ્યક્તિની ઉંમર અને તેની લંબાઈ કયા પ્રકારનું ચલણ છે?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> આ બંને વચ્ચે કોઈ નિશ્ચિત પ્રમાણ હોતું નથી (અમુક ઉંમર પછી ઊંચાઈ વધતી નથી).</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ગણિતના દરેક ચલ વચ્ચે પ્રમાણ હોય જ એ જરૂરી નથી!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 36",
+      "question": "નકશામાં 1 સેમી = 100 કિમી છે. જો બે શહેર વચ્ચેનું અંતર 4.5 સેમી હોય તો વાસ્તવિક અંતર કેટલું?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> 450 કિમી.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: નકશાના અંતરને પ્રમાણમાપ વડે ગુણી નાખો!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 37",
+      "question": "જો 8 મશીનો 560 વસ્તુઓ બનાવે, તો 10 મશીનો કેટલી વસ્તુઓ બનાવશે?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> 700 વસ્તુઓ (560/8 = 70, 70 × 10 = 700).</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: મશીન વધે તો ઉત્પાદન વધે (સમપ્રમાણ).</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 38",
+      "question": "1 કલાક = 3600 સેકન્ડ. 2 કલાકમાં કેટલી સેકન્ડ હોય? આ કયું પ્રમાણ છે?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> 7200 સેકન્ડ, 'સમપ્રમાણ' છે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: સમયનો એકમ બદલવો એ હંમેશા સમપ્રમાણ હોય!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 39",
+      "question": "કોઈ એક જથ્થાના મિશ્રણમાં લાલ રંગના 1 ભાગ માટે 8 ભાગ મૂળ મિશ્રણ જોઈએ, તો 7 ભાગ લાલ રંગ માટે કેટલું મિશ્રણ જોઈએ?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> 56 ભાગ (7 × 8 = 56).</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ગુણોત્તર સરખો રહે (સમપ્રમાણ).</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 40",
+      "question": "જો x અને y વ્યસ્ત પ્રમાણમાં હોય, તો x/y અચળ રહે. આ વિધાન સાચું છે કે ખોટું?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> ખોટું (વ્યસ્ત પ્રમાણમાં xy અચળ રહે).</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: વ્યસ્ત = ગુણાકાર, સમપ્રમાણ = ભાગાકાર.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 41",
+      "question": "એક વીજળીના થાંભલાની ઊંચાઈ અને તેના પડછાયાની લંબાઈ કયા પ્રમાણમાં હોય?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> સમપ્રમાણમાં.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: થાંભલો જેટલો ઊંચો, પડછાયો એટલો લાંબો!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 42",
+      "question": "એક ટાઈપિસ્ટ 6 મિનિટમાં 108 શબ્દો ટાઈપ કરે, તો 1 મિનિટમાં કેટલા શબ્દો ટાઈપ કરે?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> 18 શબ્દો (108 / 6 = 18).</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 18 × 6 = 108, ભાગાકાર કરો!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 43",
+      "question": "ચાલવાની ઝડપ અને તે માટે લાગતો સમય કયા પ્રકારના ચલણમાં છે?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> વ્યસ્ત ચલણમાં.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ફાસ્ટ ચાલો તો જલ્દી પહોંચાય (સમય ઘટે).</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 44",
+      "question": "જો 1 ડઝન પેન્સિલની કિંમત ₹60 હોય, તો 3 પેન્સિલની કિંમત કેટલી?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> ₹15 (1 ડઝન = 12 પેન્સિલ, ₹60/12 = ₹5 એક પેન્સિલના, તો 3 ના ₹15).</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 12 ના ચોથા ભાગની 3 પેન્સિલ, તો 60 ના ચોથો ભાગ 15!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 45",
+      "question": "ખાંડના પેકેટની સંખ્યા અને તેનું કુલ વજન કયા પ્રમાણમાં હોય?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> સમપ્રમાણ.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: પેકેટ વધે તો વજન વધે જ.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 46",
+      "question": "જો 10 મીટર કાપડની કિંમત ₹800 હોય, તો 2 મીટર કાપડની કિંમત કેટલી થાય?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> ₹160 (800 / 5 = 160).</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 10 માંથી 2 એટલે પાંચમો ભાગ, તો 800 નો પાંચમો ભાગ 160.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 47",
+      "question": "ચક્રવૃદ્ધિ વ્યાજ અને સમયગાળો કયા પ્રકારનું પ્રમાણ દર્શાવે છે?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> સમપ્રમાણ (પણ રેખીય નથી).</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: જેમ સમય વધશે તેમ વ્યાજ વધશે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 48",
+      "question": "જો 20 મિનિટમાં કાર 12 કિમી અંતર કાપે, તો 1 કલાકમાં કેટલું અંતર કાપશે?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> 36 કિમી (20 મિનિટના 3 ગણા એટલે 1 કલાક, તો 12 × 3 = 36).</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 1 કલાક = 60 મિનિટ (20 × 3), તેથી અંતર પણ 12 × 3.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 49",
+      "question": "એક કામ 6 મજૂરો 12 દિવસમાં કરે, તો 4 મજૂરો કેટલા દિવસમાં કરે?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> 18 દિવસ (6 × 12 = 72, 72 / 4 = 18).</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: મજૂરો ઘટ્યા તો દિવસો વધશે (વ્યસ્ત પ્રમાણ).</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 50",
+      "question": "શાંતિથી વાંચતા પુસ્તકના પાનાંની સંખ્યા અને વાંચવા માટે લાગતો સમય કયા પ્રમાણમાં હોય?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> સમપ્રમાણ.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: વધુ પાનાં = વધુ સમય!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 51",
+      "question": "જો 1 લિટર દૂધનો ભાવ ₹60 હોય, તો ₹300 માં કેટલા લિટર દૂધ મળે?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> 5 લિટર (300 / 60 = 5).</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: કુલ રકમ / એકનો ભાવ = કુલ જથ્થો.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 52",
+      "question": "જેમ વાહનની ઝડપ વધે તેમ નિશ્ચિત અંતર કાપતા સમયમાં કેવો ફેરફાર થાય?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> સમય ઘટે છે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: આ વ્યસ્ત પ્રમાણનું ઉદાહરણ છે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 53",
+      "question": "નકશામાં 2 સેમી = 1000 કિમી હોય, તો 1 સેમી બરાબર કેટલા કિમી?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> 500 કિમી.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: અડધું કરો (1000/2).</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 54",
+      "question": "જો x અને y સમપ્રમાણમાં હોય, તો x₁/y₁ = x₂/y₂ વિધાન સાચું છે?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> હા, આ વિધાન સાચું છે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: સમપ્રમાણ એટલે ગુણોત્તર સરખો!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 55",
+      "question": "એક કલાકમાં 60 મિનિટ હોય, તો અઢી (2.5) કલાકમાં કેટલી મિનિટ હોય?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> 150 મિનિટ (2.5 × 60 = 150).</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 60 + 60 + 30 = 150.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 56",
+      "question": "વસ્તી અને વ્યક્તિ દીઠ જમીનનું ક્ષેત્રફળ કયા પ્રમાણમાં હોય છે?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> વ્યસ્ત પ્રમાણમાં.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: માણસો વધે તેમ જમીન ઓછી ભાગમાં આવે!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 57",
+      "question": "જો x = 5 અને y = 20 હોય અને તે સમપ્રમાણમાં હોય, તો અચળાંક k શોધો.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> k = 1/4 અથવા 0.25</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: k = x / y = 5 / 20.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 58",
+      "question": "એક મીઠાઈના ડબ્બામાં 24 બાળકોને વહેંચતા દરેકને 5 મીઠાઈ મળે છે, જો બાળકોની સંખ્યામાં 4 નો ઘટાડો થાય તો દરેકને કેટલી મીઠાઈ મળે?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> 6 મીઠાઈ (24 × 5 = 120; હવે બાળકો 20 છે, 120 / 20 = 6).</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: બાળકો ઘટ્યા તો મીઠાઈ વધુ મળશે (વ્યસ્ત પ્રમાણ).</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 59",
+      "question": "એક ચોરસની બાજુની લંબાઈ અને તેની પરિમિતિ કયા પ્રમાણમાં હોય?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> સમપ્રમાણ.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: બાજુ મોટી તો પરિમિતિ મોટી!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 60",
+      "question": "જો x અને y વ્યસ્ત પ્રમાણમાં હોય, અને x બમણો કરવામાં આવે તો y માં શું ફેરફાર થાય?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> y અડધો થઈ જાય.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: વ્યસ્ત એટલે ઉલટું; x ગુણ્યા 2 તો y ભાગ્યા 2.</p></div>"
+    }
+  ]
+}
