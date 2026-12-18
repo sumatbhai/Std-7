@@ -3518,3 +3518,136 @@ var Std8_Maths_1_Mark = {
     }
   ]
 }
+,
+"16": {
+  "chapterName": "પ્રકરણ 16",
+  "chapterTitle": "સંખ્યા સાથે રમત",
+  "questionType": "એક વાક્યમાં ઉત્તર",
+  "qa_list": [
+    {
+      "questionNumber": "પ્રશ્ન 1",
+      "question": "બે અંકની સંખ્યા 'ab' ને તેના વ્યાપક સ્વરૂપમાં કેવી રીતે લખાય?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> બે અંકની સંખ્યા ab ને 10a + b તરીકે લખાય.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: દશકનો અંક 'a' છે એટલે તેને 10 સાથે ગુણો અને એકમ 'b' ને ઉમેરો. (દશક એટલે 10!)</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 2",
+      "question": "ત્રણ અંકની સંખ્યા 'abc' નું વ્યાપક સ્વરૂપ જણાવો.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> abc = 100a + 10b + c</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: સો ના સ્થાને 100, દશકે 10 અને એકમ બિચારો એકલો!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 3",
+      "question": "જો સંખ્યાનો એકમનો અંક 0 હોય, તો તે સંખ્યા ચોક્કસપણે કઈ સંખ્યા વડે વિભાજ્ય હોય?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> તે સંખ્યા 10 વડે વિભાજ્ય હોય.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: છેલ્લે મીંડું (0) દેખાય, તો 10 નો પાડો જ હોય!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 4",
+      "question": "5 ની વિભાજ્યતાની ચાવી શું છે?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> જે સંખ્યાનો એકમનો અંક 0 અથવા 5 હોય, તે સંખ્યા 5 વડે વિભાજ્ય હોય.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: પાંચડાનો પંચ: છેલ્લે 0 કે 5, ગણિતમાં લાઈફ ઝીંગાલાલા!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 5",
+      "question": "કયા અંકો એકમના સ્થાને હોય તો સંખ્યા 2 વડે વિભાજ્ય બને?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> જો એકમનો અંક 0, 2, 4, 6 કે 8 હોય (એટલે કે બેકી હોય), તો તે 2 વડે વિભાજ્ય બને.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: બેકી સંખ્યાનો સાથ, 2 નો હાથ!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 6",
+      "question": "9 ની વિભાજ્યતાની ચાવી જણાવો.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> જો સંખ્યાના અંકોનો સરવાળો 9 વડે વિભાજ્ય હોય, તો તે સંખ્યા 9 વડે વિભાજ્ય થાય.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: બધા અંકોને ભેગા કરી સરવાળો કરો, જો નવના પાડામાં આવે તો કામ પૂરું!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 7",
+      "question": "જો 21y5 એ 9 નો ગુણિત હોય, તો y ની કિંમત શોધો.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> 2+1+y+5 = 8+y. જો y=1 હોય, તો 8+1=9 થાય. તેથી y = 1.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: સરવાળો 9 કરવા માટે કેટલા ખૂટે છે? 8 માં 1 નાખીએ તો 9 થાય!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 8",
+      "question": "સંખ્યા અને તેના અંકોને ઉલટાવતા મળતી સંખ્યાનો સરવાળો (ab + ba) હંમેશા કોના વડે વિભાજ્ય હોય?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> તે હંમેશા 11 વડે વિભાજ્ય હોય.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ઉલટ-સુલટનો સરવાળો એટલે 11 નો જાદુ!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 9",
+      "question": "બે અંકોની સંખ્યા માંથી તેના અંકો ઉલટાવતા મળતી સંખ્યા બાદ કરતા (ab - ba) તે કોના વડે વિભાજ્ય બને?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> તે હંમેશા 9 વડે વિભાજ્ય હોય.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: સરવાળામાં 11, તો બાદબાકીમાં નવડો (9)!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 10",
+      "question": "ત્રણ અંકોની સંખ્યા માટે (abc - cba) ને 99 વડે ભાગતા શેષ શું મળે?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> શેષ 0 મળે (કારણ કે તે 99 વડે સંપૂર્ણ વિભાજ્ય છે).</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ત્રણ અંકમાં ઉલટ-સુલટ બાદબાકી એટલે 99 નો ઘડિયો!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 11",
+      "question": "3 ની વિભાજ્યતાની ચાવી 9 ની ચાવી જેવી જ છે? સાચું કે ખોટું?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> સાચું. (બંનેમાં અંકોના સરવાળાનો નિયમ લાગે છે.)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 3 અને 9 એ 'સરવાળા' ના સગા ભાઈઓ છે!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 12",
+      "question": "જો 31z5 એ 3 નો ગુણિત હોય, તો z ની કોઈ એક કિંમત આપો.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> 3+1+z+5 = 9+z. જો z=0, 3, 6 કે 9 હોય તો તે 3 વડે વિભાજ્ય થાય.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: સરવાળો કરો અને જુઓ કે 3 ના પાડામાં લાવવા કેટલા ઉમેરવા પડે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 13",
+      "question": "વ્યાપક સ્વરૂપ 100 × 5 + 10 × 2 + 7 થી બનતી સંખ્યા કઈ?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> 527</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: માત્ર આગળના અંકો લાઈનમાં ગોઠવી દો: 5, 2 અને 7.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 14",
+      "question": "જો A + A + A = BA હોય, તો A ની કિંમત શું હશે?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> A = 5 (કારણ કે 5+5+5 = 15, જ્યાં એકમ 5 છે).</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: એવો અંક ધારો જેને 3 વાર પ્લસ કરતા એકમમાં એ જ અંક આવે!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 15",
+      "question": "સરવાળાના કોયડામાં 4A + 98 = CB3 હોય, તો A ની કિંમત શોધો.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> A = 5 (કારણ કે 5+8=13 નો તગડો, વદી 1).</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 8 માં કેટલા ઉમેરીએ તો એકમમાં 3 આવે? 8 + 5 = 13!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 16",
+      "question": "સંખ્યા 37 ને વ્યાપક સ્વરૂપમાં કેવી રીતે લખાય?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> 10 × 3 + 7</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: જે દશક તેને 10 ની નોટ આપો, જે એકમ તેને સિક્કો આપો!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 17",
+      "question": "શું સંખ્યા 123 એ 9 વડે વિભાજ્ય છે? શા માટે?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> ના, કારણ કે અંકોનો સરવાળો 1+2+3 = 6 થાય છે, જે 9 વડે વિભાજ્ય નથી.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: સરવાળો જો 9 ના પાડામાં ન હોય, તો એન્ટ્રી બંધ!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 18",
+      "question": "જો 1A × A = 9A હોય, તો A ની કિંમત શું હોઈ શકે?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> A = 6 (કારણ કે 16 × 6 = 96).</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: વર્ગ યાદ કરો! 6 નો વર્ગ 36 માં પાછળ 6 આવે છે, ટ્રાય કરી જુઓ!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 19",
+      "question": "ત્રણ અંકોની સંખ્યા abc માટે (abc + bca + cab) નો સરવાળો હંમેશા કોના વડે વિભાજ્ય હોય?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> તે હંમેશા 111 અને 37 વડે વિભાજ્ય હોય.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ત્રણ અંકનો ગોળ-ગોળ સરવાળો એટલે 37 નો જાદુઈ આંકડો!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 20",
+      "question": "કોઈપણ એકી સંખ્યાને 2 વડે ભાગતા હંમેશા કેટલી શેષ વધે?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> હંમેશા 1 શેષ વધે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: એકી એટલે જેની પાસે જોડી નથી, એટલે 1 હંમેશા વધારાનો જ રહે!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 21",
+      "question": "જો 10x + y માં x=7 અને y=0 હોય, તો કઈ સંખ્યા બને?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> 10(7) + 0 = 70</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: x ને આગળ મૂકો, y ને પાછળ. બની ગઈ સંખ્યા!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 22",
+      "question": "સંખ્યા 248 ને 10 વડે ભાગતા કેટલી શેષ વધશે?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> શેષ 8 વધશે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 10 વડે ભાગાકાર એટલે છેલ્લો અંક જ તમારી શેષ!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 23",
+      "question": "કઈ સંખ્યા 2 અને 5 બંને વડે વિભાજ્ય હોય?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> જે સંખ્યાનો એકમનો અંક 0 હોય (તે 10 વડે પણ વિભાજ્ય હોય).</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 2 × 5 = 10, એટલે જે 10 ના પાડામાં આવે એ બંનેમાં આવે!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 24",
+      "question": "જો 98 + 4A = CB3 હોય, તો C ની કિંમત શું થાય?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> C = 1 (કારણ કે મહત્તમ સરવાળો 100 ની આસપાસ છે).</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: બે અંકના સરવાળામાં ત્રીજો અંક C હંમેશા 1 જ હોય મોટાભાગે!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 25",
+      "question": "વ્યાપક સ્વરૂપમાં લખો: 1000a + 100b + 10c + d. આ કેટલા અંકની સંખ્યા છે?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> આ ચાર અંકની સંખ્યા (abcd) છે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: હજાર (1000) થી શરૂ થાય એટલે 4 અંક પાકા!</p></div>"
+    }
+  ]
+}
