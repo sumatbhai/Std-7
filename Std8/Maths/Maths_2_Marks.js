@@ -230,3 +230,61 @@ var Std8_Maths_2_Marks = {
     }
   ]
 }
+,
+"5": {
+  "chapterName": "પ્રકરણ 5",
+  "chapterTitle": "વર્ગ અને વર્ગમૂળ",
+  "questionType": "બે ગુણના ટૂંક જવાબી પ્રશ્નો",
+  "qa_list": [
+    {
+      "questionNumber": "પ્રશ્ન 1",
+      "question": "32 નો વર્ગ ગુણાકાર કર્યા વગર (નિત્યસમની મદદથી) શોધો.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong><br>અહીં 32 = (30 + 2)<br>નિત્યસમ (a + b)² = a² + 2ab + b² મુજબ,<br>(30 + 2)² = (30)² + 2(30)(2) + (2)²<br>= 900 + 120 + 4<br>= 1024</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: જ્યારે સંખ્યા 50 ની નજીક હોય ત્યારે (a+b)² અથવા (a-b)² ના રુપમાં ફેરવી દેવી જેથી ગણતરી મોઢે થઈ શકે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 2",
+      "question": "એક પાયથાગોરિયન ત્રિપુટી લખો જેનો એક સભ્ય 6 હોય.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong><br>કોઈપણ પ્રાકૃતિક સંખ્યા m > 1 માટે, ત્રિપુટી 2m, m²-1, m²+1 છે.<br>અહીં 2m = 6 લેતા, m = 3 મળે.<br>બીજો સભ્ય: m² - 1 = 3² - 1 = 9 - 1 = 8<br>ત્રીજો સભ્ય: m² + 1 = 3² + 1 = 9 + 1 = 10<br>આમ, ત્રિપુટી (6, 8, 10) છે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: આપેલ સંખ્યા જો બેકી હોય, તો તેના અડધા કરીને તેના વર્ગમાંથી 1 બાદ કરો અને 1 ઉમેરો.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 3",
+      "question": "729 નું વર્ગમૂળ અવિભાજ્ય અવયવીકરણની રીતે શોધો.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong><br>729 = 3 × 3 × 3 × 3 × 3 × 3<br>729 = (3 × 3) × (3 × 3) × (3 × 3)<br>729 = (3)² × (3)² × (3)²<br>√729 = 3 × 3 × 3 = 27<br>આમ, 729 નું વર્ગમૂળ 27 છે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: સંખ્યાનો છેલ્લો અંક 9 હોય, તો વર્ગમૂળનો છેલ્લો અંક 3 અથવા 7 જ હોય.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 4",
+      "question": "12² અને 13² ની વચ્ચે કેટલી પ્રાકૃતિક સંખ્યાઓ આવેલી છે?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong><br>ક્રમિક સંખ્યાઓ n² અને (n+1)² ની વચ્ચે 2n જેટલી સંખ્યાઓ હોય છે.<br>અહીં n = 12 છે.<br>તેથી, 2n = 2 × 12 = 24.<br>આમ, 12² અને 13² ની વચ્ચે 24 પ્રાકૃતિક સંખ્યાઓ છે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: મોટી ગણતરી કરવાને બદલે નાની સંખ્યાને હંમેશા 2 વડે ગુણી નાખો.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 5",
+      "question": "180 ને એવી નાનામાં નાની કઈ સંખ્યા વડે ગુણવાથી તે પૂર્ણવર્ગ સંખ્યા બને?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong><br>180 ના અવયવો: 180 = 2 × 2 × 3 × 3 × 5<br>અહીં 5 ની જોડ બનતી નથી.<br>તેથી, 180 ને પૂર્ણવર્ગ બનાવવા માટે તેને 5 વડે ગુણવા પડે.<br>નવી સંખ્યા = 180 × 5 = 900 (જે 30 નો વર્ગ છે).</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: અવિભાજ્ય અવયવ પાડતી વખતે જેની 'જોડ' ન બને, તે જ તમારો જવાબ!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 6",
+      "question": "ભાગાકારની રીતે 529 નું વર્ગમૂળ શોધો.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong><br>1. 529 માં જમણી બાજુથી બે-બેની જોડ બનાવતા 5 અને 29 મળે.<br>2. 2² = 4, જે 5 થી નાની છે. શેષ 1 વધે અને ઉપરથી 29 ઉતારતા 129 બને.<br>3. ભાજક 2 ના ડબલ 4 થાય. 43 × 3 = 129.<br>આમ, √529 = 23.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: છેલ્લો અંક 9 હોય ત્યારે 3 અથવા 7 વડે ભાગ ચલાવી જોવો.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 7",
+      "question": "12.25 નું વર્ગમૂળ શોધો.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong><br>12.25 = 1225 / 100<br>√1225 = 35 અને √100 = 10<br>તેથી, √12.25 = 35 / 10 = 3.5<br>અથવા ભાગાકારની રીતે ગણતા 3.5 જવાબ મળે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: પોઈન્ટ પછી બે આંકડા હોય તો વર્ગમૂળમાં પોઈન્ટ પછી એક જ આંકડો આવે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 8",
+      "question": "ગણતરી કર્યા વગર જણાવો કે 14400 ના વર્ગમૂળમાં કેટલા અંકો હશે?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong><br>અહીં સંખ્યા 14400 માં કુલ n = 5 અંકો છે (એકી સંખ્યા).<br>વર્ગમૂળમાં અંકોની સંખ્યા = (n + 1) / 2<br>= (5 + 1) / 2 = 6 / 2 = 3<br>આમ, 14400 ના વર્ગમૂળમાં 3 અંકો હશે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: સંખ્યા પર બે-બેની જોડના લીટા (Bar) કરો, જેટલા લીટા એટલા અંકો!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 9",
+      "question": "252 ને કઈ નાનામાં નાની સંખ્યા વડે ભાગવાથી તે પૂર્ણવર્ગ બને?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong><br>252 ના અવિભાજ્ય અવયવો: 2 × 2 × 3 × 3 × 7<br>અહીં 7 ની જોડ બનતી નથી.<br>માટે 252 ને 7 વડે ભાગવા જોઈએ.<br>252 ÷ 7 = 36 (જે 6 નો વર્ગ છે).<br>આમ, જવાબ 7 છે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ગુણાકાર હોય કે ભાગાકાર, જે સંખ્યા 'એકલી' (જોડ વગરની) વધે તે જ જવાબ બને.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 10",
+      "question": "6400 નું વર્ગમૂળ મૌખિક રીતે કેવી રીતે શોધી શકાય?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong><br>6400 = 64 × 100<br>આપણે જાણીએ છીએ કે 64 નું વર્ગમૂળ 8 છે.<br>અને 100 નું વર્ગમૂળ 10 છે.<br>તેથી √6400 = 8 × 10 = 80.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: શૂન્યની સંખ્યા અડધી કરી નાખવી અને આગળની સંખ્યાનું વર્ગમૂળ કાઢવું.</p></div>"
+    }
+  ]
+}
