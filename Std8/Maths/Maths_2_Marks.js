@@ -56,3 +56,61 @@ var Std8_Maths_2_Marks = {
     }
   ]
 }
+,
+"2": {
+  "chapterName": "પ્રકરણ 2",
+  "chapterTitle": "એક ચલ રેખીય સમીકરણો",
+  "questionType": "બે ગુણના ટૂંક જવાબી પ્રશ્નો",
+  "qa_list": [
+    {
+      "questionNumber": "પ્રશ્ન 1",
+      "question": "સમીકરણ ઉકેલો: 2y + 9 = 4",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ:</strong><br>2y + 9 = 4<br>∴ 2y = 4 - 9 (9 ને જમણી બાજુ લઈ જતાં)<br>∴ 2y = -5<br>∴ y = -5/2<br>આમ, આપેલ સમીકરણનો ઉકેલ y = -2.5 અથવા -5/2 છે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: પદ જ્યારે બરાબરની (=) બીજી બાજુ જાય ત્યારે ચિહ્ન બદલાય (+ હોય તો - થાય અને ગુણાકાર હોય તો ભાગાકારમાં જાય).</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 2",
+      "question": "સમીકરણનો ઉકેલ શોધો: x/3 + 5/2 = -3/2",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ:</strong><br>x/3 = -3/2 - 5/2<br>x/3 = (-3 - 5) / 2<br>x/3 = -8 / 2<br>x/3 = -4<br>x = -4 * 3<br>x = -12<br>આમ, ઉકેલ x = -12 છે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: જ્યારે છેદ સમાન હોય ત્યારે અંશનો સીધો સરવાળો કે બાદબાકી કરી શકાય.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 3",
+      "question": "સમીકરણ ઉકેલો: 3x = 2x + 18",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ:</strong><br>3x = 2x + 18<br>3x - 2x = 18 (2x ને ડાબી બાજુ લાવતા)<br>x = 18<br>આમ, સમીકરણનો ઉકેલ 18 છે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ચલ વાળા પદો (x વાળા) એક બાજુ અને અચળ પદો બીજી બાજુ ભેગા કરવા.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 4",
+      "question": "સમીકરણ ઉકેલો: 5x + 9 = 5 + 3x",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ:</strong><br>5x - 3x = 5 - 9<br>2x = -4<br>x = -4 / 2<br>x = -2<br>આમ, ઉકેલ x = -2 છે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: નાની સંખ્યામાંથી મોટી સંખ્યા બાદ થાય ત્યારે જવાબ હંમેશા ઋણ (-) આવે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 5",
+      "question": "બે સંખ્યાઓનો ગુણોત્તર 5 : 3 છે અને તેમનો તફાવત 18 હોય, તો તે સંખ્યાઓ શોધો.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ:</strong><br>ધારો કે સંખ્યાઓ 5x અને 3x છે.<br>તેમનો તફાવત 18 છે, તેથી:<br>5x - 3x = 18<br>2x = 18<br>x = 9<br>પ્રથમ સંખ્યા = 5x = 5(9) = 45<br>બીજી સંખ્યા = 3x = 3(9) = 27</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: જ્યારે રકમમાં 'ગુણોત્તર' આપેલો હોય ત્યારે તેની પાછળ 'x' લગાવીને સંખ્યાઓ ધારી લેવી.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 6",
+      "question": "ત્રણ ક્રમિક પૂર્ણાંક સંખ્યાઓનો સરવાળો 51 છે, તો તે સંખ્યાઓ શોધો.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ:</strong><br>ધારો કે ત્રણ ક્રમિક સંખ્યાઓ x, x+1 અને x+2 છે.<br>x + (x + 1) + (x + 2) = 51<br>3x + 3 = 51<br>3x = 48<br>x = 16<br>તેથી સંખ્યાઓ: 16, 17 અને 18 છે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ક્રમિક સંખ્યાઓ એટલે એક પછી એક આવતી, જેમાં 1-1 નો વધારો થાય.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 7",
+      "question": "સમીકરણ ઉકેલો: 8x + 4 = 3(x - 1) + 7",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ:</strong><br>8x + 4 = 3x - 3 + 7<br>8x + 4 = 3x + 4<br>8x - 3x = 4 - 4<br>5x = 0<br>x = 0<br>આમ, x નો ઉકેલ 0 છે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: કૌંસની બહાર રહેલી સંખ્યા અંદરના દરેક પદ સાથે ગુણાય.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 8",
+      "question": "સમીકરણ ઉકેલો: x = 4/5 (x + 10)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ:</strong><br>5x = 4(x + 10) (5 ને ડાબી બાજુ ગુણાકારમાં લેતા)<br>5x = 4x + 40<br>5x - 4x = 40<br>x = 40<br>આમ, ઉકેલ x = 40 છે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: છેદમાં રહેલી સંખ્યાને સામેની બાજુ ગુણાકારમાં લઈ જવાથી સાદું રૂપ સરળ બને છે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 9",
+      "question": "સમીકરણ ઉકેલો: z / (z + 15) = 4/9",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ:</strong><br>9z = 4(z + 15) (ચોકડી ગુણાકાર કરતા)<br>9z = 4z + 60<br>9z - 4z = 60<br>5z = 60<br>z = 12<br>આમ, z = 12 એ જવાબ છે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: જ્યારે બંને બાજુ અપૂર્ણાંક હોય ત્યારે 'ચોકડી ગુણાકાર' (Cross Multiplication) કરવો.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 10",
+      "question": "એક સંખ્યાના બમણામાં 10 ઉમેરતા 40 મળે છે. તે સંખ્યા શોધો.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ:</strong><br>ધારો કે તે સંખ્યા x છે.<br>તેના બમણા = 2x<br>સમીકરણ: 2x + 10 = 40<br>2x = 40 - 10<br>2x = 30<br>x = 15<br>તેથી તે સંખ્યા 15 છે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: રકમને વાક્ય પ્રમાણે સમીકરણમાં ફેરવો: બમણા એટલે '2 ગુણ્યા' અને ઉમેરતા એટલે '+'.</p></div>"
+    }
+  ]
+}
