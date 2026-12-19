@@ -172,3 +172,61 @@ var Std8_Maths_2_Marks = {
     }
   ]
 }
+,
+"4": {
+  "chapterName": "પ્રકરણ 4",
+  "chapterTitle": "માહિતીનું નિયમન",
+  "questionType": "બે ગુણના ટૂંક જવાબી પ્રશ્નો",
+  "qa_list": [
+    {
+      "questionNumber": "પ્રશ્ન 1",
+      "question": "એક સિક્કાને હવામાં ઉછાળતા ઉપરના ભાગે 'છાપ' (H) મળે તેની સંભાવના કેટલી?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ:</strong> સિક્કાને ઉછાળતા મળતા કુલ પરિણામોની સંખ્યા = 2 (છાપ અને કાંટો). <br>છાપ (H) મળે તેવા પરિણામની સંખ્યા = 1. <br>સંભાવના P(H) = શક્ય પરિણામ / કુલ પરિણામ = 1/2.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: સંભાવના એટલે 'આપણને જે જોઈએ તે ઉપર અને જે કુલ હોય તે નીચે' - બસ આટલું યાદ રાખો!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 2",
+      "question": "જો કોઈ માહિતી માટે વર્ગ અંતરાલ 20-30 હોય, તો તેની 'અધઃસીમા' અને 'ઉર્ધ્વસીમા' જણાવો.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ:</strong> વર્ગ અંતરાલ 20-30 માં:<br>અધઃસીમા (Lower Limit) = 20<br>ઉર્ધ્વસીમા (Upper Limit) = 30</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: જે સંખ્યા ડાબી બાજુ (નાની) હોય તે 'અધઃ' અને જમણી બાજુ (મોટી) હોય તે 'ઉર્ધ્વ'.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 3",
+      "question": "પાઈ-ચાર્ટ (વર્તુળ આલેખ) માં 25% ખોરાક પાછળ થતો ખર્ચ દર્શાવવા માટે કેન્દ્ર પાસે કેટલા અંશનો ખૂણો બનાવવો પડે?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ:</strong> કુલ વર્તુળનું માપ = 360°<br>કેન્દ્રીય ખૂણો = (આપેલ ટકા / 100) × 360°<br>= (25 / 100) × 360° = 1/4 × 360° = 90°.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 25% એટલે ચોથો ભાગ, તો 360 નો ચોથો ભાગ એટલે સીધા 90° જ થાય!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 4",
+      "question": "પાસાને ફેંકવાથી મળતા કુલ પરિણામો લખો અને તેમાં અવિભાજ્ય સંખ્યા મળે તેવા પરિણામો જણાવો.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ:</strong> પાસા પરના કુલ પરિણામો = {1, 2, 3, 4, 5, 6} (કુલ 6).<br>અવિભાજ્ય સંખ્યાઓ = {2, 3, 5} (કુલ 3 પરિણામો).</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: યાદ રાખજો, 1 એ અવિભાજ્ય કે વિભાજ્ય નથી, એટલે અવિભાજ્યમાં માત્ર 2, 3 અને 5 જ આવે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 5",
+      "question": "વર્ગ 40-50 ની 'વર્ગલંબાઈ' શોધો.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ:</strong> વર્ગલંબાઈ = ઉર્ધ્વસીમા - અધઃસીમા<br>= 50 - 40 = 10.<br>આમ, વર્ગલંબાઈ 10 છે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: વર્ગલંબાઈ એટલે ગેપ (તફાવત). મોટામાંથી નાનું બાદ કરો એટલે જવાબ હાજર!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 6",
+      "question": "આવૃત્તિ ચિહ્ન '||||' અને ઉપર એક આડી લીટી (કુલ 5) નો ઉપયોગ શા માટે કરવામાં આવે છે?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ:</strong> માહિતીમાં કોઈ અવલોકન કેટલી વખત પુનરાવર્તિત થાય છે તેની ગણતરી સરળ બનાવવા માટે 5-5 ના જૂથમાં આવૃત્તિ ચિહ્નો મૂકવામાં આવે છે. જેથી ગણતરી વખતે ભૂલ ન પડે અને ઝડપથી ગણી શકાય.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: જેમ આપણે રૂપિયાની નોટોની થપ્પી બનાવીએ એમ અંકોની 5-5 ની થપ્પી એટલે આવૃત્તિ ચિહ્ન!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 7",
+      "question": "ચોક્કસ ઘટનાની સંભાવના અને અશક્ય ઘટનાની સંભાવના જણાવો.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ:</strong> ચોક્કસ ઘટનાની સંભાવના હંમેશા '1' હોય છે. <br>અશક્ય ઘટનાની સંભાવના હંમેશા '0' હોય છે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: સૂરજ પૂર્વમાં ઉગે એ પાકું (1), પશ્ચિમમાં ઉગે એ ગપ્પુ (0)!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 8",
+      "question": "સ્તંભ આલેખ (Histogram) અને લંબ આલેખ (Bar Graph) વચ્ચેનો મુખ્ય તફાવત શું છે?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ:</strong> લંબ આલેખમાં સ્તંભો વચ્ચે જગ્યા (Gap) હોય છે, જે અલગ-અલગ શ્રેણી દર્શાવે છે. જ્યારે સ્તંભ આલેખ (Histogram) માં સ્તંભો વચ્ચે જગ્યા હોતી નથી, તે સતત વર્ગ અંતરાલ માટે વપરાય છે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: લંબ આલેખ એટલે છૂટા છૂટા સ્તંભ, સ્તંભ આલેખ એટલે જોડાયેલા (ચિપકેલા) સ્તંભ.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 9",
+      "question": "એક થેલીમાં 5 લાલ અને 3 સફેદ દડા છે. તેમાંથી એક લાલ દડો નીકળવાની સંભાવના કેટલી?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ:</strong> કુલ દડા = 5 + 3 = 8.<br>લાલ દડાની સંખ્યા = 5.<br>લાલ દડો નીકળવાની સંભાવના P(Red) = 5 / 8.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: છેદમાં હંમેશા સરવાળો (Total) મુકવો, ક્યારેય ભૂલ નહીં પડે!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 10",
+      "question": "માહિતીના પ્રસારને શું કહેવામાં આવે છે? તેનું સૂત્ર લખો.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ:</strong> માહિતીના મહત્તમ અને ન્યૂનતમ અવલોકન વચ્ચેના તફાવતને 'વિસ્તાર' (Range) કહેવામાં આવે છે.<br>વિસ્તાર = મહત્તમ અવલોકન - ન્યૂનતમ અવલોકન.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: સૌથી મોટામાંથી સૌથી નાનું બાદ કરો એટલે મળી જાય માહિતીનો એરિયા (વિસ્તાર)!</p></div>"
+    }
+  ]
+}
