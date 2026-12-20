@@ -462,3 +462,61 @@ var Std8_Maths_2_Marks = {
     }
   ]
 }
+,
+"9": {
+  "chapterName": "પ્રકરણ 9",
+  "chapterTitle": "માપન",
+  "questionType": "બે ગુણના ટૂંક જવાબી પ્રશ્નો",
+  "qa_list": [
+    {
+      "questionNumber": "પ્રશ્ન 1",
+      "question": "એક સમલંબ ચતુષ્કોણની સમાંતર બાજુઓના માપ 10 સેમી અને 12 સેમી છે. જો તેમની વચ્ચેનું લંબઅંતર 5 સેમી હોય, તો તેનું ક્ષેત્રફળ શોધો.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong><br>અહીં, સમાંતર બાજુઓ a = 10 સેમી, b = 12 સેમી અને ઊંચાઈ h = 5 સેમી છે.<br>સમલંબ ચતુષ્કોણનું ક્ષેત્રફળ = 1/2 × (સમાંતર બાજુઓનો સરવાળો) × ઊંચાઈ<br>= 1/2 × (10 + 12) × 5<br>= 1/2 × 22 × 5<br>= 11 × 5 = 55 ચો.સેમી.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): સમાંતર બાજુઓનો સરવાળો કરીને તેને અડધા કરી નાખો અને ઊંચાઈ સાથે ગુણી દો!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 2",
+      "question": "એક સમબાજુ ચતુષ્કોણના વિકર્ણોના માપ 8 સેમી અને 10 સેમી છે, તો તેનું ક્ષેત્રફળ શોધો.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong><br>અહીં, પ્રથમ વિકર્ણ d1 = 8 સેમી અને બીજો વિકર્ણ d2 = 10 સેમી છે.<br>સમબાજુ ચતુષ્કોણનું ક્ષેત્રફળ = 1/2 × d1 × d2<br>= 1/2 × 8 × 10<br>= 4 × 10 = 40 ચો.સેમી.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): બે વિકર્ણોનો ગુણાકાર કરી તેના અડધા કરવા એટલે સમબાજુ ચતુષ્કોણનું ક્ષેત્રફળ મળી જાય.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 3",
+      "question": "એક એવા સમઘનની બાજુનું માપ શોધો કે જેનું પૃષ્ઠફળ 600 સેમી² હોય.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong><br>ધારો કે સમઘનની બાજુ l છે. <br>સમઘનનું પૃષ્ઠફળ = 6l²<br>600 = 6l²<br>l² = 600 / 6 = 100<br>l = √100 = 10 સેમી.<br>આમ, સમઘનની બાજુનું માપ 10 સેમી છે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): પૃષ્ઠફળને 6 વડે ભાગો અને જે જવાબ આવે તેનું વર્ગમૂળ કાઢી લો!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 4",
+      "question": "એક લંબઘન પેટીના માપ 60 સેમી × 40 સેમી × 50 સેમી છે. આ પેટીનું ઘનફળ શોધો.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong><br>અહીં, લંબાઈ (l) = 60 સેમી, પહોળાઈ (b) = 40 સેમી અને ઊંચાઈ (h) = 50 સેમી છે.<br>લંબઘનનું ઘનફળ = l × b × h<br>= 60 × 40 × 50<br>= 1,20,000 ઘન સેમી (સેમી³).</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): ઘનફળ એટલે ત્રણેય માપનો સીધો ગુણાકાર. શૂન્ય ગણવામાં ખાસ ધ્યાન રાખવું!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 5",
+      "question": "7 સેમી ત્રિજ્યા અને 10 સેમી ઊંચાઈ ધરાવતા નળાકારની વક્રસપાટીનું ક્ષેત્રફળ શોધો. (π = 22/7 લો)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong><br>અહીં, r = 7 સેમી અને h = 10 સેમી છે.<br>નળાકારની વક્રસપાટીનું ક્ષેત્રફળ = 2πrh<br>= 2 × (22/7) × 7 × 10<br>= 2 × 22 × 10 = 440 ચો.સેમી.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): જ્યારે r = 7 હોય ત્યારે 2πr હંમેશા 44 જ થાય, તેને સીધું ઊંચાઈ સાથે ગુણી દો!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 6",
+      "question": "એક સમઘનનું ઘનફળ 64 સેમી³ છે, તો તેની બાજુનું માપ કેટલું હશે?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong><br>સમઘનનું ઘનફળ = l³<br>64 = l³<br>l = ∛64<br>l = 4 સેમી.<br>તેથી સમઘનની બાજુનું માપ 4 સેમી છે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): ઘનફળ આપ્યું હોય ત્યારે હંમેશા 'ઘનમૂળ' કાઢવાનું હોય છે. 1 થી 10 ના ઘન યાદ રાખવા!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 7",
+      "question": "એક લંબઘન પેટીનું તળિયું 20 ચો.સેમી ક્ષેત્રફળ ધરાવે છે. જો તેની ઊંચાઈ 5 સેમી હોય, તો તેનું ઘનફળ શોધો.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong><br>લંબઘનનું ઘનફળ = આધારનું ક્ષેત્રફળ × ઊંચાઈ<br>= 20 × 5<br>= 100 ઘન સેમી.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): કોઈપણ આકાર માટે 'પાયાનું ક્ષેત્રફળ × ઊંચાઈ' એટલે તેનું ઘનફળ!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 8",
+      "question": "નળાકારની ત્રિજ્યા 14 સેમી અને ઊંચાઈ 2 સેમી છે. નળાકારનું ઘનફળ શોધો.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong><br>અહીં, r = 14 સેમી, h = 2 સેમી.<br>નળાકારનું ઘનફળ = πr²h<br>= (22/7) × 14 × 14 × 2<br>= 22 × 2 × 14 × 2<br>= 44 × 28 = 1232 સેમી³.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): r² છે એટલે 14 ને બે વાર લખીને છેદ ઉડાડવાનું ભૂલશો નહીં.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 9",
+      "question": "જેની બાજુ 5 સેમી હોય તેવા સમઘનનું કુલ પૃષ્ઠફળ શોધો.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong><br>સમઘનની બાજુ l = 5 સેમી.<br>સમઘનનું કુલ પૃષ્ઠફળ = 6l²<br>= 6 × (5)²<br>= 6 × 25 = 150 ચો.સેમી.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): સમઘનને 6 બાજુઓ હોય છે, એટલે એક બાજુના ક્ષેત્રફળ (l²) ને 6 વડે ગુણો.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 10",
+      "question": "એક ચતુષ્કોણના એક વિકર્ણની લંબાઈ 10 સેમી છે અને તેની પરના વેધની લંબાઈ 3 સેમી અને 5 સેમી છે, તો તેનું ક્ષેત્રફળ શોધો.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong><br>અહીં, d = 10 સેમી, h1 = 3 સેમી, h2 = 5 સેમી.<br>ચતુષ્કોણનું ક્ષેત્રફળ = 1/2 × d × (h1 + h2)<br>= 1/2 × 10 × (3 + 5)<br>= 1/2 × 10 × 8<br>= 5 × 8 = 40 ચો.સેમી.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): વેધનો સરવાળો કરી તેને વિકર્ણ સાથે ગુણીને અડધા કરો!</p></div>"
+    }
+  ]
+}
