@@ -520,3 +520,61 @@ var Std8_Maths_2_Marks = {
     }
   ]
 }
+,
+"10": {
+  "chapterName": "પ્રકરણ 10",
+  "chapterTitle": "ઘાત અને ઘાતાંક",
+  "questionType": "બે ગુણના ટૂંક જવાબી પ્રશ્નો",
+  "qa_list": [
+    {
+      "questionNumber": "પ્રશ્ન 1",
+      "question": "કિંમત શોધો : (i) 3⁻²  (ii) (-4)⁻²",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong><br>(i) 3⁻² = 1 / 3² = 1 / (3 × 3) = 1/9<br>(ii) (-4)⁻² = 1 / (-4)² = 1 / (-4 × -4) = 1/16</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: જો ઘાત માઈનસ (-) હોય, તો સંખ્યાને છેદમાં લઈ જવાથી ઘાત પ્લસ (+) થઈ જાય. વ્યસ્ત કરો અને જવાબ મેળવો!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 2",
+      "question": "સાદું રૂપ આપી ધન ઘાતાંક સ્વરૂપે દર્શાવો : (-4)⁵ ÷ (-4)⁸",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong><br>અહીં આધાર સમાન છે અને ભાગાકાર છે, તેથી ઘાતાંકની બાદબાકી થશે.<br>= (-4)⁵⁻⁸<br>= (-4)⁻³<br>= 1 / (-4)³ (ધન ઘાતાંક સ્વરૂપ)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 'ભાગાકાર તો બાદબાકી' - જો આધાર સરખા હોય તો ઉપરની ઘાતમાંથી નીચેની ઘાત બાદ કરી દેવી.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 3",
+      "question": "કિંમત શોધો : (3⁰ + 4⁻¹) × 2²",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong><br>= (1 + 1/4) × 4 [કારણ કે 3⁰ = 1 અને 4⁻¹ = 1/4]<br>= (4/4 + 1/4) × 4<br>= (5/4) × 4<br>= 5</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: યાદ રાખો, કોઈપણ શૂન્યતર સંખ્યાની 0 ઘાત હંમેશા 1 જ થાય (a⁰ = 1).</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 4",
+      "question": "કિંમત શોધો : (1/2)⁻² + (1/3)⁻² + (1/4)⁻²",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong><br>= 2² + 3² + 4² [ઋણ ઘાતને ધન કરવા અંશ-છેદ ઉલટાવતા]<br>= 4 + 9 + 16<br>= 29</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: જ્યારે અપૂર્ણાંકની ઘાત માઈનસ હોય, ત્યારે અંશ અને છેદની અદલાબદલી કરવાથી ઘાત પ્લસ થઈ જશે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 5",
+      "question": "જો 5ᵐ ÷ 5⁻³ = 5⁵ હોય, તો m ની કિંમત શોધો.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong><br>5ᵐ⁻⁽⁻³⁾ = 5⁵<br>5ᵐ⁺³ = 5⁵<br>આધાર સમાન હોવાથી ઘાતાંકોને સરખાવતા:<br>m + 3 = 5<br>m = 5 - 3<br>m = 2</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: બરાબરની બંને બાજુ આધાર સરખો હોય તો ઘાત પણ સરખી જ હોય!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 6",
+      "question": "કિંમત શોધો : (5/8)⁻⁷ × (8/5)⁻⁴",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong><br>= (8/5)⁷ × (8/5)⁻⁴ [પહેલા પદનો વ્યસ્ત લેતા ઘાત ધન થઈ]<br>= (8/5)⁷⁺⁽⁻⁴⁾<br>= (8/5)³<br>= 512 / 125</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ગુણાકારમાં આધાર સરખા કરવા માટે કોઈ પણ એક પદને ઉલટાવી શકાય છે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 7",
+      "question": "નીચેની સંખ્યાઓને પ્રમાણિત સ્વરૂપમાં દર્શાવો : (i) 0.0000000000085 (ii) 6020000000000000",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong><br>(i) 0.0000000000085 = 8.5 × 10⁻¹² (દશાંશ ચિહ્ન 12 સ્ટેપ જમણી બાજુ ખસેડતા)<br>(ii) 6020000000000000 = 6.02 × 10¹⁵ (દશાંશ ચિહ્ન 15 સ્ટેપ ડાબી બાજુ ખસેડતા)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: જો પોઈન્ટ 'જમણી' બાજુ જાય તો ઘાત 'માઈનસ' (-), અને જો પોઈન્ટ 'ડાબી' બાજુ જાય તો ઘાત 'પ્લસ' (+).</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 8",
+      "question": "નીચેની સંખ્યાઓને સામાન્ય સ્વરૂપે લખો : (i) 3.02 × 10⁻⁶ (ii) 4.5 × 10⁴",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong><br>(i) 3.02 × 10⁻⁶ = 0.00000302<br>(ii) 4.5 × 10⁴ = 45000</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 10 ની માઈનસ ઘાત હોય તો પોઈન્ટ ડાબી બાજુ ખસેડવો અને પ્લસ ઘાત હોય તો જમણી બાજુ!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 9",
+      "question": "સાદું રૂપ આપો : (3⁻⁷ ÷ 3⁻¹⁰) × 3⁻⁵",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong><br>= (3⁻⁷⁻⁽⁻¹⁰⁾) × 3⁻⁵<br>= (3⁻⁷⁺¹⁰) × 3⁻⁵<br>= 3³ × 3⁻⁵<br>= 3³⁺⁽⁻⁵⁾ = 3⁻² = 1/3² = 1/9</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: પદાવલીમાં હંમેશા પહેલા કૌંસનું સાદું રૂપ આપવું, પછી બહારના પદ સાથે ગણતરી કરવી.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 10",
+      "question": "1 માઈક્રોન = 1 / 1000000 m ને પ્રમાણિત સ્વરૂપમાં ફેરવો.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong><br>1 માઈક્રોન = 1 / 10⁶ m<br>છેદમાં રહેલી ઘાતને અંશમાં લાવતા તે ઋણ થઈ જશે.<br>= 1 × 10⁻⁶ m</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: નીચે જેટલા શૂન્ય હોય એટલી ઘાત માઈનસમાં મૂકી દેવી. અહીં 6 શૂન્ય છે એટલે 10⁻⁶.</p></div>"
+    }
+  ]
+}
