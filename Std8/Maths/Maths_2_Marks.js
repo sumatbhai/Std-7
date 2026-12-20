@@ -346,3 +346,61 @@ var Std8_Maths_2_Marks = {
     }
   ]
 }
+,
+"7": {
+  "chapterName": "પ્રકરણ 7",
+  "chapterTitle": "રાશિઓની તુલના",
+  "questionType": "બે ગુણના ટૂંક જવાબી પ્રશ્નો",
+  "qa_list": [
+    {
+      "questionNumber": "પ્રશ્ન 1",
+      "question": "નીચે આપેલ ગુણોત્તરનું ટકાવારીમાં રૂપાંતર કરો: 3 : 4",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong><br>ગુણોત્તર = 3 : 4 = 3/4<br>ટકાવારીમાં ફેરવવા માટે 100 વડે ગુણતા,<br>3/4 × 100 = 3 × 25 = 75%<br>આમ, 3 : 4 નું ટકાવારીમાં રૂપાંતર 75% થાય.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): જ્યારે પણ છેદમાં 4 હોય, ત્યારે તેને 100 કરવા 25 વડે ગુણવા પડે. તેથી અંશને પણ 25 વડે ગુણો (3 × 25 = 75). બસ, આ જ તમારી ટકાવારી!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 2",
+      "question": "એક સાયકલની છાપેલી કિંમત ₹ 1200 છે. જો તેના પર 10% વળતર મળતું હોય, તો સાયકલની વેચાણ કિંમત શોધો.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong><br>છાપેલી કિંમત = ₹ 1200<br>વળતર = 1200 ના 10% = (1200 × 10) / 100 = ₹ 120<br>વેચાણ કિંમત = છાપેલી કિંમત - વળતર<br>વેચાણ કિંમત = 1200 - 120 = ₹ 1080</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): કોઈપણ સંખ્યાના 10% એટલે પાછળથી એક મીંડું કાઢી નાખવું. 1200 માંથી 120 બાદ કરો એટલે તરત જવાબ મળે!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 3",
+      "question": "25 વિદ્યાર્થીઓમાંથી 72% વિદ્યાર્થીઓ ગણિતમાં રસ ધરાવે છે, તો કેટલા વિદ્યાર્થીઓ ગણિતમાં રસ ધરાવતા નથી?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong><br>ગણિતમાં રસ ન ધરાવતા વિદ્યાર્થીઓની ટકાવારી = 100% - 72% = 28%<br>હવે, 25 ના 28% = (25 × 28) / 100<br>= 28 / 4 = 7<br>આમ, 7 વિદ્યાર્થીઓ ગણિતમાં રસ ધરાવતા નથી.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): ટકાવારી હંમેશા 100 પર હોય. જો 72% ને ગમે છે, તો (100-72) = 28% ને નથી જ ગમતું. ગણતરીમાં હંમેશા છેદ ઉડાડવામાં સાવચેતી રાખવી.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 4",
+      "question": "એક વસ્તુ ₹ 800 માં ખરીદી ₹ 900 માં વેચવામાં આવે, તો નફાની ટકાવારી શોધો.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong><br>ખરીદ કિંમત (CP) = ₹ 800, વેચાણ કિંમત (SP) = ₹ 900<br>નફો = SP - CP = 900 - 800 = ₹ 100<br>નફાની ટકાવારી = (નફો / CP) × 100<br>= (100 / 800) × 100 = 100 / 8 = 12.5%</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): નફો કે ખોટ હંમેશા ખરીદ કિંમત (ખ.કિ.) પર જ ગણાય. 800 ના આઠમા ભાગનો નફો થયો છે, અને 1/8 એટલે 12.5% થાય.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 5",
+      "question": "5 મીટરનો 10 કિમી સાથેનો ગુણોત્તર શોધો.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong><br>પહેલા એકમો સમાન કરવા પડે.<br>1 કિમી = 1000 મીટર, તેથી 10 કિમી = 10,000 મીટર<br>ગુણોત્તર = 5 મીટર / 10,000 મીટર<br>= 1 / 2000<br>આમ, ગુણોત્તર 1 : 2000 છે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): ગુણોત્તરમાં સૌથી પહેલું કામ 'એકમ સમાન' કરવાનું છે. મોટા એકમને નાનામાં ફેરવવું હંમેશા સહેલું પડે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 6",
+      "question": "એક સોફા સેટની કિંમત ₹ 20,000 છે, તેના પર 8% GST લાગે છે. તો ગ્રાહકે કુલ કેટલી રકમ ચૂકવવી પડશે?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong><br>કિંમત = ₹ 20,000<br>GST = 20,000 ના 8% = (20,000 × 8) / 100 = ₹ 1600<br>ચૂકવવાની કુલ રકમ = કિંમત + GST<br>= 20,000 + 1,600 = ₹ 21,600</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): GST હંમેશા કિંમતમાં 'ઉમેરાય'. 20,000 ના 1% એટલે 200, તો 8% એટલે 200 × 8 = 1600. મોઢે ગણતરી થઈ શકે!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 7",
+      "question": "જો ₹ 5000 ના મુદલ પર 10% વાર્ષિક વ્યાજના દરે 2 વર્ષનું સાદું વ્યાજ શોધો.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong><br>P = 5000, R = 10%, T = 2 વર્ષ<br>સાદું વ્યાજ (I) = (P × R × T) / 100<br>I = (5000 × 10 × 2) / 100<br>I = 50 × 10 × 2 = ₹ 1000</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): 1 વર્ષનું 10% એટલે 500 રૂપિયા થાય, તો 2 વર્ષનું સીધું ડબલ એટલે કે 1000 રૂપિયા જ હોય!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 8",
+      "question": "એક વસ્તુ ₹ 540 માં વેચતા 10% ખોટ જાય છે, તો તેની ખરીદ કિંમત શોધો.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong><br>ધારો કે ખરીદ કિંમત ₹ 100 છે. 10% ખોટ એટલે વેચાણ કિંમત ₹ 90 થાય.<br>જો વેચાણ કિંમત ₹ 90 હોય તો ખરીદ કિંમત ₹ 100<br>જો વેચાણ કિંમત ₹ 540 હોય તો ખરીદ કિંમત કેટલી?<br>ખ.કિ. = (540 × 100) / 90 = 6 × 100 = ₹ 600</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): જ્યારે ટકાવારી અને વેચાણ કિંમત આપી હોય ત્યારે ઊલટું પદ મૂકવું. 90% રકમ એ 540 છે, તો 100% કેટલી? (540/9) * 10 = 600.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 9",
+      "question": "વસ્તીમાં 5% ના દરે વધારો થાય છે. જો અત્યારે વસ્તી 20,000 હોય, તો એક વર્ષ પછી વસ્તી કેટલી હશે?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong><br>વર્તમાન વસ્તી = 20,000<br>વધારો = 20,000 ના 5% = (20,000 × 5) / 100 = 1000<br>નવી વસ્તી = 20,000 + 1,000 = 21,000</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): વસ્તી વધારો એ ચક્રવૃદ્ધિ વ્યાજ જેવી જ ગણતરી છે, પણ જો એક જ વર્ષ હોય તો સાદી રીતે ગણી શકાય.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 10",
+      "question": "એક રમકડાની કિંમત ₹ 200 થી વધીને ₹ 250 થાય છે, તો કિંમતમાં કેટલા ટકા વધારો થયો કહેવાય?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong><br>મૂળ કિંમત = ₹ 200, નવી કિંમત = ₹ 250<br>વધારો = 250 - 200 = ₹ 50<br>વધારાની ટકાવારી = (વધારો / મૂળ કિંમત) × 100<br>= (50 / 200) × 100 = 50 / 2 = 25%</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): વધારો કે ઘટાડો હંમેશા 'મૂળ કિંમત' પર જ ગણવો. 200 ના ચોથા ભાગનો (50) વધારો થયો છે, એટલે 1/4 એટલે 25%.</p></div>"
+    }
+  ]
+}
