@@ -404,3 +404,61 @@ var Std8_Maths_2_Marks = {
     }
   ]
 }
+,
+"8": {
+  "chapterName": "પ્રકરણ 8",
+  "chapterTitle": "બૈજિક પદાવલીઓ અને નિત્યસમ",
+  "questionType": "બે ગુણના ટૂંક જવાબી પ્રશ્નો",
+  "qa_list": [
+    {
+      "questionNumber": "પ્રશ્ન 1",
+      "question": "એકપદીઓ $4x$ અને $(3x + 7)$ નો ગુણાકાર શોધો.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong><br>અહીં, $4x \times (3x + 7)$<br>= $(4x \times 3x) + (4x \times 7)$<br>= $12x^2 + 28x$<br>આમ, ગુણાકાર $12x^2 + 28x$ મળે છે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): કૌંસની બહારની સંખ્યાને અંદરના દરેક પદ સાથે વારાફરતી ગુણો. (Distribution Law)</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 2",
+      "question": "પદાવલીઓનો સરવાળો કરો: $ab - bc$, $bc - ca$, $ca - ab$",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong><br>$(ab - bc) + (bc - ca) + (ca - ab)$<br>= $ab - ab - bc + bc - ca + ca$<br>= $0 + 0 + 0 = 0$<br>આમ, આપેલ પદાવલીઓનો સરવાળો 0 થાય છે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): સજાતીય પદોને જોડે ગોઠવો, જો ચિહ્નો વિરુદ્ધ હોય અને પદ સરખા હોય તો ઉડી જશે (ઝીરો થઈ જશે).</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 3",
+      "question": "પદાવલી $12a - 9ab + 5b - 3$ માંથી $4a - 7ab + 3b + 12$ બાદ કરો.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong><br>$(12a - 9ab + 5b - 3) - (4a - 7ab + 3b + 12)$<br>= $12a - 9ab + 5b - 3 - 4a + 7ab - 3b - 12$<br>= $(12a - 4a) + (-9ab + 7ab) + (5b - 3b) + (-3 - 12)$<br>= $8a - 2ab + 2b - 15$</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): બાદબાકી કરતી વખતે બીજા કૌંસના દરેક પદની નિશાની બદલી નાખવી (પ્લસ હોય તો માઇનસ અને માઇનસ હોય તો પ્લસ).</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 4",
+      "question": "યોગ્ય નિત્યસમનો ઉપયોગ કરીને $(2y + 5)(2y + 5)$ મેળવો.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong><br>અહીં $(2y + 5)^2$ છે. નિત્યસમ $(a + b)^2 = a^2 + 2ab + b^2$ વાપરતા:<br>જ્યાં $a = 2y$ અને $b = 5$<br>= $(2y)^2 + 2(2y)(5) + (5)^2$<br>= $4y^2 + 20y + 25$</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): (પ્રથમ પદ)² + 2(પ્રથમ)(બીજું) + (બીજું પદ)² - આ સૂત્ર યાદ રાખી લો!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 5",
+      "question": "નિત્યસમનો ઉપયોગ કરી $(4x - 3)^2$ નું સાદુંરૂપ આપો.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong><br>નિત્યસમ $(a - b)^2 = a^2 - 2ab + b^2$ મુજબ:<br>જ્યાં $a = 4x$ અને $b = 3$<br>= $(4x)^2 - 2(4x)(3) + (3)^2$<br>= $16x^2 - 24x + 9$</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): જો વચ્ચે માઇનસ હોય તો માત્ર વચ્ચેના પદ (2ab) ની આગળ જ માઇનસ આવશે, છેલ્લે તો હંમેશા પ્લસ જ રહેશે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 6",
+      "question": "ગુણાકાર શોધો: $(a^2) \times (2a^{22}) \times (4a^{26})$",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong><br>= $(1 \times 2 \times 4) \times (a^2 \times a^{22} \times a^{26})$<br>= $8 \times a^{(2 + 22 + 26)}$<br>= $8a^{50}$</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): સંખ્યાનો ગુણાકાર સંખ્યા સાથે કરો અને ચલના ઘાતાંકોનો સરવાળો કરો.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 7",
+      "question": "દ્વિપદીનો ગુણાકાર કરો: $(2x + 5)$ અને $(4x - 3)$",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong><br>= $2x(4x - 3) + 5(4x - 3)$<br>= $(8x^2 - 6x) + (20x - 15)$<br>= $8x^2 + 14x - 15$</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): પહેલા કૌંસને તોડો અને બીજા કૌંસને તેની સાથે જોડો!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 8",
+      "question": "નિત્યસમ $a^2 - b^2 = (a - b)(a + b)$ નો ઉપયોગ કરી $51^2 - 49^2$ ની કિંમત શોધો.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong><br>અહીં $a = 51$ અને $b = 49$<br>$51^2 - 49^2 = (51 - 49)(51 + 49)$<br>= $(2) \times (100)$<br>= $200$</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): જ્યારે બે સંખ્યાના વર્ગોની બાદબાકી હોય ત્યારે એકવાર બાદબાકી અને એકવાર સરવાળો કરી ગુણી નાખવા.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 9",
+      "question": "નિત્યસમ $(x + a)(x + b) = x^2 + (a + b)x + ab$ નો ઉપયોગ કરી $(x + 3)(x + 7)$ મેળવો.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong><br>અહીં $x = x, a = 3, b = 7$<br>= $x^2 + (3 + 7)x + (3 \times 7)$<br>= $x^2 + 10x + 21$</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): વચ્ચેના પદ માટે બે સંખ્યાનો સરવાળો કરો અને છેલ્લા પદ માટે ગુણાકાર!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 10",
+      "question": "નિત્યસમનો ઉપયોગ કરી $103 \times 104$ ની કિંમત શોધો.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong><br>$103 \times 104 = (100 + 3)(100 + 4)$<br>નિત્યસમ $(x+a)(x+b) = x^2 + (a+b)x + ab$ મુજબ:<br>= $100^2 + (3 + 4)100 + (3 \times 4)$<br>= $10000 + 700 + 12$<br>= $10712$</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): સંખ્યાને 100 ના નજીકના સ્વરૂપમાં ફેરવો જેથી ગણતરી મોઢે પણ થઈ શકે.</p></div>"
+    }
+  ]
+}
