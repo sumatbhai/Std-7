@@ -288,3 +288,61 @@ var Std8_Maths_2_Marks = {
     }
   ]
 }
+,
+"6": {
+  "chapterName": "પ્રકરણ 6",
+  "chapterTitle": "ઘન અને ઘનમૂળ",
+  "questionType": "બે ગુણના ટૂંક જવાબી પ્રશ્નો",
+  "qa_list": [
+    {
+      "questionNumber": "પ્રશ્ન 1",
+      "question": "સંખ્યા 15 નો ઘન શોધો.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong><br>કોઈપણ સંખ્યાનો ઘન એટલે તે સંખ્યાનો તેની સાથે ત્રણ વખત ગુણાકાર.<br>15 નો ઘન = 15 × 15 × 15<br>= 225 × 15<br>= 3375<br>આમ, 15 નો ઘન 3375 થાય.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: NJ Classes યાદ રાખજો કે જો સંખ્યાનો એકમનો અંક 5 હોય, તો તેના ઘનનો એકમનો અંક હંમેશા 5 જ આવશે!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 2",
+      "question": "શું 243 એ પૂર્ણ ઘન સંખ્યા છે? કારણ આપો.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong><br>243 ના અવિભાજ્ય અવયવો પાડતા:<br>243 = 3 × 3 × 3 × 3 × 3<br>243 = (3 × 3 × 3) × (3 × 3)<br>અહીં, 3 ની ત્રણ-ત્રણની જોડી બનાવતા બે વખત 3 બાકી રહે છે. અવયવોની ત્રણની જોડી (Triplets) બનતી નથી, તેથી 243 એ પૂર્ણ ઘન સંખ્યા નથી.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: NJ Classes ટ્રીક: પૂર્ણ ઘન હોવા માટે દરેક અવયવની 3-3 ની આખી 'ટીમ' (જોડી) હોવી જ જોઈએ!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 3",
+      "question": "72 ને કઈ નાનામાં નાની સંખ્યા વડે ગુણવાથી તે પૂર્ણ ઘન બને?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong><br>72 ના અવિભાજ્ય અવયવો: 72 = 2 × 2 × 2 × 3 × 3<br>72 = (2 × 2 × 2) × (3 × 3)<br>અહીં 3 ની ત્રણની જોડી બનાવવા માટે હજુ એક '3' ની જરૂર છે.<br>તેથી, 72 ને નાનામાં નાની સંખ્યા 3 વડે ગુણવા જોઈએ.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: જેની જોડીમાં જેટલા ઘટતા હોય, તેટલા વડે ગુણી નાખવાના!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 4",
+      "question": "81 ને કઈ નાનામાં નાની સંખ્યા વડે ભાગવાથી તે પૂર્ણ ઘન બને?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong><br>81 ના અવિભાજ્ય અવયવો: 81 = 3 × 3 × 3 × 3<br>81 = (3 × 3 × 3) × 3<br>અહીં એક '3' વધારાનો છે જેની ત્રણની જોડી બનતી નથી.<br>તેથી, 81 ને 3 વડે ભાગવાથી તે પૂર્ણ ઘન બને.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ભાગાકારમાં જે સંખ્યા 'વધારાની' (Extra) વધે તેને કાઢી નાખવાની (તેના વડે ભાગી નાખવાનું)!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 5",
+      "question": "અવિભાજ્ય અવયવીકરણની રીતે 512 નું ઘનમૂળ શોધો.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong><br>512 = 2 × 2 × 2 × 2 × 2 × 2 × 2 × 2 × 2<br>512 = (2 × 2 × 2) × (2 × 2 × 2) × (2 × 2 × 2)<br>∛512 = 2 × 2 × 2 = 8<br>આમ, 512 નું ઘનમૂળ 8 છે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ત્રણ સમાન સંખ્યામાંથી એક સંખ્યા બહાર કાઢો એટલે ઘનમૂળ મળી જાય!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 6",
+      "question": "અનુમાનની રીતે 1331 નું ઘનમૂળ શોધો.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong><br>પગલું 1: જમણી બાજુથી ત્રણ અંકોનો સમૂહ બનાવો: (331) અને (1).<br>પગલું 2: 331 માં એકમનો અંક 1 છે, તેથી ઘનમૂળનો એકમનો અંક 1 હશે.<br>પગલું 3: બીજો સમૂહ 1 છે. 1 નો ઘન 1 થાય, તેથી દશકનો અંક 1 થશે.<br>આમ, ∛1331 = 11.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: યાદ રાખો: 1 નો ઘન 1, 4 નો 4, 5 નો 5, 6 નો 6 અને 9 નો 9 જ રહે છે!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 7",
+      "question": "પરીક્ષિતે 5 સેમી, 2 સેમી, 5 સેમી માપનો એક લંબઘન બનાવ્યો છે. આવા કેટલા લંબઘન સાથે રાખવાથી તે એક સમઘન બને?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong><br>લંબઘનનું માપ = 5 × 2 × 5<br>સમઘન બનાવવા માટે અવયવોની ત્રણ-ત્રણની જોડી જોઈએ.<br>અહીં બે વખત 5 છે, માટે એક '5' ખૂટે છે. એક વખત 2 છે, માટે બે વખત '2' (એટલે કે 2 × 2) ખૂટે છે.<br>જરૂરી લંબઘન = 5 × 2 × 2 = 20 લંબઘન જોઈએ.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: NJ Classes લોજિક: જે ઓછું હોય તે પૂરી દો એટલે સમઘન રેડી!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 8",
+      "question": "સંખ્યા 8000 નું ઘનમૂળ શોધો.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong><br>8000 = 8 × 1000<br>8000 = (2 × 2 × 2) × (10 × 10 × 10)<br>∛8000 = 2 × 10 = 20<br>આમ, 8000 નું ઘનમૂળ 20 થાય.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: જો સંખ્યાની પાછળ ત્રણ શૂન્ય (000) હોય, તો ઘનમૂળમાં એક શૂન્ય (0) આવે!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 9",
+      "question": "જે સંખ્યાનો એકમનો અંક 3 હોય, તેના ઘનનો એકમનો અંક શું હશે? ઉદાહરણ આપી સમજાવો.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong><br>જો સંખ્યાનો એકમનો અંક 3 હોય, તો તેના ઘનનો એકમનો અંક 7 થાય.<br>ઉદાહરણ: 3 નો ઘન = 3 × 3 × 3 = 27 (એકમનો અંક 7 છે.)<br>13 નો ઘન = 2197 (એકમનો અંક 7 છે.)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 3 હોય તો 7, અને 7 હોય તો 3. (સરવાળો 10 થાય એમ યાદ રાખવું!)</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 10",
+      "question": "ક્રમિક એકી સંખ્યાઓના સરવાળાની મદદથી 4 નો ઘન શોધો.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong><br>1 નો ઘન = 1<br>2 નો ઘન = 3 + 5 = 8<br>3 નો ઘન = 7 + 9 + 11 = 27<br>4 નો ઘન = 13 + 15 + 17 + 19 = 64<br>આમ, 4 નો ઘન 64 થાય.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: જેટલાનો ઘન શોધવો હોય એટલી એકી સંખ્યાઓ લાઈનમાં પ્લસ કરવાની!</p></div>"
+    }
+  ]
+}
