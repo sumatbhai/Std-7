@@ -636,3 +636,61 @@ var Std8_Maths_2_Marks = {
     }
   ]
 }
+,
+"12": {
+  "chapterName": "પ્રકરણ 12",
+  "chapterTitle": "અવયવીકરણ (Factorisation)",
+  "questionType": "બે ગુણના ટૂંક જવાબી પ્રશ્નો",
+  "qa_list": [
+    {
+      "questionNumber": "પ્રશ્ન 1",
+      "question": "પદાવલીના અવયવો મેળવો: 12x + 36",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong><br>અહીં બંને પદોમાંથી સામાન્ય અવયવ કાઢતા:<br>12x = 2 × 2 × 3 × x<br>36 = 2 × 2 × 3 × 3<br>સામાન્ય અવયવ = 2 × 2 × 3 = 12<br>તેથી, 12x + 36 = 12(x + 3)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: (NJ Classes) જ્યારે પણ આવા દાખલા હોય ત્યારે મોટી સંખ્યાનો ઘડિયો બોલો જે બંને પદોમાં આવતો હોય. અહીં 12 ના ઘડિયામાં 36 આવે છે, એટલે 12 સીધા સામાન્ય નીકળશે!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 2",
+      "question": "અવયવ મેળવો: 7a^2 + 14a",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong><br>પ્રથમ પદ: 7 × a × a<br>બીજું પદ: 2 × 7 × a<br>બંનેમાં સામાન્ય અવયવ '7a' છે.<br>તેથી, 7a^2 + 14a = 7a(a + 2)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: (NJ Classes) ચલ (Variable) માં જેની ઘાત ઓછી હોય તેને જ હંમેશા સામાન્ય કાઢવી (અહીં a^1 ને સામાન્ય કાઢ્યા).</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 3",
+      "question": "નિત્યસમનો ઉપયોગ કરીને અવયવ પાડો: x^2 + 8x + 16",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong><br>અહીં x^2 એ x નો વર્ગ છે અને 16 એ 4 નો વર્ગ છે.<br>મધ્યમ પદ = 2(x)(4) = 8x (જે મેચ થાય છે).<br>નિત્યસમ a^2 + 2ab + b^2 = (a + b)^2 મુજબ:<br>x^2 + 2(x)(4) + (4)^2 = (x + 4)^2</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: (NJ Classes) પહેલા અને છેલ્લા પદનું વર્ગમૂળ કાઢી લો, જો મધ્યમ પદ ધન હોય તો (√પહેલું + √છેલ્લું)^2 લખી દેવું.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 4",
+      "question": "અવયવ પાડો: 49p^2 - 36",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong><br>અહીં 49p^2 = (7p)^2 અને 36 = (6)^2<br>નિત્યસમ a^2 - b^2 = (a - b)(a + b) નો ઉપયોગ કરતા:<br>(7p)^2 - (6)^2 = (7p - 6)(7p + 6)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: (NJ Classes) બે પદ હોય, વચ્ચે માઈનસ હોય અને બંને પૂર્ણવર્ગ હોય, ત્યારે 'એકવાર માઈનસ, એકવાર પ્લસ' વાળી ફોર્મ્યુલા વાપરવી.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 5",
+      "question": "પદોની પુનઃગોઠવણી કરીને અવયવ મેળવો: xy + x + 8y + 8",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong><br>પહેલા બે પદમાંથી x સામાન્ય લેતા: x(y + 1)<br>બીજા બે પદમાંથી 8 સામાન્ય લેતા: 8(y + 1)<br>હવે (y + 1) સામાન્ય લેતા:<br>(y + 1)(x + 8)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: (NJ Classes) જો ચાર પદ હોય, તો બબ્બેની જોડી બનાવો. બંને કૌંસ સરખા આવવા જ જોઈએ, નહીતર સમજવું કે ગોઠવણીમાં ભૂલ છે!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 6",
+      "question": "ભાગાકાર કરો: 66pq^2r^3 ÷ 11qr^2",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong><br>66/11 = 6<br>ચલ માટે ઘાતાંકના નિયમ મુજબ ઘાતની બાદબાકી થશે:<br>p એમ જ રહેશે.<br>q^(2-1) = q^1<br>r^(3-2) = r^1<br>જવાબ: 6pqr</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: (NJ Classes) ભાગાકાર એટલે ઘાતની બાદબાકી. જે ચલ છેદમાં હોય તેની ઘાત અંશની ઘાતમાંથી બાદ કરી નાખવી.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 7",
+      "question": "અવયવ પાડો: x^2 - 10x + 25",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong><br>અહીં x^2 = (x)^2 અને 25 = (5)^2<br>મધ્યમ પદ = -2(x)(5) = -10x<br>નિત્યસમ a^2 - 2ab + b^2 = (a - b)^2 મુજબ:<br>(x - 5)^2</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: (NJ Classes) જો મધ્યમ પદની નિશાની માઈનસ હોય, તો તમારા ફાઈનલ જવાબના કૌંસમાં પણ માઈનસ જ આવશે. (√પ્રથમ - √અંતિમ)^2</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 8",
+      "question": "બહુપદીનો એકપદી સાથે ભાગાકાર કરો: (5x^2 - 6x) ÷ 3x",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong><br>અંશમાંથી x સામાન્ય લેતા: x(5x - 6)<br>હવે ભાગાકાર: [x(5x - 6)] / 3x<br>અંશ અને છેદમાંથી x ઉડી જશે.<br>જવાબ: (5x - 6) / 3 અથવા 5/3x - 2</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: (NJ Classes) બહુપદીના ભાગાકારમાં હંમેશા પહેલા અંશમાંથી જે નીકળતું હોય તે સામાન્ય કાઢી લેવું, જેથી છેદ ઉડાડવામાં સરળતા રહે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 9",
+      "question": "અવયવ મેળવો: x^2 + 5x + 6",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong><br>ગુણાકાર 6 અને સરવાળો 5 થાય તેવી બે સંખ્યાઓ 3 અને 2 છે.<br>x^2 + 3x + 2x + 6<br>x(x + 3) + 2(x + 3)<br>(x + 3)(x + 2)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: (NJ Classes) જ્યારે છેલ્લું પદ પ્લસ હોય, ત્યારે બંને ભાગની નિશાની મધ્યમ પદ જેવી જ રાખવી. અહીં 3 અને 2 બંને પ્લસ આવશે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 10",
+      "question": "અવયવ પાડો: z^2 - 4z - 12",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong><br>ગુણાકાર -12 અને બાદબાકી -4 થાય તેવી સંખ્યાઓ -6 અને +2 છે.<br>z^2 - 6z + 2z - 12<br>z(z - 6) + 2(z - 6)<br>(z - 6)(z + 2)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: (NJ Classes) જો છેલ્લું પદ માઈનસ હોય, તો મોટી સંખ્યાની નિશાની મધ્યમ પદ જેવી રાખવી અને નાની સંખ્યાની નિશાની ઉલટી રાખવી.</p></div>"
+    }
+  ]
+}
