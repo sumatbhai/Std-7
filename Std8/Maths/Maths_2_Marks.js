@@ -694,3 +694,61 @@ var Std8_Maths_2_Marks = {
     }
   ]
 }
+,
+"13": {
+  "chapterName": "પ્રકરણ 13",
+  "chapterTitle": "આલેખનો પરિચય",
+  "questionType": "બે ગુણના ટૂંક જવાબી પ્રશ્નો",
+  "qa_list": [
+    {
+      "questionNumber": "પ્રશ્ન 1",
+      "question": "બિંદુ (4, 5) માં 'x-નિર્દેશાંક' અને 'y-નિર્દેશાંક' ઓળખાવો અને તેનું મહત્વ સમજાવો.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> આપેલ બિંદુ (4, 5) માં પ્રથમ સંખ્યા 4 એ <b>x-નિર્દેશાંક</b> (કોટી) છે અને બીજી સંખ્યા 5 એ <b>y-નિર્દેશાંક</b> (ભુજ) છે. <br>મહત્વ: x-નિર્દેશાંક એ બિંદુનું y-ધરીથી અંતર દર્શાવે છે, જ્યારે y-નિર્દેશાંક એ બિંદુનું x-ધરીથી અંતર દર્શાવે છે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): બિંદુ હંમેશા (x, y) ના સ્વરૂપમાં હોય. ABC માં x પહેલા આવે અને y પછી, તેમ જ જોડીમાં પણ પહેલો x અને બીજો y જ હોય!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 2",
+      "question": "ઉગમબિંદુ (Origin) એટલે શું? તેના નિર્દેશાંકો લખો.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> આલેખપત્ર પર જ્યારે ક્ષિતિજ સમાંતર ધરી (x-ધરી) અને શિરોલંબ ધરી (y-ધરી) એકબીજાને જે બિંદુએ છેદે છે, તે બિંદુને <b>ઉગમબિંદુ</b> કહેવામાં આવે છે. <br>તેના નિર્દેશાંકો <b>(0, 0)</b> છે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): ઉગમબિંદુ એટલે ગણતરીની શરૂઆતનું ઘર, જ્યાં x અને y બંને 'ઝીરો' (0,0) હોય!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 3",
+      "question": "બિંદુ A(0, 7) અને બિંદુ B(8, 0) કઈ ધરી પર આવેલા હશે તે કારણ આપી સમજાવો.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> <br>1. બિંદુ A(0, 7) નો x-નિર્દેશાંક શૂન્ય હોવાથી તે <b>y-ધરી</b> પર આવેલું હશે. <br>2. બિંદુ B(8, 0) નો y-નિર્દેશાંક શૂન્ય હોવાથી તે <b>x-ધરી</b> પર આવેલું હશે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): જે શૂન્ય હોય તેની વિરુદ્ધ ધરી પર બિંદુ હોય. x=0 તો y-ધરી, અને y=0 તો x-ધરી!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 4",
+      "question": "સ્વતંત્ર ચલ અને પરતંત્ર ચલ વચ્ચેનો તફાવત એક ઉદાહરણ આપી સમજાવો.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> જે ચલની કિંમત પોતાની મેળે બદલાતી હોય તેને <b>સ્વતંત્ર ચલ</b> (દા.ત. સમય) કહેવાય, અને જેની કિંમત સ્વતંત્ર ચલ પર આધારિત હોય તેને <b>પરતંત્ર ચલ</b> (દા.ત. અંતર) કહેવાય. <br>ઉદાહરણ: જેમ જેમ સમય વધે તેમ વાહને કાપેલું અંતર વધે. અહીં સમય સ્વતંત્ર છે અને અંતર પરતંત્ર છે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): સ્વતંત્ર ચલ હંમેશા x-ધરી (આડી ધરી) પર અને પરતંત્ર ચલ y-ધરી (ઊભી ધરી) પર દર્શાવાય.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 5",
+      "question": "રેખીય આલેખ (Linear Graph) એટલે શું?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> જ્યારે આલેખમાં દર્શાવેલા બિંદુઓ એક જ સીધી રેખામાં આવેલા હોય અને તે બિંદુઓને જોડતા એક સળંગ રેખા મળતી હોય, ત્યારે તેવા આલેખને <b>રેખીય આલેખ</b> કહેવામાં આવે છે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): 'રેખા' જેવો આલેખ એટલે 'રેખીય'. જો સ્કેલ મૂકીને સીધી લાઈન દોરી શકાય, તો તે રેખીય આલેખ છે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 6",
+      "question": "બિંદુ P(3, 4) નું x-ધરીથી અને y-ધરીથી લંબ અંતર શોધો.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> બિંદુ (x, y) માં:<br>1. x-ધરીથી લંબ અંતર = |y-નિર્દેશાંક| = 4 એકમ. <br>2. y-ધરીથી લંબ અંતર = |x-નિર્દેશાંક| = 3 એકમ.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): ઉલટું યાદ રાખો! x થી અંતર પૂછે તો 'y' ની કિંમત લખવી અને y થી અંતર પૂછે તો 'x' ની કિંમત લખવી!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 7",
+      "question": "જો એક ચોરસની બાજુ x હોય અને તેની પરિમિતિ y = 4x હોય, તો આ માહિતી માટે (બાજુ, પરિમિતિ) ના કોઈ પણ બે બિંદુઓ મેળવો.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> સૂત્ર: y = 4x <br>1. જો x = 1 સેમી હોય, તો y = 4(1) = 4. બિંદુ: (1, 4) <br>2. જો x = 2 સેમી હોય, તો y = 4(2) = 8. બિંદુ: (2, 8) <br>આમ, બે બિંદુઓ (1, 4) અને (2, 8) મળે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): x ની જગ્યાએ નાની કિંમત (1, 2, 3) ધારી લેવી જેથી ગણતરી સહેલી બને!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 8",
+      "question": "આલેખમાં 'પ્રમાણમાપ' (Scale) લેવાની જરૂરિયાત શા માટે હોય છે?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> જ્યારે માહિતીની સંખ્યાઓ ખૂબ મોટી હોય (જેમ કે 500, 1000) ત્યારે તેને આલેખપત્રના મર્યાદિત ખાનાઓમાં દર્શાવવી મુશ્કેલ હોય છે. આથી, મોટી કિંમતોને નાના સ્વરૂપે રજૂ કરવા યોગ્ય 'પ્રમાણમાપ' લેવું પડે છે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): પ્રમાણમાપ એટલે હાથીને ફોટામાં સમાવવા માટે કરેલી ઝૂમ-આઉટ પ્રોસેસ!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 9",
+      "question": "શું બિંદુ (2, 3) અને (3, 2) એક જ બિંદુ દર્શાવે છે? શા માટે?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> ના, બિંદુ (2, 3) અને (3, 2) એક જ બિંદુ નથી. <br>કારણ કે, (2, 3) માં x=2 અને y=3 છે, જ્યારે (3, 2) માં x=3 અને y=2 છે. આલેખમાં બંનેનું સ્થાન અલગ-અલગ જગ્યાએ આવશે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): નિર્દેશાંકોનો ક્રમ બદલાય તો બિંદુનું સરનામું બદલાઈ જાય!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 10",
+      "question": "રેખા આલેખ (Line Graph) નો મુખ્ય ઉપયોગ શું છે?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> રેખા આલેખનો મુખ્ય ઉપયોગ સમયના નિશ્ચિત ગાળામાં માહિતીમાં થતા સતત ફેરફારો દર્શાવવા માટે થાય છે. દા.ત. દિવસ દરમિયાન તાપમાનમાં થતો ફેરફાર કે શેરબજારના ભાવ.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): જ્યારે પણ 'સમય સાથે બદલાતી' વિગત હોય, ત્યારે હંમેશા રેખા આલેખ શ્રેષ્ઠ રહે!</p></div>"
+    }
+  ]
+}
