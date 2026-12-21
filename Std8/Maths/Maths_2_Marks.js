@@ -578,3 +578,61 @@ var Std8_Maths_2_Marks = {
     }
   ]
 }
+,
+"11": {
+  "chapterName": "પ્રકરણ 11",
+  "chapterTitle": "સમપ્રમાણ અને વ્યસ્ત પ્રમાણ",
+  "questionType": "બે ગુણના ટૂંક જવાબી પ્રશ્નો",
+  "qa_list": [
+    {
+      "questionNumber": "પ્રશ્ન 1",
+      "question": "જો 15 મીટર કાપડની કિંમત ₹ 900 હોય, તો 20 મીટર કાપડની કિંમત કેટલી થાય?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ:</strong> અહીં કાપડની લંબાઈ વધતા કિંમત પણ વધશે, તેથી આ સમપ્રમાણ છે.<br>ધારો કે 20 મીટર કાપડની કિંમત x છે.<br>$\\\\frac{15}{900} = \\\\frac{20}{x}$<br>$x = \\\\frac{20 \\\\times 900}{15}$<br>$x = 20 \\\\times 60 = 1200$<br>આમ, 20 મીટર કાપડની કિંમત ₹ 1200 થશે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes):</p><p>સમપ્રમાણ હોય ત્યારે હંમેશા 'ચોકડી ગુણાકાર' (Cross Multiplication) કરવો. (20 × 900) ÷ 15 = 1200!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 2",
+      "question": "એક કાર 60 કિમી/કલાકની ઝડપે એક અંતર કાપવા 2 કલાક લે છે. જો કારની ઝડપ 80 કિમી/કલાક કરવામાં આવે, તો તે અંતર કાપવા કેટલો સમય લાગશે?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ:</strong> અહીં ઝડપ વધતા સમય ઘટશે, તેથી આ વ્યસ્ત પ્રમાણ છે.<br>$x_1 y_1 = x_2 y_2$<br>$60 \\\\times 2 = 80 \\\\times y_2$<br>$120 = 80 \\\\times y_2$<br>$y_2 = \\\\frac{120}{80} = 1.5$ કલાક (અથવા 1 કલાક 30 મિનિટ). </p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes):</p><p>વ્યસ્ત પ્રમાણ હોય ત્યારે 'સામસામે ગુણાકાર' કરવો. (60 × 2) ÷ 80 = 1.5 કલાક!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 3",
+      "question": "જો 14 માણસો એક કામ 12 દિવસમાં પૂરું કરે, તો તે જ કામ 24 માણસો કેટલા દિવસમાં પૂરું કરી શકે?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ:</strong> માણસોની સંખ્યા વધતા દિવસો ઘટશે, એટલે કે વ્યસ્ત પ્રમાણ છે.<br>$x_1 y_1 = x_2 y_2$<br>$14 \\\\times 12 = 24 \\\\times y_2$<br>$y_2 = \\\\frac{14 \\\\times 12}{24}$<br>$y_2 = \\\\frac{14}{2} = 7$ દિવસ.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes):</p><p>માણસો અને દિવસો હંમેશા 'વ્યસ્ત પ્રમાણ' માં જ હોય. એટલે કે માણસો બમણા થાય તો દિવસો અડધા થઈ જાય!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 4",
+      "question": "એક મશીન 6 કલાકમાં 840 બોટલ ભરે છે, તો આ મશીન 5 કલાકમાં કેટલી બોટલ ભરશે?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ:</strong> સમય ઘટતા બોટલની સંખ્યા ઘટશે, તેથી આ સમપ્રમાણ છે.<br>$\\\\frac{6}{840} = \\\\frac{5}{x}$<br>$x = \\\\frac{5 \\\\times 840}{6}$<br>$x = 5 \\\\times 140 = 700$ બોટલ.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes):</p><p>1 કલાકનું કામ શોધી લો: 840 ÷ 6 = 140. હવે 5 કલાક માટે 140 × 5 = 700!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 5",
+      "question": "એક નકશામાં 1 સેમી = 18 કિમી પ્રમાણમાપ છે. જો બે શહેરો વચ્ચેનું અંતર 72 કિમી હોય, તો નકશામાં કેટલા સેમી દર્શાવ્યું હશે?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ:</strong> વાસ્તવિક અંતર વધતા નકશાનું અંતર પણ વધે, તેથી આ સમપ્રમાણ છે.<br>$\\\\frac{1}{18} = \\\\frac{x}{72}$<br>$18 \\\\times x = 72$<br>$x = \\\\frac{72}{18} = 4$ સેમી.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes):</p><p>નકશાના દાખલા હંમેશા સમપ્રમાણ જ હોય. 18 ના કેટલા ગણા 72 થાય? 4 ગણા, તો જવાબ 4 સેમી!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 6",
+      "question": "જો 5 કિગ્રા ખાંડમાં $2.25 \\\\times 10^7$ સ્ફટિકો હોય, તો 2 કિગ્રા ખાંડમાં કેટલા સ્ફટિકો હશે?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ:</strong> જથ્થો ઘટતા સ્ફટિકો ઘટશે, તેથી આ સમપ્રમાણ છે.<br>$\\\\frac{5}{2.25 \\\\times 10^7} = \\\\frac{2}{x}$<br>$x = \\\\frac{2 \\\\times 2.25 \\\\times 10^7}{5}$<br>$x = \\\\frac{4.5 \\\\times 10^7}{5} = 0.9 \\\\times 10^7 = 9 \\\\times 10^6$ સ્ફટિકો.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes):</p><p>ઘાતાંક વાળા દાખલામાં માત્ર આગળની સંખ્યાનો જ ગુણાકાર-ભાગાકાર કરો, ઘાતને છેલ્લે સેટ કરી દેવી!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 7",
+      "question": "એક છાત્રાલયમાં 100 વિદ્યાર્થીઓ માટે 20 દિવસનું અનાજ છે. જો 25 વિદ્યાર્થીઓ નવા આવે, તો અનાજ કેટલા દિવસ ચાલશે?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ:</strong> વિદ્યાર્થીઓ વધતા દિવસો ઘટશે, તેથી આ વ્યસ્ત પ્રમાણ છે.<br>કુલ વિદ્યાર્થીઓ = 100 + 25 = 125<br>$100 \\\\times 20 = 125 \\\\times y_2$<br>$2000 = 125 \\\\times y_2$<br>$y_2 = \\\\frac{2000}{125} = 16$ દિવસ.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes):</p><p>વિદ્યાર્થીઓ વધે તો દિવસો ઘટે જ! ઉતાવળમાં 100 ની જગ્યાએ 125 લેવાનું ભૂલતા નહીં!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 8",
+      "question": "એક થાંભલાની ઊંચાઈ 14 મીટર છે અને તેના પડછાયાની લંબાઈ 10 મીટર છે. તે જ સમયે એક વૃક્ષના પડછાયાની લંબાઈ 15 મીટર હોય, તો વૃક્ષની ઊંચાઈ શોધો.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ:</strong> ઊંચાઈ અને પડછાયાનું પ્રમાણ હંમેશા સમપ્રમાણ હોય છે.<br>$\\\\frac{14}{10} = \\\\frac{x}{15}$<br>$10 \\\\times x = 14 \\\\times 15$<br>$10x = 210$<br>$x = 21$ મીટર.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes):</p><p>સમય સમાન હોય ત્યારે ઊંચાઈ વધે તો પડછાયો પણ વધે - એટલે કે 'સમપ્રમાણ' જ હોય!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 9",
+      "question": "એક કાર 25 લિટર પેટ્રોલમાં 150 કિમી અંતર કાપે છે, તો 30 લિટર પેટ્રોલમાં તે કેટલા કિમી અંતર કાપશે?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ:</strong> પેટ્રોલ વધતા અંતર વધશે, તેથી આ સમપ્રમાણ છે.<br>$\\\\frac{25}{150} = \\\\frac{30}{x}$<br>$x = \\\\frac{30 \\\\times 150}{25}$<br>$x = 30 \\\\times 6 = 180$ કિમી.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes):</p><p>પેટ્રોલ અને અંતર હંમેશા સમપ્રમાણમાં હોય. 25 × 6 = 150 થાય, તો 30 × 6 = 180 જ થાય!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 10",
+      "question": "જો 6 પાઈપ દ્વારા એક ટાંકી 1 કલાક 20 મિનિટમાં ભરાતી હોય, તો તેવી જ 5 પાઈપ દ્વારા ટાંકી ભરાતા કેટલો સમય લાગે?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ:</strong> પાઈપની સંખ્યા ઘટતા સમય વધશે, તેથી આ વ્યસ્ત પ્રમાણ છે.<br>1 કલાક 20 મિનિટ = 80 મિનિટ<br>$x_1 y_1 = x_2 y_2$<br>$6 \\\\times 80 = 5 \\\\times y_2$<br>$y_2 = \\\\frac{480}{5} = 96$ મિનિટ.<br>જવાબ: 1 કલાક 36 મિનિટ.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes):</p><p>ગણતરી કરતા પહેલા સમયને મિનિટમાં ફેરવી દેવો જેથી છેદ ઉડાડવામાં ભૂલ ના પડે!</p></div>"
+    }
+  ]
+}
