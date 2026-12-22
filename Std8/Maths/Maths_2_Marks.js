@@ -810,3 +810,61 @@ var Std8_Maths_2_Marks = {
     }
   ]
 }
+,
+"15": {
+  "chapterName": "પ્રકરણ 15",
+  "chapterTitle": "આલેખનો પરિચય",
+  "questionType": "બે ગુણના ટૂંક જવાબી પ્રશ્નો",
+  "qa_list": [
+    {
+      "questionNumber": "પ્રશ્ન 1",
+      "question": "ઉગમબિંદુ એટલે શું? તેના યામ જણાવો.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> આલેખપત્ર પર પરસ્પર લંબ એવી બે ધરીઓ (x-અક્ષ અને y-અક્ષ) જે બિંદુએ એકબીજાને છેદે છે, તે બિંદુને 'ઉગમબિંદુ' કહેવામાં આવે છે. ઉગમબિંદુના યામ (0, 0) હોય છે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 'ઉ' ગમ એટલે '0' (ઝીરો) થી શરૂઆત. યાદ રાખો, ઉગમબિંદુ હંમેશા (0,0) જ હોય!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 2",
+      "question": "બિંદુ (4, 5) માં 'x-યામ' અને 'y-યામ' ઓળખી બતાવો. આ બિંદુ કયા અક્ષથી કેટલા અંતરે હશે?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> બિંદુ (4, 5) માં x-યામ 4 છે અને y-યામ 5 છે. <br>આ બિંદુ y-અક્ષથી 4 એકમ અંતરે અને x-અક્ષથી 5 એકમ અંતરે આવેલું છે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ઊંધું યાદ રાખો! x-યામ એ y-અક્ષથી અંતર દર્શાવે અને y-યામ એ x-અક્ષથી અંતર દર્શાવે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 3",
+      "question": "સ્વતંત્ર ચલ અને પરતંત્ર ચલ એટલે શું? ઉદાહરણ આપો.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> જે ચલની કિંમત પોતાની મેળે બદલાતી હોય તેને 'સ્વતંત્ર ચલ' કહે છે (દા.ત. સમય). જ્યારે જે ચલની કિંમત સ્વતંત્ર ચલ પર આધારિત હોય તેને 'પરતંત્ર ચલ' કહે છે (દા.ત. અંતર અથવા તાપમાન).</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: સમય (Time) હંમેશા રાજા છે, તે કોઈના પર આધારિત નથી એટલે તે સ્વતંત્ર છે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 4",
+      "question": "જો કોઈ બિંદુનો x-યામ શૂન્ય હોય અને y-યામ શૂન્ય સિવાયની સંખ્યા હોય, તો તે બિંદુ આલેખમાં ક્યાં આવેલું હશે? ઉદાહરણ આપો.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> જો x-યામ 0 હોય, તો તે બિંદુ 'y-અક્ષ' પર આવેલું હશે. <br>દાખલા તરીકે: (0, 3), (0, -5).</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: જેનો યામ 'જીવતો' (નૉન-ઝીરો) હોય, બિંદુ તે અક્ષ પર જ બેસે!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 5",
+      "question": "રેખિત આલેખ (Line Graph) નો મુખ્ય ઉપયોગ શું છે?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> રેખિત આલેખ એવા વિગતો દર્શાવે છે જે સમયના ગાળામાં સતત બદલાતી રહેતી હોય. જેમ કે, દિવસ દરમિયાન બદલાતું તાપમાન કે મેચમાં રન રેટનો વધારો-ઘટાડો દર્શાવવા તે ખૂબ ઉપયોગી છે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 'રેખા' એટલે જે સતત ચાલે. સમયની સાથે બદલાતી વિગત એટલે રેખિત આલેખ.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 6",
+      "question": "બિંદુઓ A(2, 3) અને B(3, 2) શું એક જ બિંદુ દર્શાવે છે? કારણ આપો.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> ના, A(2, 3) અને B(3, 2) એક જ બિંદુ નથી. <br>કારણ કે બિંદુ A માં x-યામ 2 છે, જ્યારે બિંદુ B માં x-યામ 3 છે. યામનો ક્રમ બદલાવાથી આલેખમાં તેનું સ્થાન બદલાઈ જાય છે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: યામ એટલે (x, y). ક્રમ બદલાય એટલે એડ્રેસ બદલાય!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 7",
+      "question": "રૈખિક આલેખ (Linear Graph) કોને કહેવાય?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> જ્યારે આલેખમાં બિંદુઓને જોડતી રેખા એક જ સીધી રેખા સ્વરૂપે મળે, ત્યારે તેવા આલેખને 'રૈખિક આલેખ' કહેવામાં આવે છે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: રૈખિક = રેખા જેવો સીધો. ફૂટપટ્ટીથી એક જ સીધી લીટી બને તો તે રૈખિક.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 8",
+      "question": "ચોરસની બાજુની લંબાઈ અને તેની પરિમિતિ વચ્ચેનો સંબંધ દર્શાવતો આલેખ કેવો મળશે?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> ચોરસની પરિમિતિ (P = 4 * બાજુ) એ બાજુની લંબાઈના સમપ્રમાણમાં હોય છે. તેથી તેનો આલેખ હંમેશા 'રૈખિક' (સીધી રેખા) મળશે અને તે ઉગમબિંદુમાંથી પસાર થશે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: જ્યારે એક વસ્તુ વધે અને બીજી પણ તેટલા જ પ્રમાણમાં વધે (સમપ્રમાણ), ત્યારે આલેખ હંમેશા સીધી રેખા જ હોય.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 9",
+      "question": "બિંદુ (5, 0) આલેખમાં કયા અક્ષ પર આવેલું હશે? શા માટે?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> બિંદુ (5, 0) એ 'x-અક્ષ' પર આવેલું હશે. <br>કારણ કે આ બિંદુનો y-યામ 0 છે. જે બિંદુનો y-યામ 0 હોય તે બિંદુ હંમેશા x-અક્ષ પર જ હોય.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: y = 0 તો x-અક્ષ, x = 0 તો y-અક્ષ. ઉલટું યાદ રાખો!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 10",
+      "question": "આલેખમાં પ્રમાણમાપ (Scale) લેવાની જરૂરિયાત સમજાવો.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> જ્યારે માહિતીની સંખ્યાઓ ખૂબ મોટી હોય ત્યારે તેને નાના આલેખપત્ર પર ચોકસાઈથી દર્શાવવા માટે પ્રમાણમાપ જરૂરી છે. દા.ત. 1 સેમી = 10 કિમી લેવાથી મોટા અંતરને આલેખમાં સરળતાથી સમાવી શકાય છે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: હાથીને કાગળ પર દોરવો હોય તો તેનું કદ 'સ્કેલ' થી નાનું કરવું જ પડે!</p></div>"
+    }
+  ]
+}
