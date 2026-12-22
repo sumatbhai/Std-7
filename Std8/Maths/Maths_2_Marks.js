@@ -868,3 +868,61 @@ var Std8_Maths_2_Marks = {
     }
   ]
 }
+,
+"16": {
+  "chapterName": "પ્રકરણ 16",
+  "chapterTitle": "સંખ્યા સાથે રમત",
+  "questionType": "બે ગુણના ટૂંક જવાબી પ્રશ્નો",
+  "qa_list": [
+    {
+      "questionNumber": "પ્રશ્ન 1",
+      "question": "જો 21y5 એ 9 નો ગુણિત હોય, જ્યાં y એક અંક છે, તો y ની કિંમત શોધો.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> નવ (9) ની વિભાજ્યતાની ચાવી મુજબ, જો સંખ્યાના અંકોનો સરવાળો 9 વડે ભાગી શકાય, તો તે સંખ્યા 9 નો ગુણિત હોય.<br>અહીં, અંકોનો સરવાળો = 2 + 1 + y + 5 = 8 + y<br>8 + y એ 9 નો ગુણિત હોવો જોઈએ. <br>તેથી, 8 + y = 9 (કારણ કે y એ એક અંક છે)<br>y = 9 - 8 = 1<br>આમ, <b>y = 1</b></p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes):</b> જ્યારે 9 ની ચાવી હોય ત્યારે બધા અંકોનો સરવાળો કરી તેને 9 માંથી બાદ કરી દો, સીધો જવાબ મળી જશે!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 2",
+      "question": "નીચેના સરવાળામાં A અને B ની કિંમત મેળવો: \n  3 A\n+ 2 5\n-----\n  B 2",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> એકમના અંક માટે: A + 5 = 2 અથવા 12.<br>જો A + 5 = 12 લઈએ, તો A = 12 - 5 = 7.<br>હવે વદ્દી 1 દશકના સ્થાન પર જશે.<br>દશકના અંક માટે: 1 (વદ્દી) + 3 + 2 = B<br>6 = B<br>આમ, <b>A = 7 અને B = 6</b></p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes):</b> એકમના અંકમાં કઈ સંખ્યા ઉમેરવાથી જવાબનો એકમનો અંક આવે તે વિચારો (દા.ત. 5 + 7 = 12, એટલે 2).</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 3",
+      "question": "જો 31z5 એ 3 નો ગુણિત હોય, તો z ની કિંમત શોધો. (કોઈપણ એક શક્ય કિંમત જણાવો)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> ત્રણ (3) ની વિભાજ્યતાની ચાવી મુજબ, અંકોનો સરવાળો 3 વડે ભાગી શકાય તેવો હોવો જોઈએ.<br>અંકોનો સરવાળો = 3 + 1 + z + 5 = 9 + z<br>9 + z એ 3 ના પાડામાં હોવું જોઈએ.<br>જો z = 0 લઈએ, તો 9 + 0 = 9 (જે 3 વડે વિભાજ્ય છે).<br>આથી z ની કિંમત <b>0, 3, 6 અથવા 9</b> હોઈ શકે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes):</b> જો અંકોનો સરવાળો પહેલેથી જ 3 વડે ભગાતો હોય, તો અજ્ઞાત અંક '0' અથવા '3' જ હોય.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 4",
+      "question": "સંખ્યા 458 ને તેના વ્યાપક સ્વરૂપમાં લખો.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> કોઈપણ ત્રણ અંકની સંખ્યા abc ને 100a + 10b + c સ્વરૂપે લખી શકાય.<br>અહીં 458 માં:<br>શતકનો અંક = 4, દશકનો અંક = 5, એકમનો અંક = 8<br>તેથી, 458 = (100 × 4) + (10 × 5) + 8</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes):</b> સ્થાનિક કિંમત મુજબ સંખ્યાને છૂટી પાડી દો: 400 + 50 + 8.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 5",
+      "question": "નીચેના ગુણાકારમાં A અને B ની કિંમત શોધો: AB × 3 = CAB",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> અહીં B × 3 નો એકમનો અંક B જ હોવો જોઈએ. આવું ત્યારે જ બને જો B = 0 અથવા B = 5 હોય.<br>જો B = 5 લઈએ, તો 5 × 3 = 15 (વદ્દી 1).<br>હવે દશકના સ્થાને: (A × 3) + 1 = એવો અંક જેનો છેલ્લો અંક A હોય.<br>જો A = 2 લઈએ, તો (2 × 3) + 1 = 7 (મેચ થતું નથી).<br>જો A = 5 લઈએ તો B અને A સરખા થઈ જાય.<br>શ્રેષ્ઠ ઉકેલ: A = 5, B = 0 લઈએ તો 50 × 3 = 150. અહીં A=5, B=0, C=1 સેટ થાય છે.<br>આમ, <b>A = 5, B = 0</b></p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes):</b> '0' અને '5' એ જાદુઈ અંકો છે, ગુણાકારના દાખલામાં પહેલા તેને જ ચેક કરવા!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 6",
+      "question": "જો 24x એ 3 નો ગુણિત હોય, તો x ની કિંમત શોધો. (જ્યાં x એક અંક છે)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> અંકોનો સરવાળો = 2 + 4 + x = 6 + x<br>6 + x એ 3 વડે વિભાજ્ય હોવો જોઈએ.<br>શક્યતાઓ: 6 + x = 6 ⇒ x = 0<br>6 + x = 9 ⇒ x = 3<br>6 + x = 12 ⇒ x = 6<br>6 + x = 15 ⇒ x = 9<br>આમ, x ની કિંમત <b>0, 3, 6 કે 9</b> હોઈ શકે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes):</b> 3 ની વિભાજ્યતામાં જો સરવાળો 3 ના પાડામાં હોય તો જવાબ 0, 3, 6, 9 માંથી જ હોય.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 7",
+      "question": "નીચેના સરવાળામાં A અને B શોધો: A + A + A = BA",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> અહીં 3 × A = એવી સંખ્યા જેનો એકમનો અંક A હોય.<br>શક્યતાઓ ચેક કરો: <br>3 × 0 = 0 (પરંતુ BA બે અંકની સંખ્યા છે)<br>3 × 5 = 15<br>અહીં A = 5 લઈએ તો જવાબ 15 આવે છે, જેમાં એકમનો અંક 5 (A) છે અને દશકનો અંક 1 (B) છે.<br>આથી, <b>A = 5 અને B = 1</b></p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes):</b> એક જ અંકનો ત્રણ વાર સરવાળો એ જ અંક આપે તે માત્ર 0 અને 5 માં જ શક્ય છે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 8",
+      "question": "જો કોઈ સંખ્યાના એકમનો અંક 0 અથવા 5 હોય, તો તે કઈ સંખ્યા વડે વિભાજ્ય હોય? ઉદાહરણ આપો.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> જો કોઈ સંખ્યાનો એકમનો અંક 0 અથવા 5 હોય, તો તે સંખ્યા <b>5 વડે</b> વિભાજ્ય હોય છે.<br>ઉદાહરણ: 125 (એકમનો અંક 5 છે) અને 250 (એકમનો અંક 0 છે).</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes):</b> પાંચનો પાડો યાદ કરો: 5, 10, 15, 20... છેલ્લે હંમેશા 5 અથવા 0 જ આવશે!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 9",
+      "question": "1A × A = 9A માં A ની કિંમત શોધો.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> અહીં A × A નો એકમનો અંક A હોવો જોઈએ. <br>શક્યતાઓ: 1×1=1, 5×5=25, 6×6=36.<br>જો A=1 લઈએ: 11 × 1 = 11 (91 નથી)<br>જો A=5 લઈએ: 15 × 5 = 75 (95 નથી)<br>જો A=6 લઈએ: 16 × 6 = 96 (અહીં 9A એટલે કે 96 સેટ થાય છે)<br>આથી, <b>A = 6</b></p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes):</b> જે સંખ્યાનો વર્ગ કરવાથી તે જ અંક પાછો આવે તે 1, 5 અને 6 છે. ટ્રાયલ એન્ડ એરર પદ્ધતિ વાપરો.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 10",
+      "question": "જો 1x5 એ 9 વડે વિભાજ્ય હોય, તો x ની કિંમત શોધો.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> 9 ની વિભાજ્યતાની ચાવી મુજબ અંકોનો સરવાળો 9 વડે ભાગી શકાય તેવો હોવો જોઈએ.<br>સરવાળો = 1 + x + 5 = 6 + x<br>હવે 6 માં કેટલા ઉમેરીએ તો 9 થાય?<br>6 + x = 9<br>x = 9 - 6 = 3<br>આમ, <b>x = 3</b></p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes):</b> સરવાળો 9 ના ગુણક (9, 18, 27) બનાવવાનો પ્રયત્ન કરો.</p></div>"
+    }
+  ]
+}
