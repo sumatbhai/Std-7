@@ -752,3 +752,61 @@ var Std8_Maths_2_Marks = {
     }
   ]
 }
+,
+"14": {
+  "chapterName": "પ્રકરણ 14",
+  "chapterTitle": "અવયવીકરણ",
+  "questionType": "બે ગુણના ટૂંક જવાબી પ્રશ્નો",
+  "qa_list": [
+    {
+      "questionNumber": "પ્રશ્ન 1",
+      "question": "12x + 36 ના અવયવ પાડો.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> 12x = 12 × x અને 36 = 12 × 3. બંને પદમાંથી 12 સામાન્ય લેતા, 12(x + 3) જવાબ મળે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: નાની સંખ્યાનો ઘડિયો બોલો, જો બંને સંખ્યા તેના ઘડિયામાં આવતી હોય તો તેને બહાર કાઢો!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 2",
+      "question": "x² + 8x + 16 ના અવયવ પાડો.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> આ પદાવલિ (a+b)² ના સ્વરૂપમાં છે. x² + 2(x)(4) + 4² = (x + 4)² એટલે કે (x + 4)(x + 4).</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: પ્રથમ અને અંતિમ પદનું વર્ગમૂળ કાઢો અને વચ્ચે પ્લસ હોય તો બંનેની વચ્ચે પ્લસ મૂકી આખાનો વર્ગ કરો.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 3",
+      "question": "4p² - 9q² ના અવયવ પાડો.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> આ a² - b² = (a-b)(a+b) ના સ્વરૂપમાં છે. (2p)² - (3q)² = (2p - 3q)(2p + 3q).</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: જ્યારે બે પદ પૂર્ણવર્ગ હોય અને વચ્ચે માઇનસ હોય, ત્યારે એક વાર માઇનસ અને એક વાર પ્લસ મૂકી ગુણાકાર કરો.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 4",
+      "question": "x² + 5x + 6 ના અવયવ પાડો.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> 6 ના એવા ભાગ પાડો જેનો સરવાળો 5 થાય (3 × 2 = 6, 3 + 2 = 5). તેથી, (x + 3)(x + 2).</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ગુણાકાર અંતિમ પદ જેટલો અને સરવાળો વચ્ચેના પદ જેટલો થવો જોઈએ, એવી બે સંખ્યાઓ શોધો.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 5",
+      "question": "ax + ay + bx + by ના અવયવ પાડો.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> પ્રથમ બે પદમાંથી 'a' સામાન્ય લેતા a(x+y) અને છેલ્લા બે પદમાંથી 'b' સામાન્ય લેતા b(x+y). હવે (x+y)(a+b) મળે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ગ્રુપ બનાવો! બે-બેની જોડી બનાવી સામાન્ય કાઢો, પછી આખા પદમાંથી કૌંસ સામાન્ય લો.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 6",
+      "question": "z² - 4z - 12 ના અવયવ પાડો.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> -12 ના એવા ભાગ જેનો સરવાળો -4 થાય (-6 × 2 = -12, -6 + 2 = -4). જવાબ: (z - 6)(z + 2).</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ગુણાકાર માઇનસમાં હોય તો એક સંખ્યા પ્લસ અને એક માઇનસ રાખવી, મોટા પદને વચ્ચેના પદ જેવું ચિહ્ન આપવું.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 7",
+      "question": "3x² + 6x³ ના અવયવ પાડો.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> 3 અને 6 માંથી 3 સામાન્ય, x² અને x³ માંથી x² સામાન્ય. જવાબ: 3x²(1 + 2x).</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: સૌથી નાની ઘાત ધરાવતું પદ સામાન્ય કાઢો. જે વધે તેને કૌંસમાં લખો.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 8",
+      "question": "x² - 2xy + y² ના અવયવ પાડો.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> આ નિત્યસમ (a - b)² = a² - 2ab + b² મુજબ (x - y)² = (x - y)(x - y) થાય.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: જો બીજા પદની આગળ માઇનસ હોય તો કૌંસમાં માઇનસ મૂકી વર્ગ કરી દેવો.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 9",
+      "question": "49y² - 16 ના અવયવ પાડો.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (7y)² - (4)² = (7y - 4)(7y + 4).</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: યાદ રાખો: પૂર્ણવર્ગ - પૂર્ણવર્ગ = (વર્ગમૂળનો તફાવત) × (વર્ગમૂળનો સરવાળો).</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 10",
+      "question": "m² - 25 ના અવયવ પાડો.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> m² - 5² = (m - 5)(m + 5).</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: હંમેશા ચેક કરો કે સંખ્યા પૂર્ણવર્ગ છે કે નહીં (જેમ કે 25 એટલે 5 નો વર્ગ).</p></div>"
+    }
+  ]
+}
