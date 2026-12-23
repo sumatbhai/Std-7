@@ -56,3 +56,61 @@ var Std8_Maths_3_Marks = {
     }
   ]
 }
+,
+"2": {
+  "chapterName": "પ્રકરણ 2",
+  "chapterTitle": "એક ચલ રેખીય સમીકરણ",
+  "questionType": "ત્રણ ગુણના મુદ્દાસર પ્રશ્નો",
+  "qa_list": [
+    {
+      "questionNumber": "પ્રશ્ન 1",
+      "question": "સમીકરણનો ઉકેલ શોધો: (x - 5) / 3 = (x - 3) / 5",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ:</strong><br>આપેલ સમીકરણ: (x - 5) / 3 = (x - 3) / 5<br>ચોકડી ગુણાકાર કરતા:<br>5(x - 5) = 3(x - 3)<br>કૌંસ છોડતા:<br>5x - 25 = 3x - 9<br>ચલ પદ એક બાજુ અને અચળ પદ બીજી બાજુ લેતા:<br>5x - 3x = -9 + 25<br>2x = 16<br>x = 16 / 2<br><strong>x = 8</strong></p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: જ્યારે બંને બાજુ આખા પદના છેદમાં સંખ્યા હોય ત્યારે 'ચોકડી ગુણાકાર' (Cross Multiplication) એ સૌથી ઝડપી રસ્તો છે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 2",
+      "question": "બે સંખ્યાઓનો ગુણોત્તર 5:3 છે. જો તેમનો તફાવત 18 હોય તો તે સંખ્યાઓ શોધો.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ:</strong><br>ધારો કે તે બે સંખ્યાઓ 5x અને 3x છે.<br>રકમ મુજબ તેમનો તફાવત 18 છે.<br>5x - 3x = 18<br>2x = 18<br>x = 18 / 2<br>x = 9<br>હવે સંખ્યાઓ શોધીએ:<br>પ્રથમ સંખ્યા = 5x = 5 × 9 = 45<br>બીજી સંખ્યા = 3x = 3 × 9 = 27<br>આમ, તે સંખ્યાઓ <strong>45 અને 27</strong> છે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ગુણોત્તર હોય ત્યારે હંમેશા 'x' ધારી લેવો. તફાવત એટલે બાદબાકી અને સરવાળો એટલે વત્તાકાર!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 3",
+      "question": "ત્રણ ક્રમિક પૂર્ણાંક સંખ્યાઓનો સરવાળો 51 છે, તો તે સંખ્યાઓ શોધો.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ:</strong><br>ધારો કે ત્રણ ક્રમિક પૂર્ણાંક સંખ્યાઓ x, (x + 1) અને (x + 2) છે.<br>તેમનો સરવાળો 51 છે.<br>x + (x + 1) + (x + 2) = 51<br>3x + 3 = 51<br>3x = 51 - 3<br>3x = 48<br>x = 48 / 3<br>x = 16<br>સંખ્યાઓ:<br>પહેલી સંખ્યા x = 16<br>બીજી સંખ્યા x + 1 = 17<br>ત્રીજી સંખ્યા x + 2 = 18<br>તે સંખ્યાઓ <strong>16, 17 અને 18</strong> છે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ક્રમિક સંખ્યા હોય ત્યારે હંમેશા x, x+1, x+2 લેવું. જો જવાબ ચેક કરવો હોય તો 16+17+18 = 51 થઈ જશે!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 4",
+      "question": "સમીકરણ ઉકેલો: 8x + 4 = 3(x - 1) + 7",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ:</strong><br>8x + 4 = 3(x - 1) + 7<br>પહેલા જમણી બાજુનો કૌંસ છોડતા:<br>8x + 4 = 3x - 3 + 7<br>8x + 4 = 3x + 4<br>ચલને ડાબી બાજુ લાવતા:<br>8x - 3x = 4 - 4<br>5x = 0<br>x = 0 / 5<br><strong>x = 0</strong></p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: કૌંસની બહારની સંખ્યા અંદરના દરેક પદ સાથે ગુણાય તે ખાસ યાદ રાખવું (Distributive Property).</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 5",
+      "question": "એક લંબચોરસની પરિમિતિ 13 સેમી અને તેની પહોળાઈ 2(3/4) સેમી હોય, તો તેની લંબાઈ શોધો.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ:</strong><br>પહોળાઈ = 2(3/4) = 11/4 સેમી<br>ધારો કે લંબાઈ = x સેમી<br>લંબચોરસની પરિમિતિ = 2(લંબાઈ + પહોળાઈ)<br>13 = 2(x + 11/4)<br>13 / 2 = x + 11/4<br>x = 13/2 - 11/4<br>છેદ સરખા કરતા (લ.સા.અ. 4):<br>x = (26 - 11) / 4<br><strong>x = 15/4 અથવા 3(3/4) સેમી</strong></p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: પરિમિતિના દાખલામાં હંમેશા સૂત્ર પહેલા લખો અને મિશ્ર અપૂર્ણાંકને અશુદ્ધ અપૂર્ણાંકમાં ફેરવવાનું ભૂલતા નહીં.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 6",
+      "question": "અમનની ઉંમર તેના પુત્રની ઉંમર કરતા ત્રણ ગણી છે. 10 વર્ષ પહેલા તેની ઉંમર તેના પુત્રની ઉંમર કરતા પાંચ ગણી હોય, તો તેમની હાલની ઉંમર શોધો.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ:</strong><br>ધારો કે પુત્રની હાલની ઉંમર = x વર્ષ<br>અમનની હાલની ઉંમર = 3x વર્ષ<br>10 વર્ષ પહેલા:<br>પુત્રની ઉંમર = x - 10, અમનની ઉંમર = 3x - 10<br>શરત મુજબ: 3x - 10 = 5(x - 10)<br>3x - 10 = 5x - 50<br>50 - 10 = 5x - 3x<br>40 = 2x => x = 20<br>પુત્રની ઉંમર = <strong>20 વર્ષ</strong>, અમનની ઉંમર = 3(20) = <strong>60 વર્ષ</strong></p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 'પહેલા' શબ્દ હોય તો બાદબાકી (-) અને 'પછી' હોય તો સરવાળો (+) કરવો.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 7",
+      "question": "સમીકરણ ઉકેલો: n/2 - 3n/4 + 5n/6 = 21",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ:</strong><br>છેદમાં 2, 4 અને 6 છે, જેનો લ.સા.અ. 12 થાય.<br>દરેક પદને 12 વડે ગુણતા:<br>12(n/2) - 12(3n/4) + 12(5n/6) = 12(21)<br>6n - 9n + 10n = 252<br>7n = 252<br>n = 252 / 7<br><strong>n = 36</strong></p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: અપૂર્ણાંક વાળા સમીકરણમાં છેદના લ.સા.અ. વડે આખા સમીકરણને ગુણી નાખવાથી છેદ ઉડી જશે અને સમીકરણ સરળ બનશે!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 8",
+      "question": "બંસી પાસે ₹ 2 ના અને ₹ 5 ના મળીને કુલ 30 સિક્કા છે. જો તેની પાસે કુલ ₹ 105 હોય, તો દરેક દરના સિક્કાની સંખ્યા શોધો.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ:</strong><br>ધારો કે ₹ 5 ના સિક્કાની સંખ્યા = x<br>તો ₹ 2 ના સિક્કાની સંખ્યા = 30 - x<br>કુલ રકમ: 5(x) + 2(30 - x) = 105<br>5x + 60 - 2x = 105<br>3x + 60 = 105<br>3x = 105 - 60 => 3x = 45<br>x = 15<br>₹ 5 ના સિક્કા = <strong>15</strong>, ₹ 2 ના સિક્કા = 30 - 15 = <strong>15</strong></p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: (સિક્કાની કિંમત × સિક્કાની સંખ્યા) નો સરવાળો હંમેશા કુલ રકમ જેટલો જ થાય.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 9",
+      "question": "સમીકરણ ઉકેલો: m - (m-1)/2 = 1 - (m-2)/3",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ:</strong><br>લ.સા.અ. 6 વડે બંને બાજુ ગુણતા:<br>6m - 3(m-1) = 6 - 2(m-2)<br>6m - 3m + 3 = 6 - 2m + 4<br>3m + 3 = 10 - 2m<br>3m + 2m = 10 - 3<br>5m = 7<br><strong>m = 7/5</strong></p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: જ્યારે કૌંસની આગળ માઈનસ (-) હોય, ત્યારે અંદરની નિશાની બદલવાનું ભૂલશો નહીં! (જેમ કે -3 * -1 = +3 થયું).</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 10",
+      "question": "એક સંમેય સંખ્યાનો છેદ તેના અંશ કરતા 8 વધારે છે. જો અંશમાં 17 ઉમેરવામાં આવે અને છેદમાંથી 1 બાદ કરવામાં આવે તો મળતી સંખ્યા 3/2 હોય, તો તે સંમેય સંખ્યા શોધો.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ:</strong><br>ધારો કે અંશ = x, તો છેદ = x + 8<br>મૂળ સંખ્યા = x / (x + 8)<br>નવી શરત મુજબ: (x + 17) / (x + 8 - 1) = 3/2<br>(x + 17) / (x + 7) = 3/2<br>2(x + 17) = 3(x + 7)<br>2x + 34 = 3x + 21<br>34 - 21 = 3x - 2x => x = 13<br>અંશ = 13, છેદ = 13 + 8 = 21<br>તે સંખ્યા <strong>13/21</strong> છે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: સંમેય સંખ્યા એટલે અંશ/છેદ. જેની સાથે સરખામણી હોય તેને 'x' ધારવો (અહીં અંશ સાથે સરખામણી છે).</p></div>"
+    }
+  ]
+}
