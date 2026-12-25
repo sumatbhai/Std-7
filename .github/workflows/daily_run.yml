@@ -1,9 +1,13 @@
-name: Std 8 Data Generator
+name: Std 12 Arts Data Generator
 
 on:
   schedule:
-    - cron: '0 1,3,6,8,11,13,15,18,20,22 * * *' 
-  workflow_dispatch: 
+    # દિવસમાં 10 વખત ઓટોમેટિક ચાલશે (દર 2-3 કલાકે)
+    - cron: '0 1,3,6,8,11,13,15,18,20,22 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
 
 jobs:
   generate-data:
@@ -15,20 +19,21 @@ jobs:
       - name: Set up Python
         uses: actions/setup-python@v5
         with:
-          python-version: '3.10'
+          python-version: '3.11'
 
       - name: Install AI Libraries
-        run: pip install google-genai
+        run: pip install --upgrade google-genai
 
-      - name: Run Std 8 AI Script
+      - name: Run Std 12 Arts AI Script
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
         run: python generate_qa.py
 
       - name: Save Generated Data to Database
         run: |
-          git config --global user.name "Std8-AI-Bot"
-          git config --global user.email "bot@std8data"
+          git config --global user.name "Std12-Arts-AI-Bot"
+          git config --global user.email "bot@njclasses.in"
           git add .
-          git commit -m "Auto-generated daily data for Std 8" || echo "No changes to commit"
+          git commit -m "Auto-generated daily data for Std 12 Arts" || echo "No changes to commit"
           git push
+          
